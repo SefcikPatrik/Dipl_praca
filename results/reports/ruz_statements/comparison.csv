@@ -1,0 +1,544 @@
+bank,statement_year,column,period_year,code,item,ruz_value_thousands,status,esef_concepts,esef_document,nearest_concept,nearest_value_thousands
+365bank,2022,current,2022.0,1.,Peňažné prostriedky a ekvivalenty,594686.0,found,ifrs-full:CashAndBankBalancesAtCentralBanks,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2022,current,2022.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,186539.0,not_found,,,ifrs-full:FinancialAssetsAtFairValueThroughProfitOrLossMandatorilyMeasuredAtFairValue,186523.0
+365bank,2022,current,2022.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,156190.0,not_found,,,ifrs-full:PurchaseOfFinancialInstrumentsClassifiedAsInvestingActivities,157511.0
+365bank,2022,current,2022.0,6.,Finančný majetok v umorovanej hodnote,3148698.0,not_found,,,ifrs-full:LoansAndReceivables,2993535.0
+365bank,2022,current,2022.0,11.,Dlhodobý hmotný majetok,24603.0,not_found,,,ifrs-full:ProceedsFromSalesOfInvestmentsOtherThanInvestmentsAccountedForUsingEquityMethod,24672.0
+365bank,2022,current,2022.0,12.,Dlhodobý nehmotný majetok,45206.0,not_found,,,ifrs-full:AdministrativeExpense,46812.0
+365bank,2022,current,2022.0,13.,Goodwill,10803.0,not_found,,,ifrs-full:CashFlowsFromUsedInInvestingActivities,10819.0
+365bank,2022,current,2022.0,20.,Finančné záväzky v umorovanej hodnote,3909089.0,not_found,,,ifrs-full:FinancialLiabilitiesAtAmortisedCost,3953365.0
+365bank,2022,current,2022.0,Z,Záväzky spolu,3974126.0,found,ifrs-full:Liabilities,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2022,current,2022.0,VI,Vlastné imanie,757143.0,found,ifrs-full:Equity,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2022,current,2022.0,P,Záväzky a vlastné imanie spolu,4731269.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2022,current,2022.0,1,Výnosy z poplatkov a provízií,96819.0,found,ifrs-full:FeeAndCommissionIncome,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2022,current,2022.0,a.,Náklady na poplatky a provízie,-27215.0,found,ifrs-full:FeeAndCommissionExpense,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2022,current,2022.0,2,Výnosy z úrokov,141905.0,not_found,,,ifrs-full:InterestRevenueCalculatedUsingEffectiveInterestMethod,141537.0
+365bank,2022,current,2022.0,b.,Náklady na úroky,-7811.0,found,ifrs-full:InterestExpense,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2022,current,2022.0,h.,Personálne náklady,-59649.0,found,ifrs-full:EmployeeBenefitsExpense,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2022,current,2022.0,i.,Odpisy,-24847.0,found,ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense ifrs-full:DepreciationAndAmortisationExpense,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2022,current,2022.0,j.,Administratívne náklady,-46812.0,found,ifrs-full:AdministrativeExpense,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2022,current,2022.0,n.,Daň z príjmov,-22150.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2022,current,2022.0,B,Zisk alebo strata za obdobie,91757.0,found,ifrs-full:ProfitLoss ifrs-full:ProfitLossAttributableToOwnersOfParent,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,current,2023.0,1.,Peňažné prostriedky a ekvivalenty,438490.0,found,ifrs-full:CashAndBankBalancesAtCentralBanks,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,current,2023.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,193062.0,not_found,,,ifrs-full:FinancialAssetsAtFairValueThroughProfitOrLossMandatorilyMeasuredAtFairValue,192884.0
+365bank,2023,current,2023.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,23527.0,not_found,,,ifrs-full:ProceedsFromSalesOrMaturityOfFinancialInstrumentsClassifiedAsInvestingActivities,25000.0
+365bank,2023,current,2023.0,6.,Finančný majetok v umorovanej hodnote,3365814.0,not_found,,,ifrs-full:FinancialAssetsAtAmortisedCost,3655814.0
+365bank,2023,current,2023.0,11.,Dlhodobý hmotný majetok,20453.0,not_found,,,ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities,19962.0
+365bank,2023,current,2023.0,12.,Dlhodobý nehmotný majetok,49680.0,not_found,,,ifrs-full:PropertyPlantAndEquipment,52142.0
+365bank,2023,current,2023.0,13.,Goodwill,10803.0,not_found,,,ifrs-full:AdjustmentsForIncreaseDecreaseInTradeAndOtherPayables,10429.0
+365bank,2023,current,2023.0,20.,Finančné záväzky v umorovanej hodnote,3874439.0,not_found,,,ifrs-full:FinancialLiabilitiesAtAmortisedCost,3915060.0
+365bank,2023,current,2023.0,Z,Záväzky spolu,3949831.0,found,ifrs-full:Liabilities,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,current,2023.0,VI,Vlastné imanie,688986.0,found,ifrs-full:Equity,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,current,2023.0,P,Záväzky a vlastné imanie spolu,4638817.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,current,2023.0,1,Výnosy z poplatkov a provízií,94466.0,found,ifrs-full:FeeAndCommissionIncome,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,current,2023.0,a.,Náklady na poplatky a provízie,-27662.0,found,ifrs-full:FeeAndCommissionExpense,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,current,2023.0,2,Výnosy z úrokov,174496.0,not_found,,,ifrs-full:InterestRevenueCalculatedUsingEffectiveInterestMethod,174488.0
+365bank,2023,current,2023.0,b.,Náklady na úroky,-31380.0,found,ifrs-full:InterestExpense,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,current,2023.0,h.,Personálne náklady,-63110.0,found,ifrs-full:EmployeeBenefitsExpense,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,current,2023.0,i.,Odpisy,-16655.0,found,ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense ifrs-full:DepreciationAndAmortisationExpense,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,current,2023.0,j.,Administratívne náklady,-46435.0,found,ifrs-full:AdministrativeExpense,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,current,2023.0,n.,Daň z príjmov,-16843.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,current,2023.0,B,Zisk alebo strata za obdobie,80980.0,found,ifrs-full:ProfitLoss ifrs-full:ProfitLossAttributableToOwnersOfParent,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,prior,2022.0,1.,Peňažné prostriedky a ekvivalenty,594686.0,found,ifrs-full:CashAndBankBalancesAtCentralBanks,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,prior,2022.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,186539.0,not_found,,,ifrs-full:FinancialAssetsAtFairValueThroughProfitOrLossMandatorilyMeasuredAtFairValue,186523.0
+365bank,2023,prior,2022.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,156190.0,not_found,,,ifrs-full:PurchaseOfFinancialInstrumentsClassifiedAsInvestingActivities,157511.0
+365bank,2023,prior,2022.0,6.,Finančný majetok v umorovanej hodnote,3148698.0,not_found,,,ifrs-full:LoansAndReceivables,2993535.0
+365bank,2023,prior,2022.0,11.,Dlhodobý hmotný majetok,24603.0,not_found,,,ifrs-full:ProceedsFromSalesOfInvestmentsOtherThanInvestmentsAccountedForUsingEquityMethod,24672.0
+365bank,2023,prior,2022.0,12.,Dlhodobý nehmotný majetok,45206.0,not_found,,,ifrs-full:AdministrativeExpense,46812.0
+365bank,2023,prior,2022.0,13.,Goodwill,10803.0,not_found,,,ifrs-full:CashFlowsFromUsedInInvestingActivities,10819.0
+365bank,2023,prior,2022.0,20.,Finančné záväzky v umorovanej hodnote,3909089.0,not_found,,,ifrs-full:FinancialLiabilitiesAtAmortisedCost,3953365.0
+365bank,2023,prior,2022.0,Z,Záväzky spolu,3974126.0,found,ifrs-full:Liabilities,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,prior,2022.0,VI,Vlastné imanie,757143.0,found,ifrs-full:Equity,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,prior,2022.0,P,Záväzky a vlastné imanie spolu,4731269.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,prior,2022.0,1,Výnosy z poplatkov a provízií,96819.0,found,ifrs-full:FeeAndCommissionIncome,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,prior,2022.0,a.,Náklady na poplatky a provízie,-27215.0,found,ifrs-full:FeeAndCommissionExpense,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,prior,2022.0,2,Výnosy z úrokov,141905.0,not_found,,,ifrs-full:InterestRevenueCalculatedUsingEffectiveInterestMethod,141537.0
+365bank,2023,prior,2022.0,b.,Náklady na úroky,-7811.0,found,ifrs-full:InterestExpense,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,prior,2022.0,h.,Personálne náklady,-59649.0,found,ifrs-full:EmployeeBenefitsExpense,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,prior,2022.0,i.,Odpisy,-24847.0,found,ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense ifrs-full:DepreciationAndAmortisationExpense,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,prior,2022.0,j.,Administratívne náklady,-46812.0,found,ifrs-full:AdministrativeExpense,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,prior,2022.0,n.,Daň z príjmov,-22150.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2023,prior,2022.0,B,Zisk alebo strata za obdobie,91757.0,found,ifrs-full:ProfitLoss ifrs-full:ProfitLossAttributableToOwnersOfParent,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2024,current,2024.0,1.,Peňažné prostriedky a ekvivalenty,528100.0,found,ifrs-full:CashAndBankBalancesAtCentralBanks,365bank_2025_rocna_financna_sprava_12547181,,
+365bank,2024,current,2024.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,142277.0,not_found,,,ifrs-full:FinancialAssetsAtFairValueThroughProfitOrLossMandatorilyMeasuredAtFairValue,142260.0
+365bank,2024,current,2024.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,53207.0,not_found,,,ba365:AdjustmentsForIncreaseDecreaseInNonTradingFinancialAssetsMandatorilyAtFairValueThroughProfitOrLoss,50624.0
+365bank,2024,current,2024.0,6.,Finančný majetok v umorovanej hodnote,3465354.0,not_found,,,ifrs-full:FinancialAssetsAtAmortisedCost,3739543.0
+365bank,2024,current,2024.0,11.,Dlhodobý hmotný majetok,14774.0,not_found,,,ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities,13696.0
+365bank,2024,current,2024.0,12.,Dlhodobý nehmotný majetok,38257.0,not_found,,,ba365:GainsOnOtherFinancialOperations,40167.0
+365bank,2024,current,2024.0,13.,Goodwill,10803.0,not_found,,,ifrs-full:PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets,10914.0
+365bank,2024,current,2024.0,20.,Finančné záväzky v umorovanej hodnote,4055968.0,not_found,,,ifrs-full:FinancialLiabilitiesAtAmortisedCost,4094140.0
+365bank,2024,current,2024.0,Z,Záväzky spolu,4130440.0,found,ifrs-full:Liabilities,365bank_2025_rocna_financna_sprava_12547181,,
+365bank,2024,current,2024.0,VI,Vlastné imanie,550571.0,found,ifrs-full:Equity,365bank_2025_rocna_financna_sprava_12547181,,
+365bank,2024,current,2024.0,P,Záväzky a vlastné imanie spolu,4681011.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,365bank_2025_rocna_financna_sprava_12547181,,
+365bank,2024,current,2024.0,1,Výnosy z poplatkov a provízií,99775.0,found,ifrs-full:FeeAndCommissionIncome,365bank_2025_rocna_financna_sprava_12547181,,
+365bank,2024,current,2024.0,a.,Náklady na poplatky a provízie,-23353.0,found,ifrs-full:FeeAndCommissionExpense,365bank_2025_rocna_financna_sprava_12547181,,
+365bank,2024,current,2024.0,2,Výnosy z úrokov,191897.0,not_found,,,ifrs-full:InterestRevenueCalculatedUsingEffectiveInterestMethod,191131.0
+365bank,2024,current,2024.0,b.,Náklady na úroky,-47757.0,found,ifrs-full:InterestExpense,365bank_2025_rocna_financna_sprava_12547181,,
+365bank,2024,current,2024.0,h.,Personálne náklady,-62557.0,found,ifrs-full:EmployeeBenefitsExpense,365bank_2025_rocna_financna_sprava_12547181,,
+365bank,2024,current,2024.0,i.,Odpisy,-16154.0,found,ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense ifrs-full:DepreciationAndAmortisationExpense,365bank_2025_rocna_financna_sprava_12547181,,
+365bank,2024,current,2024.0,j.,Administratívne náklady,-42712.0,found,ifrs-full:AdministrativeExpense,365bank_2025_rocna_financna_sprava_12547181,,
+365bank,2024,current,2024.0,n.,Daň z príjmov,-41768.0,found_tax_plus_levy,IncomeTaxExpenseContinuingOperations 17881 + odvod 23887,,,
+365bank,2024,current,2024.0,B,Zisk alebo strata za obdobie,69897.0,found,ifrs-full:ProfitLoss,365bank_2025_rocna_financna_sprava_12547181,,
+365bank,2024,prior,2023.0,1.,Peňažné prostriedky a ekvivalenty,438490.0,found,ifrs-full:CashAndBankBalancesAtCentralBanks,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2024,prior,2023.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,193062.0,not_found,,,ifrs-full:FinancialAssetsAtFairValueThroughProfitOrLossMandatorilyMeasuredAtFairValue,192884.0
+365bank,2024,prior,2023.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,23527.0,not_found,,,ifrs-full:ProceedsFromSalesOrMaturityOfFinancialInstrumentsClassifiedAsInvestingActivities,25000.0
+365bank,2024,prior,2023.0,6.,Finančný majetok v umorovanej hodnote,3365814.0,not_found,,,ifrs-full:FinancialAssetsAtAmortisedCost,3655814.0
+365bank,2024,prior,2023.0,11.,Dlhodobý hmotný majetok,20453.0,not_found,,,ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities,19962.0
+365bank,2024,prior,2023.0,12.,Dlhodobý nehmotný majetok,49680.0,not_found,,,ifrs-full:PropertyPlantAndEquipment,52142.0
+365bank,2024,prior,2023.0,13.,Goodwill,10803.0,not_found,,,ifrs-full:AdjustmentsForIncreaseDecreaseInTradeAndOtherPayables,10429.0
+365bank,2024,prior,2023.0,20.,Finančné záväzky v umorovanej hodnote,3874439.0,not_found,,,ifrs-full:FinancialLiabilitiesAtAmortisedCost,3915060.0
+365bank,2024,prior,2023.0,Z,Záväzky spolu,3949831.0,found,ifrs-full:Liabilities,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2024,prior,2023.0,VI,Vlastné imanie,688986.0,found,ifrs-full:Equity,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2024,prior,2023.0,P,Záväzky a vlastné imanie spolu,4638817.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2024,prior,2023.0,1,Výnosy z poplatkov a provízií,94466.0,found,ifrs-full:FeeAndCommissionIncome,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2024,prior,2023.0,a.,Náklady na poplatky a provízie,-27662.0,found,ifrs-full:FeeAndCommissionExpense,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2024,prior,2023.0,2,Výnosy z úrokov,174496.0,not_found,,,ifrs-full:InterestRevenueCalculatedUsingEffectiveInterestMethod,174488.0
+365bank,2024,prior,2023.0,b.,Náklady na úroky,-31380.0,found,ifrs-full:InterestExpense,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2024,prior,2023.0,h.,Personálne náklady,-63110.0,found,ifrs-full:EmployeeBenefitsExpense,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2024,prior,2023.0,i.,Odpisy,-16655.0,found,ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense ifrs-full:DepreciationAndAmortisationExpense,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2024,prior,2023.0,j.,Administratívne náklady,-46435.0,found,ifrs-full:AdministrativeExpense,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2024,prior,2023.0,n.,Daň z príjmov,-16843.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2024,prior,2023.0,B,Zisk alebo strata za obdobie,80980.0,found,ifrs-full:ProfitLoss ifrs-full:ProfitLossAttributableToOwnersOfParent,365bank_2023_rocna_financna_sprava_10793762,,
+365bank,2025,,,,,,scan_no_text,,,,
+csob,2020,,,,,,scan_no_text,,,,
+csob,2021,,,,,,scan_no_text,,,,
+tatra,2020,current,2020.0,1.,Peňažné prostriedky a ekvivalenty,1688116.0,not_found,,,ifrs-full:CashAndBankBalancesAtCentralBanks,1572152.0
+tatra,2020,current,2020.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,74440.0,not_found,,,ifrs-full:Provisions,70739.0
+tatra,2020,current,2020.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,221211.0,found,ifrs-full:FinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2020,current,2020.0,6.,Finančný majetok v umorovanej hodnote,13371275.0,not_found,,,ifrs-full:FinancialAssetsAtAmortisedCost,13345050.0
+tatra,2020,current,2020.0,11.,Dlhodobý hmotný majetok,60008.0,not_found,,,ifrs-full:IntangibleAssetsAndGoodwill,57265.0
+tatra,2020,current,2020.0,12.,Dlhodobý nehmotný majetok,45046.0,not_found,,,ifrs-full:AdjustmentsForIncreaseDecreaseInFinancialLiabilitiesHeldForTrading,-42683.0
+tatra,2020,current,2020.0,13.,Goodwill,12219.0,not_found,,,ifrs-full:OtherAdjustmentsForNoncashItems,13205.0
+tatra,2020,current,2020.0,20.,Finančné záväzky v umorovanej hodnote,13902310.0,not_found,,,ifrs-full:FinancialLiabilitiesAtAmortisedCost,14089060.0
+tatra,2020,current,2020.0,Z,Záväzky spolu,14295485.0,found,ifrs-full:Liabilities,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2020,current,2020.0,VI,Vlastné imanie,1345246.0,found,ifrs-full:Equity,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2020,current,2020.0,P,Záväzky a vlastné imanie spolu,15640731.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2020,current,2020.0,1,Výnosy z poplatkov a provízií,183757.0,found,ifrs-full:FeeAndCommissionIncome,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2020,current,2020.0,a.,Náklady na poplatky a provízie,-51104.0,found,ifrs-full:FeeAndCommissionExpense,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2020,current,2020.0,2,Výnosy z úrokov,301057.0,not_found,,,ifrs-full:AdjustmentsForInterestIncome,301067.0
+tatra,2020,current,2020.0,b.,Náklady na úroky,-9377.0,found,ifrs-full:AdjustmentsForInterestExpense ifrs-full:InterestExpense,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2020,current,2020.0,h.,Personálne náklady,-134915.0,not_found,,,ifrs-full:FeeAndCommissionIncomeExpense,132653.0
+tatra,2020,current,2020.0,i.,Odpisy,-29677.0,found,ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2020,current,2020.0,j.,Administratívne náklady,-97858.0,not_found,,,ifrs-full:ProfitLoss,105707.0
+tatra,2020,current,2020.0,n.,Daň z príjmov,-34277.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2020,current,2020.0,B,Zisk alebo strata za obdobie,105707.0,found,Tatra:ProfitOrLossForReportingPeriod ifrs-full:ProfitLoss,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2021,current,2021.0,1.,Peňažné prostriedky a ekvivalenty,4187393.0,not_found,,,ifrs-full:CashAndBankBalancesAtCentralBanks,4067786.0
+tatra,2021,current,2021.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,107384.0,not_found,,,ifrs-full:PropertyPlantAndEquipment,96252.0
+tatra,2021,current,2021.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,341203.0,found,ifrs-full:FinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2021,current,2021.0,6.,Finančný majetok v umorovanej hodnote,14582818.0,not_found,,,ifrs-full:FinancialAssetsAtAmortisedCost,14534893.0
+tatra,2021,current,2021.0,11.,Dlhodobý hmotný majetok,48030.0,not_found,,,ifrs-full:IncomeTaxExpenseContinuingOperations,48248.0
+tatra,2021,current,2021.0,12.,Dlhodobý nehmotný majetok,52896.0,not_found,,,ifrs-full:FeeAndCommissionExpense,51712.0
+tatra,2021,current,2021.0,13.,Goodwill,12875.0,not_found,,,ifrs-full:CurrentTaxLiabilities,13211.0
+tatra,2021,current,2021.0,20.,Finančné záväzky v umorovanej hodnote,17708296.0,not_found,,,ifrs-full:FinancialLiabilitiesAtAmortisedCost,17893555.0
+tatra,2021,current,2021.0,Z,Záväzky spolu,18078718.0,found,ifrs-full:Liabilities,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2021,current,2021.0,VI,Vlastné imanie,1432806.0,found,ifrs-full:Equity,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2021,current,2021.0,P,Záväzky a vlastné imanie spolu,19511524.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2021,current,2021.0,1,Výnosy z poplatkov a provízií,206398.0,found,ifrs-full:FeeAndCommissionIncome,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2021,current,2021.0,a.,Náklady na poplatky a provízie,-51712.0,found,ifrs-full:FeeAndCommissionExpense,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2021,current,2021.0,2,Výnosy z úrokov,319959.0,found,ifrs-full:AdjustmentsForInterestIncome,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2021,current,2021.0,b.,Náklady na úroky,-20146.0,found,ifrs-full:AdjustmentsForInterestExpense ifrs-full:InterestExpense,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2021,current,2021.0,h.,Personálne náklady,-129309.0,not_found,,,ifrs-full:FeeAndCommissionIncomeExpense,154686.0
+tatra,2021,current,2021.0,i.,Odpisy,-32907.0,found,ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2021,current,2021.0,j.,Administratívne náklady,-78295.0,not_found,,,ifrs-full:Provisions,78386.0
+tatra,2021,current,2021.0,n.,Daň z príjmov,-48248.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2021,current,2021.0,B,Zisk alebo strata za obdobie,162054.0,found,Tatra:ProfitOrLossForReportingPeriod ifrs-full:ProfitLoss tbkas:ProfitOrLossForReportingPeriod,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2021,prior,2020.0,1.,Peňažné prostriedky a ekvivalenty,1688116.0,not_found,,,ifrs-full:CashAndBankBalancesAtCentralBanks,1572152.0
+tatra,2021,prior,2020.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,74440.0,not_found,,,ifrs-full:Provisions,70739.0
+tatra,2021,prior,2020.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,221211.0,found,ifrs-full:FinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2021,prior,2020.0,6.,Finančný majetok v umorovanej hodnote,13371275.0,not_found,,,ifrs-full:FinancialAssetsAtAmortisedCost,13345050.0
+tatra,2021,prior,2020.0,11.,Dlhodobý hmotný majetok,60008.0,not_found,,,ifrs-full:IntangibleAssetsAndGoodwill,57265.0
+tatra,2021,prior,2020.0,12.,Dlhodobý nehmotný majetok,45046.0,not_found,,,ifrs-full:AdjustmentsForIncreaseDecreaseInFinancialLiabilitiesHeldForTrading,-42683.0
+tatra,2021,prior,2020.0,13.,Goodwill,12219.0,not_found,,,ifrs-full:OtherAdjustmentsForNoncashItems,13205.0
+tatra,2021,prior,2020.0,20.,Finančné záväzky v umorovanej hodnote,13902310.0,not_found,,,ifrs-full:FinancialLiabilitiesAtAmortisedCost,14089060.0
+tatra,2021,prior,2020.0,Z,Záväzky spolu,14295485.0,found,ifrs-full:Liabilities,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2021,prior,2020.0,VI,Vlastné imanie,1345246.0,found,ifrs-full:Equity,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2021,prior,2020.0,P,Záväzky a vlastné imanie spolu,15640731.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2021,prior,2020.0,1,Výnosy z poplatkov a provízií,183757.0,found,ifrs-full:FeeAndCommissionIncome,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2021,prior,2020.0,a.,Náklady na poplatky a provízie,-51104.0,found,ifrs-full:FeeAndCommissionExpense,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2021,prior,2020.0,2,Výnosy z úrokov,301057.0,not_found,,,ifrs-full:AdjustmentsForInterestIncome,301067.0
+tatra,2021,prior,2020.0,b.,Náklady na úroky,-9377.0,found,ifrs-full:AdjustmentsForInterestExpense ifrs-full:InterestExpense,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2021,prior,2020.0,h.,Personálne náklady,-134915.0,not_found,,,ifrs-full:FeeAndCommissionIncomeExpense,132653.0
+tatra,2021,prior,2020.0,i.,Odpisy,-29677.0,found,ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2021,prior,2020.0,j.,Administratívne náklady,-97858.0,not_found,,,ifrs-full:ProfitLoss,105707.0
+tatra,2021,prior,2020.0,n.,Daň z príjmov,-34277.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2021,prior,2020.0,B,Zisk alebo strata za obdobie,105707.0,found,Tatra:ProfitOrLossForReportingPeriod ifrs-full:ProfitLoss,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2022,current,2022.0,1.,Peňažné prostriedky a ekvivalenty,4648553.0,not_found,,,ifrs-full:CashAndBankBalancesAtCentralBanks,4435285.0
+tatra,2022,current,2022.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,80382.0,not_found,,,ifrs-full:DerivativeFinancialLiabilitiesHeldForHedging,79209.0
+tatra,2022,current,2022.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,186047.0,found,ifrs-full:FinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,tatra_2022_rocna_financna_sprava_9985209,,
+tatra,2022,current,2022.0,6.,Finančný majetok v umorovanej hodnote,16540527.0,not_found,,,ifrs-full:FinancialAssetsAtAmortisedCost,16527447.0
+tatra,2022,current,2022.0,11.,Dlhodobý hmotný majetok,47682.0,not_found,,,ifrs-full:FinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsHeldForTrading,47246.0
+tatra,2022,current,2022.0,12.,Dlhodobý nehmotný majetok,51872.0,not_found,,,ifrs-full:FinancialLiabilitiesAtFairValueThroughProfitOrLossClassifiedAsHeldForTrading,53705.0
+tatra,2022,current,2022.0,13.,Goodwill,12875.0,not_found,,,ifrs-full:PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities,13098.0
+tatra,2022,current,2022.0,20.,Finančné záväzky v umorovanej hodnote,19808283.0,not_found,,,ifrs-full:FinancialLiabilitiesAtAmortisedCost,19873984.0
+tatra,2022,current,2022.0,Z,Záväzky spolu,20240365.0,found,ifrs-full:Liabilities,tatra_2022_rocna_financna_sprava_9985209,,
+tatra,2022,current,2022.0,VI,Vlastné imanie,1484450.0,found,ifrs-full:Equity,tatra_2022_rocna_financna_sprava_9985209,,
+tatra,2022,current,2022.0,P,Záväzky a vlastné imanie spolu,21724815.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,tatra_2022_rocna_financna_sprava_9985209,,
+tatra,2022,current,2022.0,1,Výnosy z poplatkov a provízií,218274.0,found,ifrs-full:FeeAndCommissionIncome,tatra_2022_rocna_financna_sprava_9985209,,
+tatra,2022,current,2022.0,a.,Náklady na poplatky a provízie,-60361.0,found,ifrs-full:FeeAndCommissionExpense,tatra_2022_rocna_financna_sprava_9985209,,
+tatra,2022,current,2022.0,2,Výnosy z úrokov,351604.0,found,ifrs-full:AdjustmentsForInterestIncome,tatra_2022_rocna_financna_sprava_9985209,,
+tatra,2022,current,2022.0,b.,Náklady na úroky,-30024.0,found,ifrs-full:AdjustmentsForInterestExpense ifrs-full:InterestExpense,tatra_2022_rocna_financna_sprava_9985209,,
+tatra,2022,current,2022.0,h.,Personálne náklady,-140718.0,not_found,,,ifrs-full:FeeAndCommissionIncomeExpense,157913.0
+tatra,2022,current,2022.0,i.,Odpisy,-35120.0,found,ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense,tatra_2022_rocna_financna_sprava_9985209,,
+tatra,2022,current,2022.0,j.,Administratívne náklady,-79457.0,not_found,,,ifrs-full:DerivativeFinancialLiabilitiesHeldForHedging,79209.0
+tatra,2022,current,2022.0,n.,Daň z príjmov,-44995.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,tatra_2022_rocna_financna_sprava_9985209,,
+tatra,2022,current,2022.0,B,Zisk alebo strata za obdobie,186775.0,found,ifrs-full:ProfitLoss ifrs-full:RetainedEarningsProfitLossForReportingPeriod tbkas:ProfitOrLossForReportingPeriod,tatra_2022_rocna_financna_sprava_9985209,,
+tatra,2022,prior,2021.0,1.,Peňažné prostriedky a ekvivalenty,4187393.0,not_found,,,ifrs-full:CashAndBankBalancesAtCentralBanks,4067786.0
+tatra,2022,prior,2021.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,107384.0,not_found,,,ifrs-full:PropertyPlantAndEquipment,96252.0
+tatra,2022,prior,2021.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,341203.0,found,ifrs-full:FinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2022,prior,2021.0,6.,Finančný majetok v umorovanej hodnote,14582818.0,not_found,,,ifrs-full:FinancialAssetsAtAmortisedCost,14534893.0
+tatra,2022,prior,2021.0,11.,Dlhodobý hmotný majetok,48030.0,not_found,,,ifrs-full:IncomeTaxExpenseContinuingOperations,48248.0
+tatra,2022,prior,2021.0,12.,Dlhodobý nehmotný majetok,52896.0,not_found,,,ifrs-full:FeeAndCommissionExpense,51712.0
+tatra,2022,prior,2021.0,13.,Goodwill,12875.0,not_found,,,ifrs-full:CurrentTaxLiabilities,13211.0
+tatra,2022,prior,2021.0,20.,Finančné záväzky v umorovanej hodnote,17708296.0,not_found,,,ifrs-full:FinancialLiabilitiesAtAmortisedCost,17893555.0
+tatra,2022,prior,2021.0,Z,Záväzky spolu,18078718.0,found,ifrs-full:Liabilities,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2022,prior,2021.0,VI,Vlastné imanie,1432806.0,found,ifrs-full:Equity,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2022,prior,2021.0,P,Záväzky a vlastné imanie spolu,19511524.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2022,prior,2021.0,1,Výnosy z poplatkov a provízií,206398.0,found,ifrs-full:FeeAndCommissionIncome,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2022,prior,2021.0,a.,Náklady na poplatky a provízie,-51712.0,found,ifrs-full:FeeAndCommissionExpense,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2022,prior,2021.0,2,Výnosy z úrokov,319959.0,found,ifrs-full:AdjustmentsForInterestIncome,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2022,prior,2021.0,b.,Náklady na úroky,-20146.0,found,ifrs-full:AdjustmentsForInterestExpense ifrs-full:InterestExpense,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2022,prior,2021.0,h.,Personálne náklady,-129309.0,not_found,,,ifrs-full:FeeAndCommissionIncomeExpense,154686.0
+tatra,2022,prior,2021.0,i.,Odpisy,-32907.0,found,ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2022,prior,2021.0,j.,Administratívne náklady,-78295.0,not_found,,,ifrs-full:Provisions,78386.0
+tatra,2022,prior,2021.0,n.,Daň z príjmov,-48248.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2022,prior,2021.0,B,Zisk alebo strata za obdobie,162054.0,found,Tatra:ProfitOrLossForReportingPeriod ifrs-full:ProfitLoss tbkas:ProfitOrLossForReportingPeriod,tatra_2021_rocna_financna_sprava_9191561,,
+tatra,2023,current,2023.0,1.,Peňažné prostriedky a ekvivalenty,4177670.0,not_found,,,ifrs-full:CashAndBankBalancesAtCentralBanks,3954534.0
+tatra,2023,current,2023.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,66213.0,not_found,,,ifrs-full:IntangibleAssetsAndGoodwill,66969.0
+tatra,2023,current,2023.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,103690.0,found,ifrs-full:FinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,tatra_2023_rocna_financna_sprava_10774081,,
+tatra,2023,current,2023.0,6.,Finančný majetok v umorovanej hodnote,17563502.0,not_found,,,ifrs-full:FinancialAssetsAtAmortisedCost,17553173.0
+tatra,2023,current,2023.0,11.,Dlhodobý hmotný majetok,48885.0,not_found,,,ifrs-full:DerivativeFinancialAssetsHeldForHedging,48344.0
+tatra,2023,current,2023.0,12.,Dlhodobý nehmotný majetok,54094.0,not_found,,,ifrs-full:IncomeTaxesPaidClassifiedAsOperatingActivities,54869.0
+tatra,2023,current,2023.0,13.,Goodwill,12875.0,not_found,,,ifrs-full:PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities,12891.0
+tatra,2023,current,2023.0,20.,Finančné záväzky v umorovanej hodnote,20118092.0,not_found,,,ifrs-full:FinancialLiabilitiesAtAmortisedCost,20253582.0
+tatra,2023,current,2023.0,Z,Záväzky spolu,20608815.0,found,ifrs-full:Liabilities,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2023,current,2023.0,VI,Vlastné imanie,1622332.0,found,ifrs-full:Equity,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2023,current,2023.0,P,Záväzky a vlastné imanie spolu,22231147.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,tatra_2023_rocna_financna_sprava_10774081,,
+tatra,2023,current,2023.0,1,Výnosy z poplatkov a provízií,232100.0,found,ifrs-full:FeeAndCommissionIncome,tatra_2023_rocna_financna_sprava_10774081,,
+tatra,2023,current,2023.0,a.,Náklady na poplatky a provízie,-65133.0,found,ifrs-full:FeeAndCommissionExpense,tatra_2023_rocna_financna_sprava_10774081,,
+tatra,2023,current,2023.0,2,Výnosy z úrokov,709383.0,found,ifrs-full:AdjustmentsForInterestIncome,tatra_2023_rocna_financna_sprava_10774081,,
+tatra,2023,current,2023.0,b.,Náklady na úroky,-305060.0,found,ifrs-full:AdjustmentsForInterestExpense ifrs-full:InterestExpense,tatra_2023_rocna_financna_sprava_10774081,,
+tatra,2023,current,2023.0,h.,Personálne náklady,-160535.0,not_found,,,ifrs-full:InterestPaidClassifiedAsOperatingActivities,166133.0
+tatra,2023,current,2023.0,i.,Odpisy,-35807.0,found,ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense,tatra_2023_rocna_financna_sprava_10774081,,
+tatra,2023,current,2023.0,j.,Administratívne náklady,-84395.0,not_found,,,tbkas:DividendsRecognisedAsDistributionsToOwnersOrdinaryShares,87584.0
+tatra,2023,current,2023.0,n.,Daň z príjmov,-63722.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,tatra_2023_rocna_financna_sprava_10774081,,
+tatra,2023,current,2023.0,B,Zisk alebo strata za obdobie,237160.0,found,ifrs-full:ProfitLoss ifrs-full:RetainedEarningsProfitLossForReportingPeriod,tatra_2023_rocna_financna_sprava_10774081,,
+tatra,2023,prior,2022.0,1.,Peňažné prostriedky a ekvivalenty,4648553.0,not_found,,,ifrs-full:CashAndBankBalancesAtCentralBanks,4435285.0
+tatra,2023,prior,2022.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,80382.0,not_found,,,ifrs-full:DerivativeFinancialLiabilitiesHeldForHedging,79209.0
+tatra,2023,prior,2022.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,186047.0,found,ifrs-full:FinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,tatra_2022_rocna_financna_sprava_9985209,,
+tatra,2023,prior,2022.0,6.,Finančný majetok v umorovanej hodnote,16540527.0,not_found,,,ifrs-full:FinancialAssetsAtAmortisedCost,16527447.0
+tatra,2023,prior,2022.0,11.,Dlhodobý hmotný majetok,47682.0,not_found,,,ifrs-full:FinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsHeldForTrading,47246.0
+tatra,2023,prior,2022.0,12.,Dlhodobý nehmotný majetok,51872.0,not_found,,,ifrs-full:FinancialLiabilitiesAtFairValueThroughProfitOrLossClassifiedAsHeldForTrading,53705.0
+tatra,2023,prior,2022.0,13.,Goodwill,12875.0,not_found,,,ifrs-full:PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities,13098.0
+tatra,2023,prior,2022.0,20.,Finančné záväzky v umorovanej hodnote,19808283.0,not_found,,,ifrs-full:FinancialLiabilitiesAtAmortisedCost,19873984.0
+tatra,2023,prior,2022.0,Z,Záväzky spolu,20240365.0,found,ifrs-full:Liabilities,tatra_2022_rocna_financna_sprava_9985209,,
+tatra,2023,prior,2022.0,VI,Vlastné imanie,1484450.0,found,ifrs-full:Equity,tatra_2022_rocna_financna_sprava_9985209,,
+tatra,2023,prior,2022.0,P,Záväzky a vlastné imanie spolu,21724815.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,tatra_2022_rocna_financna_sprava_9985209,,
+tatra,2023,prior,2022.0,1,Výnosy z poplatkov a provízií,218274.0,found,ifrs-full:FeeAndCommissionIncome,tatra_2022_rocna_financna_sprava_9985209,,
+tatra,2023,prior,2022.0,a.,Náklady na poplatky a provízie,-60361.0,found,ifrs-full:FeeAndCommissionExpense,tatra_2022_rocna_financna_sprava_9985209,,
+tatra,2023,prior,2022.0,2,Výnosy z úrokov,351604.0,found,ifrs-full:AdjustmentsForInterestIncome,tatra_2022_rocna_financna_sprava_9985209,,
+tatra,2023,prior,2022.0,b.,Náklady na úroky,-30024.0,found,ifrs-full:AdjustmentsForInterestExpense ifrs-full:InterestExpense,tatra_2022_rocna_financna_sprava_9985209,,
+tatra,2023,prior,2022.0,h.,Personálne náklady,-140718.0,not_found,,,ifrs-full:FeeAndCommissionIncomeExpense,157913.0
+tatra,2023,prior,2022.0,i.,Odpisy,-35120.0,found,ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense,tatra_2022_rocna_financna_sprava_9985209,,
+tatra,2023,prior,2022.0,j.,Administratívne náklady,-79457.0,not_found,,,ifrs-full:DerivativeFinancialLiabilitiesHeldForHedging,79209.0
+tatra,2023,prior,2022.0,n.,Daň z príjmov,-44995.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,tatra_2022_rocna_financna_sprava_9985209,,
+tatra,2023,prior,2022.0,B,Zisk alebo strata za obdobie,186775.0,found,ifrs-full:ProfitLoss ifrs-full:RetainedEarningsProfitLossForReportingPeriod tbkas:ProfitOrLossForReportingPeriod,tatra_2022_rocna_financna_sprava_9985209,,
+tatra,2024,current,2024.0,1.,Peňažné prostriedky a ekvivalenty,1739432.0,not_found,,,ifrs-full:Equity,1698619.0
+tatra,2024,current,2024.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,56765.0,not_found,,,ifrs-full:IncomeTaxExpenseContinuingOperations,57453.0
+tatra,2024,current,2024.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,94457.0,found,ifrs-full:FinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2024,current,2024.0,6.,Finančný majetok v umorovanej hodnote,18617708.0,not_found,,,ifrs-full:FinancialAssetsAtAmortisedCost,18630834.0
+tatra,2024,current,2024.0,11.,Dlhodobý hmotný majetok,51410.0,not_found,,,ifrs-full:DeferredTaxAssets,55763.0
+tatra,2024,current,2024.0,12.,Dlhodobý nehmotný majetok,55416.0,not_found,,,ifrs-full:DeferredTaxAssets,55763.0
+tatra,2024,current,2024.0,13.,Goodwill,12875.0,not_found,,,tbkas:CashReceiptsFromSalesOfEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivitiesMeasuredAtFairValueThroughOtherComprehensiveIncome,12000.0
+tatra,2024,current,2024.0,20.,Finančné záväzky v umorovanej hodnote,18685292.0,not_found,,,ifrs-full:FinancialAssetsAtAmortisedCost,18630834.0
+tatra,2024,current,2024.0,Z,Záväzky spolu,19204861.0,found,ifrs-full:Liabilities,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2024,current,2024.0,VI,Vlastné imanie,1698619.0,found,ifrs-full:Equity,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2024,current,2024.0,P,Záväzky a vlastné imanie spolu,20903480.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2024,current,2024.0,1,Výnosy z poplatkov a provízií,263217.0,found,ifrs-full:FeeAndCommissionIncome,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2024,current,2024.0,a.,Náklady na poplatky a provízie,-76051.0,found,ifrs-full:FeeAndCommissionExpense,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2024,current,2024.0,2,Výnosy z úrokov,808048.0,found,ifrs-full:AdjustmentsForInterestIncome,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2024,current,2024.0,b.,Náklady na úroky,-328349.0,found,ifrs-full:AdjustmentsForInterestExpense ifrs-full:InterestExpense,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2024,current,2024.0,h.,Personálne náklady,-180310.0,not_found,,,ifrs-full:FeeAndCommissionIncomeExpense,187166.0
+tatra,2024,current,2024.0,i.,Odpisy,-37257.0,found,ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2024,current,2024.0,j.,Administratívne náklady,-87916.0,not_found,,,ifrs-full:PropertyPlantAndEquipment,87420.0
+tatra,2024,current,2024.0,n.,Daň z príjmov,-136724.0,found_tax_plus_levy,IncomeTaxExpenseContinuingOperations 57453 + odvod 79271,,,
+tatra,2024,current,2024.0,B,Zisk alebo strata za obdobie,241763.0,found,ifrs-full:ProfitLoss ifrs-full:RetainedEarningsProfitLossForReportingPeriod,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2024,prior,2023.0,1.,Peňažné prostriedky a ekvivalenty,4177670.0,not_found,,,ifrs-full:CashAndBankBalancesAtCentralBanks,3954534.0
+tatra,2024,prior,2023.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,66213.0,not_found,,,ifrs-full:IntangibleAssetsAndGoodwill,66969.0
+tatra,2024,prior,2023.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,103690.0,found,ifrs-full:FinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,tatra_2023_rocna_financna_sprava_10774081,,
+tatra,2024,prior,2023.0,6.,Finančný majetok v umorovanej hodnote,17563502.0,not_found,,,ifrs-full:FinancialAssetsAtAmortisedCost,17553173.0
+tatra,2024,prior,2023.0,11.,Dlhodobý hmotný majetok,48885.0,not_found,,,ifrs-full:DerivativeFinancialAssetsHeldForHedging,48344.0
+tatra,2024,prior,2023.0,12.,Dlhodobý nehmotný majetok,54094.0,not_found,,,ifrs-full:IncomeTaxesPaidClassifiedAsOperatingActivities,54869.0
+tatra,2024,prior,2023.0,13.,Goodwill,12875.0,not_found,,,ifrs-full:PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities,12891.0
+tatra,2024,prior,2023.0,20.,Finančné záväzky v umorovanej hodnote,20118092.0,not_found,,,ifrs-full:FinancialLiabilitiesAtAmortisedCost,20253582.0
+tatra,2024,prior,2023.0,Z,Záväzky spolu,20608815.0,found,ifrs-full:Liabilities,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2024,prior,2023.0,VI,Vlastné imanie,1622332.0,found,ifrs-full:Equity,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2024,prior,2023.0,P,Záväzky a vlastné imanie spolu,22231147.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,tatra_2023_rocna_financna_sprava_10774081,,
+tatra,2024,prior,2023.0,1,Výnosy z poplatkov a provízií,232100.0,found,ifrs-full:FeeAndCommissionIncome,tatra_2023_rocna_financna_sprava_10774081,,
+tatra,2024,prior,2023.0,a.,Náklady na poplatky a provízie,-65133.0,found,ifrs-full:FeeAndCommissionExpense,tatra_2023_rocna_financna_sprava_10774081,,
+tatra,2024,prior,2023.0,2,Výnosy z úrokov,709383.0,found,ifrs-full:AdjustmentsForInterestIncome,tatra_2023_rocna_financna_sprava_10774081,,
+tatra,2024,prior,2023.0,b.,Náklady na úroky,-305060.0,found,ifrs-full:AdjustmentsForInterestExpense ifrs-full:InterestExpense,tatra_2023_rocna_financna_sprava_10774081,,
+tatra,2024,prior,2023.0,h.,Personálne náklady,-160535.0,not_found,,,ifrs-full:InterestPaidClassifiedAsOperatingActivities,166133.0
+tatra,2024,prior,2023.0,i.,Odpisy,-35807.0,found,ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense,tatra_2023_rocna_financna_sprava_10774081,,
+tatra,2024,prior,2023.0,j.,Administratívne náklady,-84395.0,not_found,,,tbkas:DividendsRecognisedAsDistributionsToOwnersOrdinaryShares,87584.0
+tatra,2024,prior,2023.0,n.,Daň z príjmov,-63722.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,tatra_2023_rocna_financna_sprava_10774081,,
+tatra,2024,prior,2023.0,B,Zisk alebo strata za obdobie,237160.0,found,ifrs-full:ProfitLoss ifrs-full:RetainedEarningsProfitLossForReportingPeriod,tatra_2023_rocna_financna_sprava_10774081,,
+tatra,2025,current,2025.0,1.,Peňažné prostriedky a ekvivalenty,1543108.0,not_found,,,tbkas:AdjustmentsForIncreaseDecreaseInDepositsFromCustomersAndBanks,1566145.0
+tatra,2025,current,2025.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,62335.0,not_found,,,ifrs-full:Provisions,63775.0
+tatra,2025,current,2025.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,48535.0,found,ifrs-full:FinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,tatra_2025_rocna_financna_sprava_12530354,,
+tatra,2025,current,2025.0,6.,Finančný majetok v umorovanej hodnote,21134402.0,not_found,,,ifrs-full:FinancialAssetsAtAmortisedCost,21116999.0
+tatra,2025,current,2025.0,11.,Dlhodobý hmotný majetok,69052.0,not_found,,,ifrs-full:PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets,70718.0
+tatra,2025,current,2025.0,12.,Dlhodobý nehmotný majetok,61575.0,not_found,,,ifrs-full:Provisions,63775.0
+tatra,2025,current,2025.0,13.,Goodwill,12875.0,not_found,,,ifrs-full:GainsLossesOnFinancialAssetsAtAmortisedCost,-13017.0
+tatra,2025,current,2025.0,20.,Finančné záväzky v umorovanej hodnote,20908414.0,not_found,,,ifrs-full:FinancialLiabilitiesAtAmortisedCost,21041801.0
+tatra,2025,current,2025.0,Z,Záväzky spolu,21351759.0,found,ifrs-full:Liabilities,tatra_2025_rocna_financna_sprava_12530354,,
+tatra,2025,current,2025.0,VI,Vlastné imanie,1771718.0,found,ifrs-full:Equity,tatra_2025_rocna_financna_sprava_12530354,,
+tatra,2025,current,2025.0,P,Záväzky a vlastné imanie spolu,23123477.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,tatra_2025_rocna_financna_sprava_12530354,,
+tatra,2025,current,2025.0,1,Výnosy z poplatkov a provízií,280236.0,found,ifrs-full:FeeAndCommissionIncome,tatra_2025_rocna_financna_sprava_12530354,,
+tatra,2025,current,2025.0,a.,Náklady na poplatky a provízie,-96297.0,found,ifrs-full:FeeAndCommissionExpense,tatra_2025_rocna_financna_sprava_12530354,,
+tatra,2025,current,2025.0,2,Výnosy z úrokov,762727.0,found,ifrs-full:AdjustmentsForInterestIncome,tatra_2025_rocna_financna_sprava_12530354,,
+tatra,2025,current,2025.0,b.,Náklady na úroky,-223204.0,found,ifrs-full:AdjustmentsForInterestExpense ifrs-full:InterestExpense,tatra_2025_rocna_financna_sprava_12530354,,
+tatra,2025,current,2025.0,h.,Personálne náklady,-199640.0,not_found,,,tbkas:ProfitDistribution,-194350.0
+tatra,2025,current,2025.0,i.,Odpisy,-43080.0,found,ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense,tatra_2025_rocna_financna_sprava_12530354,,
+tatra,2025,current,2025.0,j.,Administratívne náklady,-95410.0,not_found,,,ifrs-full:FeeAndCommissionExpense,96297.0
+tatra,2025,current,2025.0,n.,Daň z príjmov,-129843.0,found_tax_plus_levy,IncomeTaxExpenseContinuingOperations 78986 + odvod 50857,,,
+tatra,2025,current,2025.0,B,Zisk alebo strata za obdobie,265906.0,found,ifrs-full:ProfitLoss ifrs-full:RetainedEarningsProfitLossForReportingPeriod,tatra_2025_rocna_financna_sprava_12530354,,
+tatra,2025,prior,2024.0,1.,Peňažné prostriedky a ekvivalenty,1739432.0,not_found,,,ifrs-full:Equity,1698619.0
+tatra,2025,prior,2024.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,56765.0,not_found,,,ifrs-full:IncomeTaxExpenseContinuingOperations,57453.0
+tatra,2025,prior,2024.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,94457.0,found,ifrs-full:FinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2025,prior,2024.0,6.,Finančný majetok v umorovanej hodnote,18617708.0,not_found,,,ifrs-full:FinancialAssetsAtAmortisedCost,18630834.0
+tatra,2025,prior,2024.0,11.,Dlhodobý hmotný majetok,51410.0,not_found,,,ifrs-full:DeferredTaxAssets,55763.0
+tatra,2025,prior,2024.0,12.,Dlhodobý nehmotný majetok,55416.0,not_found,,,ifrs-full:DeferredTaxAssets,55763.0
+tatra,2025,prior,2024.0,13.,Goodwill,12875.0,not_found,,,tbkas:CashReceiptsFromSalesOfEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivitiesMeasuredAtFairValueThroughOtherComprehensiveIncome,12000.0
+tatra,2025,prior,2024.0,20.,Finančné záväzky v umorovanej hodnote,18685292.0,not_found,,,ifrs-full:FinancialAssetsAtAmortisedCost,18630834.0
+tatra,2025,prior,2024.0,Z,Záväzky spolu,19204861.0,found,ifrs-full:Liabilities,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2025,prior,2024.0,VI,Vlastné imanie,1698619.0,found,ifrs-full:Equity,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2025,prior,2024.0,P,Záväzky a vlastné imanie spolu,20903480.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2025,prior,2024.0,1,Výnosy z poplatkov a provízií,263217.0,found,ifrs-full:FeeAndCommissionIncome,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2025,prior,2024.0,a.,Náklady na poplatky a provízie,-76051.0,found,ifrs-full:FeeAndCommissionExpense,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2025,prior,2024.0,2,Výnosy z úrokov,808048.0,found,ifrs-full:AdjustmentsForInterestIncome,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2025,prior,2024.0,b.,Náklady na úroky,-328349.0,found,ifrs-full:AdjustmentsForInterestExpense ifrs-full:InterestExpense,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2025,prior,2024.0,h.,Personálne náklady,-180310.0,not_found,,,ifrs-full:FeeAndCommissionIncomeExpense,187166.0
+tatra,2025,prior,2024.0,i.,Odpisy,-37257.0,found,ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense,tatra_2024_rocna_financna_sprava_11628939,,
+tatra,2025,prior,2024.0,j.,Administratívne náklady,-87916.0,not_found,,,ifrs-full:PropertyPlantAndEquipment,87420.0
+tatra,2025,prior,2024.0,n.,Daň z príjmov,-136724.0,found_tax_plus_levy,IncomeTaxExpenseContinuingOperations 57453 + odvod 79271,,,
+tatra,2025,prior,2024.0,B,Zisk alebo strata za obdobie,241763.0,found,ifrs-full:ProfitLoss ifrs-full:RetainedEarningsProfitLossForReportingPeriod,tatra_2024_rocna_financna_sprava_11628939,,
+vub,2020,current,2020.0,1.,Peňažné prostriedky a ekvivalenty,1571642.0,found,ifrs-full:CashAndCashEquivalents,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2020,current,2020.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,86134.0,not_found,,,ifrs-full:FinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsHeldForTrading,85423.0
+vub,2020,current,2020.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,1618067.0,found,ifrs-full:FinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2020,current,2020.0,6.,Finančný majetok v umorovanej hodnote,15445276.0,not_found,,,VUB:FinancialAssetsAtAmortisedCostDueFromCustomers,15239856.0
+vub,2020,current,2020.0,11.,Dlhodobý hmotný majetok,109482.0,not_found,,,ifrs-full:ProfitLossBeforeTax,109141.0
+vub,2020,current,2020.0,12.,Dlhodobý nehmotný majetok,129527.0,found,ifrs-full:IntangibleAssetsOtherThanGoodwill,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2020,current,2020.0,13.,Goodwill,29305.0,found,ifrs-full:Goodwill,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2020,current,2020.0,20.,Finančné záväzky v umorovanej hodnote,17039349.0,not_found,,,ifrs-full:Liabilities,17521280.0
+vub,2020,current,2020.0,Z,Záväzky spolu,17521280.0,found,ifrs-full:Liabilities,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2020,current,2020.0,VI,Vlastné imanie,1706939.0,found,ifrs-full:Equity,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2020,current,2020.0,P,Záväzky a vlastné imanie spolu,19228219.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2020,current,2020.0,1,Výnosy z poplatkov a provízií,163149.0,found,ifrs-full:FeeAndCommissionIncome,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2020,current,2020.0,a.,Náklady na poplatky a provízie,-28514.0,found,ifrs-full:FeeAndCommissionExpense,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2020,current,2020.0,2,Výnosy z úrokov,332718.0,found,ifrs-full:AdjustmentsForInterestIncome,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2020,current,2020.0,b.,Náklady na úroky,-37899.0,found,VUB:InterestAndSimilarExpense ifrs-full:AdjustmentsForInterestExpense,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2020,current,2020.0,h.,Personálne náklady,-126630.0,found,ifrs-full:EmployeeBenefitsExpense,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2020,current,2020.0,i.,Odpisy,-30504.0,not_found,,,VUB:SpecialLevyOfSelectedFinancialInstitution,31038.0
+vub,2020,current,2020.0,j.,Administratívne náklady,-73837.0,found,ifrs-full:GeneralAndAdministrativeExpense,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2020,current,2020.0,n.,Daň z príjmov,-26447.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2020,current,2020.0,B,Zisk alebo strata za obdobie,82694.0,found,ifrs-full:ProfitLoss,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,current,2021.0,1.,Peňažné prostriedky a ekvivalenty,2612787.0,found,ifrs-full:CashAndCashEquivalents,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,current,2021.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,37380.0,not_found,,,VUB:InterestAndSimilarExpense,37345.0
+vub,2021,current,2021.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,1671403.0,found,ifrs-full:FinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,current,2021.0,6.,Finančný majetok v umorovanej hodnote,18479268.0,not_found,,,VUB:FinancialAssetsAtAmortisedCostDueFromCustomers,16659876.0
+vub,2021,current,2021.0,11.,Dlhodobý hmotný majetok,108850.0,not_found,,,ifrs-full:ComprehensiveIncome,110176.0
+vub,2021,current,2021.0,12.,Dlhodobý nehmotný majetok,131776.0,found,ifrs-full:IntangibleAssetsOtherThanGoodwill,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,current,2021.0,13.,Goodwill,29305.0,found,ifrs-full:Goodwill,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,current,2021.0,20.,Finančné záväzky v umorovanej hodnote,21096769.0,not_found,,,ifrs-full:Liabilities,21507931.0
+vub,2021,current,2021.0,Z,Záväzky spolu,21507931.0,found,ifrs-full:Liabilities,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,current,2021.0,VI,Vlastné imanie,1734924.0,found,ifrs-full:Equity,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,current,2021.0,P,Záväzky a vlastné imanie spolu,23242855.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,current,2021.0,1,Výnosy z poplatkov a provízií,176382.0,found,ifrs-full:FeeAndCommissionIncome,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,current,2021.0,a.,Náklady na poplatky a provízie,-29004.0,found,ifrs-full:FeeAndCommissionExpense,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,current,2021.0,2,Výnosy z úrokov,324803.0,found,ifrs-full:AdjustmentsForInterestIncome,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,current,2021.0,b.,Náklady na úroky,-37345.0,found,VUB:InterestAndSimilarExpense ifrs-full:AdjustmentsForInterestExpense,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,current,2021.0,h.,Personálne náklady,-126078.0,found,ifrs-full:EmployeeBenefitsExpense,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,current,2021.0,i.,Odpisy,-32786.0,not_found,,,ifrs-full:AdjustmentsForFairValueGainsLosses,32991.0
+vub,2021,current,2021.0,j.,Administratívne náklady,-72563.0,found,ifrs-full:GeneralAndAdministrativeExpense,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,current,2021.0,n.,Daň z príjmov,-30542.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,current,2021.0,B,Zisk alebo strata za obdobie,113339.0,found,VUB:NetProfitBeforeMinorityInterestShareExclusion ifrs-full:ProfitLoss,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,prior,2020.0,1.,Peňažné prostriedky a ekvivalenty,1571642.0,found,ifrs-full:CashAndCashEquivalents,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,prior,2020.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,86134.0,not_found,,,ifrs-full:FinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsHeldForTrading,85423.0
+vub,2021,prior,2020.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,1618067.0,found,ifrs-full:FinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,prior,2020.0,6.,Finančný majetok v umorovanej hodnote,15445276.0,not_found,,,VUB:FinancialAssetsAtAmortisedCostDueFromCustomers,15239856.0
+vub,2021,prior,2020.0,11.,Dlhodobý hmotný majetok,109482.0,not_found,,,ifrs-full:ProfitLossBeforeTax,109141.0
+vub,2021,prior,2020.0,12.,Dlhodobý nehmotný majetok,129527.0,found,ifrs-full:IntangibleAssetsOtherThanGoodwill,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,prior,2020.0,13.,Goodwill,29305.0,found,ifrs-full:Goodwill,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,prior,2020.0,20.,Finančné záväzky v umorovanej hodnote,17039349.0,not_found,,,ifrs-full:Liabilities,17521280.0
+vub,2021,prior,2020.0,Z,Záväzky spolu,17521280.0,found,ifrs-full:Liabilities,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,prior,2020.0,VI,Vlastné imanie,1706939.0,found,ifrs-full:Equity,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,prior,2020.0,P,Záväzky a vlastné imanie spolu,19228219.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,prior,2020.0,1,Výnosy z poplatkov a provízií,163149.0,found,ifrs-full:FeeAndCommissionIncome,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,prior,2020.0,a.,Náklady na poplatky a provízie,-28514.0,found,ifrs-full:FeeAndCommissionExpense,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,prior,2020.0,2,Výnosy z úrokov,332718.0,found,ifrs-full:AdjustmentsForInterestIncome,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,prior,2020.0,b.,Náklady na úroky,-37899.0,found,VUB:InterestAndSimilarExpense ifrs-full:AdjustmentsForInterestExpense,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,prior,2020.0,h.,Personálne náklady,-126630.0,found,ifrs-full:EmployeeBenefitsExpense,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,prior,2020.0,i.,Odpisy,-30504.0,not_found,,,VUB:SpecialLevyOfSelectedFinancialInstitution,31038.0
+vub,2021,prior,2020.0,j.,Administratívne náklady,-73837.0,found,ifrs-full:GeneralAndAdministrativeExpense,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,prior,2020.0,n.,Daň z príjmov,-26447.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2021,prior,2020.0,B,Zisk alebo strata za obdobie,82694.0,found,ifrs-full:ProfitLoss,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2022,current,2022.0,1.,Peňažné prostriedky a ekvivalenty,3060496.0,found,ifrs-full:CashAndCashEquivalents,vub_2024_rocna_financna_sprava_11641202,,
+vub,2022,current,2022.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,64395.0,not_found,,,ifrs-full:FinancialLiabilitiesAtFairValueThroughProfitOrLossClassifiedAsHeldForTrading,61463.0
+vub,2022,current,2022.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,1427578.0,found,ifrs-full:FinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,vub_2023_rocna_financna_sprava_10808499,,
+vub,2022,current,2022.0,6.,Finančný majetok v umorovanej hodnote,17651224.0,not_found,,,vub:FinancialAssetsAtAmortizedCostDueFromCustomers,17497930.0
+vub,2022,current,2022.0,11.,Dlhodobý hmotný majetok,109421.0,not_found,,,ifrs-full:PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets,109002.0
+vub,2022,current,2022.0,12.,Dlhodobý nehmotný majetok,198671.0,found,ifrs-full:IntangibleAssetsOtherThanGoodwill,vub_2023_rocna_financna_sprava_10808499,,
+vub,2022,current,2022.0,13.,Goodwill,29305.0,found,ifrs-full:Goodwill,vub_2023_rocna_financna_sprava_10808499,,
+vub,2022,current,2022.0,20.,Finančné záväzky v umorovanej hodnote,20196939.0,not_found,,,ifrs-full:Liabilities,21003268.0
+vub,2022,current,2022.0,Z,Záväzky spolu,21003268.0,found,ifrs-full:Liabilities,vub_2023_rocna_financna_sprava_10808499,,
+vub,2022,current,2022.0,VI,Vlastné imanie,1870095.0,found,ifrs-full:Equity,vub_2024_rocna_financna_sprava_11641202,,
+vub,2022,current,2022.0,P,Záväzky a vlastné imanie spolu,22873363.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,vub_2023_rocna_financna_sprava_10808499,,
+vub,2022,current,2022.0,1,Výnosy z poplatkov a provízií,197071.0,found,ifrs-full:FeeAndCommissionIncome,vub_2023_rocna_financna_sprava_10808499,,
+vub,2022,current,2022.0,a.,Náklady na poplatky a provízie,-34020.0,found,ifrs-full:FeeAndCommissionExpense,vub_2023_rocna_financna_sprava_10808499,,
+vub,2022,current,2022.0,2,Výnosy z úrokov,436614.0,found,ifrs-full:AdjustmentsForInterestIncome,vub_2023_rocna_financna_sprava_10808499,,
+vub,2022,current,2022.0,b.,Náklady na úroky,-100670.0,found,VUB:InterestAndSimilarExpense ifrs-full:AdjustmentsForInterestExpense vub:InterestAndSimilarExpense,vub_2023_rocna_financna_sprava_10808499,,
+vub,2022,current,2022.0,h.,Personálne náklady,-127453.0,found,ifrs-full:EmployeeBenefitsExpense,vub_2023_rocna_financna_sprava_10808499,,
+vub,2022,current,2022.0,i.,Odpisy,-32427.0,not_found,,,ifrs-full:FeeAndCommissionExpense,34020.0
+vub,2022,current,2022.0,j.,Administratívne náklady,-76471.0,found,ifrs-full:GeneralAndAdministrativeExpense,vub_2023_rocna_financna_sprava_10808499,,
+vub,2022,current,2022.0,n.,Daň z príjmov,-43219.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,vub_2023_rocna_financna_sprava_10808499,,
+vub,2022,current,2022.0,B,Zisk alebo strata za obdobie,169750.0,found,VUB:NetProfitBeforeMinorityInterestShareExclusion vub:NetProfitBeforeMinorityInterestShareExclusion,vub_2023_rocna_financna_sprava_10808499,,
+vub,2022,prior,2021.0,1.,Peňažné prostriedky a ekvivalenty,2612787.0,found,ifrs-full:CashAndCashEquivalents,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2022,prior,2021.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,37380.0,not_found,,,VUB:InterestAndSimilarExpense,37345.0
+vub,2022,prior,2021.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,1671403.0,found,ifrs-full:FinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2022,prior,2021.0,6.,Finančný majetok v umorovanej hodnote,18479268.0,not_found,,,VUB:FinancialAssetsAtAmortisedCostDueFromCustomers,16659876.0
+vub,2022,prior,2021.0,11.,Dlhodobý hmotný majetok,108850.0,not_found,,,ifrs-full:ComprehensiveIncome,110176.0
+vub,2022,prior,2021.0,12.,Dlhodobý nehmotný majetok,131776.0,found,ifrs-full:IntangibleAssetsOtherThanGoodwill,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2022,prior,2021.0,13.,Goodwill,29305.0,found,ifrs-full:Goodwill,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2022,prior,2021.0,20.,Finančné záväzky v umorovanej hodnote,21096769.0,not_found,,,ifrs-full:Liabilities,21507931.0
+vub,2022,prior,2021.0,Z,Záväzky spolu,21507931.0,found,ifrs-full:Liabilities,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2022,prior,2021.0,VI,Vlastné imanie,1734924.0,found,ifrs-full:Equity,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2022,prior,2021.0,P,Záväzky a vlastné imanie spolu,23242855.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2022,prior,2021.0,1,Výnosy z poplatkov a provízií,176382.0,found,ifrs-full:FeeAndCommissionIncome,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2022,prior,2021.0,a.,Náklady na poplatky a provízie,-29004.0,found,ifrs-full:FeeAndCommissionExpense,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2022,prior,2021.0,2,Výnosy z úrokov,324803.0,found,ifrs-full:AdjustmentsForInterestIncome,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2022,prior,2021.0,b.,Náklady na úroky,-37345.0,found,VUB:InterestAndSimilarExpense ifrs-full:AdjustmentsForInterestExpense,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2022,prior,2021.0,h.,Personálne náklady,-126078.0,found,ifrs-full:EmployeeBenefitsExpense,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2022,prior,2021.0,i.,Odpisy,-32786.0,not_found,,,ifrs-full:AdjustmentsForFairValueGainsLosses,32991.0
+vub,2022,prior,2021.0,j.,Administratívne náklady,-72563.0,found,ifrs-full:GeneralAndAdministrativeExpense,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2022,prior,2021.0,n.,Daň z príjmov,-30542.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2022,prior,2021.0,B,Zisk alebo strata za obdobie,113339.0,found,VUB:NetProfitBeforeMinorityInterestShareExclusion ifrs-full:ProfitLoss,vub_2021_konsolidovana_vyrocna_sprava_9194529,,
+vub,2023,current,2023.0,1.,Peňažné prostriedky a ekvivalenty,3802524.0,found,ifrs-full:CashAndCashEquivalents,vub_2025_rocna_financna_sprava_12532385,,
+vub,2023,current,2023.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,61129.0,not_found,,,ifrs-full:DeferredTaxAssets,62056.0
+vub,2023,current,2023.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,1259385.0,found,ifrs-full:FinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,vub_2024_rocna_financna_sprava_11641202,,
+vub,2023,current,2023.0,6.,Finančný majetok v umorovanej hodnote,18699891.0,not_found,,,vub:FinancialAssetsAtAmortisedCostDueFromCustomers,18464494.0
+vub,2023,current,2023.0,11.,Dlhodobý hmotný majetok,109055.0,not_found,,,ifrs-full:RepaymentsOfBorrowingsClassifiedAsFinancingActivities,108687.0
+vub,2023,current,2023.0,12.,Dlhodobý nehmotný majetok,183516.0,found,ifrs-full:IntangibleAssetsOtherThanGoodwill,vub_2024_rocna_financna_sprava_11641202,,
+vub,2023,current,2023.0,13.,Goodwill,29305.0,found,ifrs-full:Goodwill,vub_2024_rocna_financna_sprava_11641202,,
+vub,2023,current,2023.0,20.,Finančné záväzky v umorovanej hodnote,21421631.0,not_found,,,ifrs-full:Liabilities,22241577.0
+vub,2023,current,2023.0,Z,Záväzky spolu,22241577.0,found,ifrs-full:Liabilities,vub_2024_rocna_financna_sprava_11641202,,
+vub,2023,current,2023.0,VI,Vlastné imanie,2144524.0,found,ifrs-full:Equity,vub_2025_rocna_financna_sprava_12532385,,
+vub,2023,current,2023.0,P,Záväzky a vlastné imanie spolu,24386101.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,vub_2024_rocna_financna_sprava_11641202,,
+vub,2023,current,2023.0,1,Výnosy z poplatkov a provízií,211251.0,found,ifrs-full:FeeAndCommissionIncome,vub_2024_rocna_financna_sprava_11641202,,
+vub,2023,current,2023.0,a.,Náklady na poplatky a provízie,-35282.0,found,ifrs-full:FeeAndCommissionExpense,vub_2024_rocna_financna_sprava_11641202,,
+vub,2023,current,2023.0,2,Výnosy z úrokov,873935.0,found,ifrs-full:AdjustmentsForInterestIncome,vub_2024_rocna_financna_sprava_11641202,,
+vub,2023,current,2023.0,b.,Náklady na úroky,-357843.0,found,ifrs-full:AdjustmentsForInterestExpense vub:InterestAndSimilarExpense,vub_2024_rocna_financna_sprava_11641202,,
+vub,2023,current,2023.0,h.,Personálne náklady,-142192.0,found,ifrs-full:EmployeeBenefitsExpense,vub_2024_rocna_financna_sprava_11641202,,
+vub,2023,current,2023.0,i.,Odpisy,-41566.0,not_found,,,ifrs-full:OtherAssets,39219.0
+vub,2023,current,2023.0,j.,Administratívne náklady,-84788.0,found,ifrs-full:GeneralAndAdministrativeExpense,vub_2024_rocna_financna_sprava_11641202,,
+vub,2023,current,2023.0,n.,Daň z príjmov,-78735.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,vub_2024_rocna_financna_sprava_11641202,,
+vub,2023,current,2023.0,B,Zisk alebo strata za obdobie,263745.0,found,ifrs-full:ProfitLoss vub:NetProfitBeforeMinorityInterestShareExclusion,vub_2024_rocna_financna_sprava_11641202,,
+vub,2023,prior,2022.0,1.,Peňažné prostriedky a ekvivalenty,3060496.0,found,ifrs-full:CashAndCashEquivalents,vub_2024_rocna_financna_sprava_11641202,,
+vub,2023,prior,2022.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,64395.0,not_found,,,ifrs-full:FinancialLiabilitiesAtFairValueThroughProfitOrLossClassifiedAsHeldForTrading,61463.0
+vub,2023,prior,2022.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,1427578.0,found,ifrs-full:FinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,vub_2023_rocna_financna_sprava_10808499,,
+vub,2023,prior,2022.0,6.,Finančný majetok v umorovanej hodnote,17651224.0,not_found,,,vub:FinancialAssetsAtAmortizedCostDueFromCustomers,17497930.0
+vub,2023,prior,2022.0,11.,Dlhodobý hmotný majetok,109421.0,not_found,,,ifrs-full:PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets,109002.0
+vub,2023,prior,2022.0,12.,Dlhodobý nehmotný majetok,198671.0,found,ifrs-full:IntangibleAssetsOtherThanGoodwill,vub_2023_rocna_financna_sprava_10808499,,
+vub,2023,prior,2022.0,13.,Goodwill,29305.0,found,ifrs-full:Goodwill,vub_2023_rocna_financna_sprava_10808499,,
+vub,2023,prior,2022.0,20.,Finančné záväzky v umorovanej hodnote,20196939.0,not_found,,,ifrs-full:Liabilities,21003268.0
+vub,2023,prior,2022.0,Z,Záväzky spolu,21003268.0,found,ifrs-full:Liabilities,vub_2023_rocna_financna_sprava_10808499,,
+vub,2023,prior,2022.0,VI,Vlastné imanie,1870095.0,found,ifrs-full:Equity,vub_2024_rocna_financna_sprava_11641202,,
+vub,2023,prior,2022.0,P,Záväzky a vlastné imanie spolu,22873363.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,vub_2023_rocna_financna_sprava_10808499,,
+vub,2023,prior,2022.0,1,Výnosy z poplatkov a provízií,197071.0,found,ifrs-full:FeeAndCommissionIncome,vub_2023_rocna_financna_sprava_10808499,,
+vub,2023,prior,2022.0,a.,Náklady na poplatky a provízie,-34020.0,found,ifrs-full:FeeAndCommissionExpense,vub_2023_rocna_financna_sprava_10808499,,
+vub,2023,prior,2022.0,2,Výnosy z úrokov,436614.0,found,ifrs-full:AdjustmentsForInterestIncome,vub_2023_rocna_financna_sprava_10808499,,
+vub,2023,prior,2022.0,b.,Náklady na úroky,-100670.0,found,VUB:InterestAndSimilarExpense ifrs-full:AdjustmentsForInterestExpense vub:InterestAndSimilarExpense,vub_2023_rocna_financna_sprava_10808499,,
+vub,2023,prior,2022.0,h.,Personálne náklady,-127453.0,found,ifrs-full:EmployeeBenefitsExpense,vub_2023_rocna_financna_sprava_10808499,,
+vub,2023,prior,2022.0,i.,Odpisy,-32427.0,not_found,,,ifrs-full:FeeAndCommissionExpense,34020.0
+vub,2023,prior,2022.0,j.,Administratívne náklady,-76471.0,found,ifrs-full:GeneralAndAdministrativeExpense,vub_2023_rocna_financna_sprava_10808499,,
+vub,2023,prior,2022.0,n.,Daň z príjmov,-43219.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,vub_2023_rocna_financna_sprava_10808499,,
+vub,2023,prior,2022.0,B,Zisk alebo strata za obdobie,169750.0,found,VUB:NetProfitBeforeMinorityInterestShareExclusion vub:NetProfitBeforeMinorityInterestShareExclusion,vub_2023_rocna_financna_sprava_10808499,,
+vub,2024,current,2024.0,1.,Peňažné prostriedky a ekvivalenty,2272663.0,found,ifrs-full:CashAndCashEquivalents,vub_2025_rocna_financna_sprava_12532385,,
+vub,2024,current,2024.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,191715.0,not_found,,,ifrs-full:FeeAndCommissionIncomeExpense,189394.0
+vub,2024,current,2024.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,1489654.0,found,ifrs-full:FinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,vub_2025_rocna_financna_sprava_12532385,,
+vub,2024,current,2024.0,6.,Finančný majetok v umorovanej hodnote,20773890.0,not_found,,,vub:FinancialAssetsAtAmortisedCostDueFromCustomers,20455952.0
+vub,2024,current,2024.0,11.,Dlhodobý hmotný majetok,113133.0,not_found,,,ifrs-full:AdjustmentsForDecreaseIncreaseInDerivativeFinancialAssets,108111.0
+vub,2024,current,2024.0,12.,Dlhodobý nehmotný majetok,173749.0,found,ifrs-full:IntangibleAssetsOtherThanGoodwill,vub_2025_rocna_financna_sprava_12532385,,
+vub,2024,current,2024.0,13.,Goodwill,29305.0,found,ifrs-full:Goodwill,vub_2025_rocna_financna_sprava_12532385,,
+vub,2024,current,2024.0,20.,Finančné záväzky v umorovanej hodnote,22181789.0,not_found,,,ifrs-full:Liabilities,22989810.0
+vub,2024,current,2024.0,Z,Záväzky spolu,22989810.0,found,ifrs-full:Liabilities,vub_2025_rocna_financna_sprava_12532385,,
+vub,2024,current,2024.0,VI,Vlastné imanie,2264507.0,found,ifrs-full:Equity,vub_2025_rocna_financna_sprava_12532385,,
+vub,2024,current,2024.0,P,Záväzky a vlastné imanie spolu,25254317.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,vub_2025_rocna_financna_sprava_12532385,,
+vub,2024,current,2024.0,1,Výnosy z poplatkov a provízií,230092.0,found,ifrs-full:FeeAndCommissionIncome,vub_2025_rocna_financna_sprava_12532385,,
+vub,2024,current,2024.0,a.,Náklady na poplatky a provízie,-40698.0,found,ifrs-full:FeeAndCommissionExpense,vub_2025_rocna_financna_sprava_12532385,,
+vub,2024,current,2024.0,2,Výnosy z úrokov,1015740.0,found,ifrs-full:AdjustmentsForInterestIncome,vub_2025_rocna_financna_sprava_12532385,,
+vub,2024,current,2024.0,b.,Náklady na úroky,-441853.0,found,ifrs-full:AdjustmentsForInterestExpense vub:InterestAndSimilarExpense,vub_2025_rocna_financna_sprava_12532385,,
+vub,2024,current,2024.0,h.,Personálne náklady,-162047.0,found,ifrs-full:EmployeeBenefitsExpense,vub_2025_rocna_financna_sprava_12532385,,
+vub,2024,current,2024.0,i.,Odpisy,-46317.0,not_found,,,ifrs-full:OtherAdjustmentsForWhichCashEffectsAreInvestingOrFinancingCashFlow,45478.0
+vub,2024,current,2024.0,j.,Administratívne náklady,-92429.0,found,ifrs-full:GeneralAndAdministrativeExpense,vub_2025_rocna_financna_sprava_12532385,,
+vub,2024,current,2024.0,n.,Daň z príjmov,-172941.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,vub_2025_rocna_financna_sprava_12532385,,
+vub,2024,current,2024.0,B,Zisk alebo strata za obdobie,253557.0,found,ifrs-full:ProfitLoss,vub_2025_rocna_financna_sprava_12532385,,
+vub,2024,prior,2023.0,1.,Peňažné prostriedky a ekvivalenty,3802524.0,found,ifrs-full:CashAndCashEquivalents,vub_2025_rocna_financna_sprava_12532385,,
+vub,2024,prior,2023.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,61129.0,not_found,,,ifrs-full:DeferredTaxAssets,62056.0
+vub,2024,prior,2023.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,1259385.0,found,ifrs-full:FinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,vub_2024_rocna_financna_sprava_11641202,,
+vub,2024,prior,2023.0,6.,Finančný majetok v umorovanej hodnote,18699891.0,not_found,,,vub:FinancialAssetsAtAmortisedCostDueFromCustomers,18464494.0
+vub,2024,prior,2023.0,11.,Dlhodobý hmotný majetok,109055.0,not_found,,,ifrs-full:RepaymentsOfBorrowingsClassifiedAsFinancingActivities,108687.0
+vub,2024,prior,2023.0,12.,Dlhodobý nehmotný majetok,183516.0,found,ifrs-full:IntangibleAssetsOtherThanGoodwill,vub_2024_rocna_financna_sprava_11641202,,
+vub,2024,prior,2023.0,13.,Goodwill,29305.0,found,ifrs-full:Goodwill,vub_2024_rocna_financna_sprava_11641202,,
+vub,2024,prior,2023.0,20.,Finančné záväzky v umorovanej hodnote,21421631.0,not_found,,,ifrs-full:Liabilities,22241577.0
+vub,2024,prior,2023.0,Z,Záväzky spolu,22241577.0,found,ifrs-full:Liabilities,vub_2024_rocna_financna_sprava_11641202,,
+vub,2024,prior,2023.0,VI,Vlastné imanie,2144524.0,found,ifrs-full:Equity,vub_2025_rocna_financna_sprava_12532385,,
+vub,2024,prior,2023.0,P,Záväzky a vlastné imanie spolu,24386101.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,vub_2024_rocna_financna_sprava_11641202,,
+vub,2024,prior,2023.0,1,Výnosy z poplatkov a provízií,211251.0,found,ifrs-full:FeeAndCommissionIncome,vub_2024_rocna_financna_sprava_11641202,,
+vub,2024,prior,2023.0,a.,Náklady na poplatky a provízie,-35282.0,found,ifrs-full:FeeAndCommissionExpense,vub_2024_rocna_financna_sprava_11641202,,
+vub,2024,prior,2023.0,2,Výnosy z úrokov,873935.0,found,ifrs-full:AdjustmentsForInterestIncome,vub_2024_rocna_financna_sprava_11641202,,
+vub,2024,prior,2023.0,b.,Náklady na úroky,-357843.0,found,ifrs-full:AdjustmentsForInterestExpense vub:InterestAndSimilarExpense,vub_2024_rocna_financna_sprava_11641202,,
+vub,2024,prior,2023.0,h.,Personálne náklady,-142192.0,found,ifrs-full:EmployeeBenefitsExpense,vub_2024_rocna_financna_sprava_11641202,,
+vub,2024,prior,2023.0,i.,Odpisy,-41566.0,not_found,,,ifrs-full:OtherAssets,39219.0
+vub,2024,prior,2023.0,j.,Administratívne náklady,-84788.0,found,ifrs-full:GeneralAndAdministrativeExpense,vub_2024_rocna_financna_sprava_11641202,,
+vub,2024,prior,2023.0,n.,Daň z príjmov,-78735.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,vub_2024_rocna_financna_sprava_11641202,,
+vub,2024,prior,2023.0,B,Zisk alebo strata za obdobie,263745.0,found,ifrs-full:ProfitLoss vub:NetProfitBeforeMinorityInterestShareExclusion,vub_2024_rocna_financna_sprava_11641202,,
+vub,2025,current,2025.0,1.,Peňažné prostriedky a ekvivalenty,2149318.0,found,ifrs-full:CashAndCashEquivalents,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,current,2025.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,165789.0,not_found,,,ifrs-full:IncomeTaxExpenseContinuingOperations,166271.0
+vub,2025,current,2025.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,1440284.0,found,ifrs-full:FinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,current,2025.0,6.,Finančný majetok v umorovanej hodnote,22040397.0,not_found,,,vub:FinancialAssetsAtAmortisedCostDueFromCustomers,21827322.0
+vub,2025,current,2025.0,11.,Dlhodobý hmotný majetok,106123.0,not_found,,,ifrs-full:StatutoryReserve,102454.0
+vub,2025,current,2025.0,12.,Dlhodobý nehmotný majetok,171311.0,found,ifrs-full:IntangibleAssetsOtherThanGoodwill,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,current,2025.0,13.,Goodwill,29305.0,found,ifrs-full:Goodwill,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,current,2025.0,20.,Finančné záväzky v umorovanej hodnote,23228851.0,not_found,,,ifrs-full:Liabilities,23891301.0
+vub,2025,current,2025.0,Z,Záväzky spolu,23891301.0,found,ifrs-full:Liabilities,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,current,2025.0,VI,Vlastné imanie,2428880.0,found,ifrs-full:Equity,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,current,2025.0,P,Záväzky a vlastné imanie spolu,26320181.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,current,2025.0,1,Výnosy z poplatkov a provízií,256123.0,found,ifrs-full:FeeAndCommissionIncome,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,current,2025.0,a.,Náklady na poplatky a provízie,-38938.0,found,ifrs-full:FeeAndCommissionExpense,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,current,2025.0,2,Výnosy z úrokov,939276.0,found,ifrs-full:AdjustmentsForInterestIncome,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,current,2025.0,b.,Náklady na úroky,-350565.0,found,ifrs-full:AdjustmentsForInterestExpense vub:InterestAndSimilarExpense,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,current,2025.0,h.,Personálne náklady,-164236.0,found,ifrs-full:EmployeeBenefitsExpense,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,current,2025.0,i.,Odpisy,-39442.0,not_found,,,ifrs-full:FeeAndCommissionExpense,38938.0
+vub,2025,current,2025.0,j.,Administratívne náklady,-96264.0,found,ifrs-full:GeneralAndAdministrativeExpense,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,current,2025.0,n.,Daň z príjmov,-166271.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,current,2025.0,B,Zisk alebo strata za obdobie,270121.0,found,ifrs-full:ProfitLoss,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,prior,2024.0,1.,Peňažné prostriedky a ekvivalenty,2272663.0,found,ifrs-full:CashAndCashEquivalents,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,prior,2024.0,3.,Finančný majetok v reálnej hodnote cez zisk/stratu,191715.0,not_found,,,ifrs-full:FeeAndCommissionIncomeExpense,189394.0
+vub,2025,prior,2024.0,5.,Finančný majetok v reálnej hodnote cez iný úplný výsledok,1489654.0,found,ifrs-full:FinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,prior,2024.0,6.,Finančný majetok v umorovanej hodnote,20773890.0,not_found,,,vub:FinancialAssetsAtAmortisedCostDueFromCustomers,20455952.0
+vub,2025,prior,2024.0,11.,Dlhodobý hmotný majetok,113133.0,not_found,,,ifrs-full:AdjustmentsForDecreaseIncreaseInDerivativeFinancialAssets,108111.0
+vub,2025,prior,2024.0,12.,Dlhodobý nehmotný majetok,173749.0,found,ifrs-full:IntangibleAssetsOtherThanGoodwill,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,prior,2024.0,13.,Goodwill,29305.0,found,ifrs-full:Goodwill,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,prior,2024.0,20.,Finančné záväzky v umorovanej hodnote,22181789.0,not_found,,,ifrs-full:Liabilities,22989810.0
+vub,2025,prior,2024.0,Z,Záväzky spolu,22989810.0,found,ifrs-full:Liabilities,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,prior,2024.0,VI,Vlastné imanie,2264507.0,found,ifrs-full:Equity,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,prior,2024.0,P,Záväzky a vlastné imanie spolu,25254317.0,found,ifrs-full:Assets ifrs-full:EquityAndLiabilities,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,prior,2024.0,1,Výnosy z poplatkov a provízií,230092.0,found,ifrs-full:FeeAndCommissionIncome,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,prior,2024.0,a.,Náklady na poplatky a provízie,-40698.0,found,ifrs-full:FeeAndCommissionExpense,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,prior,2024.0,2,Výnosy z úrokov,1015740.0,found,ifrs-full:AdjustmentsForInterestIncome,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,prior,2024.0,b.,Náklady na úroky,-441853.0,found,ifrs-full:AdjustmentsForInterestExpense vub:InterestAndSimilarExpense,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,prior,2024.0,h.,Personálne náklady,-162047.0,found,ifrs-full:EmployeeBenefitsExpense,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,prior,2024.0,i.,Odpisy,-46317.0,not_found,,,ifrs-full:OtherAdjustmentsForWhichCashEffectsAreInvestingOrFinancingCashFlow,45478.0
+vub,2025,prior,2024.0,j.,Administratívne náklady,-92429.0,found,ifrs-full:GeneralAndAdministrativeExpense,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,prior,2024.0,n.,Daň z príjmov,-172941.0,found,ifrs-full:IncomeTaxExpenseContinuingOperations,vub_2025_rocna_financna_sprava_12532385,,
+vub,2025,prior,2024.0,B,Zisk alebo strata za obdobie,253557.0,found,ifrs-full:ProfitLoss,vub_2025_rocna_financna_sprava_12532385,,

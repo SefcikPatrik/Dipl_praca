@@ -1,0 +1,21 @@
+field,register,definition_differs,mismatch,not_in_document,not_in_register,ok,register_changed_later
+address,GLEIF,0,0,0,0,21,0
+address,RPO,0,0,0,0,21,0
+address,RÚZ,0,0,0,0,21,0
+country,GLEIF,0,0,0,0,21,0
+court_registration,RPO,0,0,18,0,3,0
+esef_filing,filings.xbrl.org,0,0,0,6,15,0
+ico_exists,RPO,0,0,0,0,21,0
+ico_in_text,GLEIF registeredAs,0,0,0,0,21,0
+issued_capital,RPO,0,1,0,0,20,0
+legal_form,GLEIF,0,2,0,0,19,0
+legal_form,RPO,0,2,0,0,19,0
+lei_checksum,ISO 17442,0,0,0,0,21,0
+lei_exists,GLEIF,0,0,0,0,21,0
+name,GLEIF,0,2,0,0,19,0
+name,RPO,0,2,0,0,19,0
+name,RÚZ,0,2,0,0,19,0
+parent_name,GLEIF,16,0,0,0,1,4
+period_end,RÚZ (metadáta podania),0,0,0,0,21,0
+statutory_body,RPO,0,1,0,0,20,0
+ultimate_parent_name,GLEIF,0,2,0,0,15,4

@@ -1,0 +1,6 @@
+pdf_page,tagged_numbers,found_by_ocr,ocr_recall,tables_detected,numbers_in_detected_tables
+346,59,57,0.966,0,0
+350,67,67,1.0,0,0
+352,77,74,0.961,0,0
+354,92,91,0.989,0,0
+358,56,53,0.946,0,0

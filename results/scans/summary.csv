@@ -1,0 +1,7 @@
+engine,found_valid,reference_total,invalid
+tesseract_slk_best,9,10,0
+paddleocr_sk,8,10,0
+surya,8,10,0
+tesseract_slk_standard,7,10,0
+easyocr_sk,6,10,0
+tesseract_eng_best,5,10,0

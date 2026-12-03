@@ -1,0 +1,31 @@
+# prostredie a editor
+.venv/
+.venv-paddle/
+.idea/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# stiahnuté dokumenty a modely (dajú sa znova stiahnuť)
+data/
+tessdata/
+
+# súkromné poznámky, vysvetlivky a študijné materiály (len lokálne)
+meeting*.txt
+poznamky/
+notebooks/
+vysvetlenia/
+
+# starý pokusný notebook
+ocr_playground.ipynb
+
+# výsledky: len malé súhrnné tabuľky a overený ground truth
+results/**
+!results/**/
+!results/**/summary*.csv
+!results/reports/esef_summary.csv
+!results/reports/document_checks.csv
+!results/reports/entity_checks.csv
+!results/reports/pdf_balance.csv
+!results/reports/ruz_statements/comparison.csv
+!results/reports/esef_quality/*/facts.csv

@@ -1,0 +1,5 @@
+,share
+both_correct,0.7386837881219903
+"segmentation_error (page wrong, crop right)",0.029213483146067417
+recognition_error (wrong in both),0.11653290529695023
+"crop_only_error (page right, crop wrong)",0.11556982343499198

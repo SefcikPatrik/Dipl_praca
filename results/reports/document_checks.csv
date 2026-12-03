@@ -1,0 +1,652 @@
+document,bank,year,report_type,format,submission_no,submissions_total,pages,detected_year,check,message
+365bank_2019_individualna_vyrocna_sprava_7687599,365bank,2019,Individuálna výročná správa,pdf,1,1,137,2019.0,image_pages,"25 z 137 strán bez textu (napr. [1, 2, 3, 4, 6])"
+365bank_2019_individualna_vyrocna_sprava_7687599,365bank,2019,Individuálna výročná správa,pdf,1,1,137,2019.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+365bank_2019_individualna_vyrocna_sprava_7687599,365bank,2019,Individuálna výročná správa,pdf,1,1,137,2019.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+365bank_2019_individualna_vyrocna_sprava_7687599,365bank,2019,Individuálna výročná správa,pdf,1,1,137,2019.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+365bank_2019_individualna_vyrocna_sprava_7687599,365bank,2019,Individuálna výročná správa,pdf,1,1,137,2019.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+365bank_2019_individualna_vyrocna_sprava_7687599,365bank,2019,Individuálna výročná správa,pdf,1,1,137,2019.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+365bank_2019_konsolidovana_vyrocna_sprava_7686524,365bank,2019,Konsolidovaná výročná správa,pdf,1,1,147,2019.0,image_pages,"22 z 147 strán bez textu (napr. [2, 3, 4, 6, 7])"
+365bank_2019_konsolidovana_vyrocna_sprava_7686524,365bank,2019,Konsolidovaná výročná správa,pdf,1,1,147,2019.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+365bank_2019_konsolidovana_vyrocna_sprava_7686524,365bank,2019,Konsolidovaná výročná správa,pdf,1,1,147,2019.0,missing_section:profit_distribution,nenájdené: rozdelen\w* (zisku|výsledku)|vysporiadan\w* straty
+365bank_2019_konsolidovana_vyrocna_sprava_7686524,365bank,2019,Konsolidovaná výročná správa,pdf,1,1,147,2019.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+365bank_2019_konsolidovana_vyrocna_sprava_7686524,365bank,2019,Konsolidovaná výročná správa,pdf,1,1,147,2019.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+365bank_2019_konsolidovana_vyrocna_sprava_7686524,365bank,2019,Konsolidovaná výročná správa,pdf,1,1,147,2019.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+365bank_2020_individualna_vyrocna_sprava_8368784,365bank,2020,Individuálna výročná správa,pdf,1,1,71,2020.0,image_pages,"7 z 71 strán bez textu (napr. [1, 2, 4, 68, 69])"
+365bank_2020_individualna_vyrocna_sprava_8368784,365bank,2020,Individuálna výročná správa,pdf,1,1,71,2020.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+365bank_2020_individualna_vyrocna_sprava_8368784,365bank,2020,Individuálna výročná správa,pdf,1,1,71,2020.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+365bank_2020_individualna_vyrocna_sprava_8368784,365bank,2020,Individuálna výročná správa,pdf,1,1,71,2020.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+365bank_2020_individualna_vyrocna_sprava_8368784,365bank,2020,Individuálna výročná správa,pdf,1,1,71,2020.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+365bank_2020_individualna_vyrocna_sprava_8368784,365bank,2020,Individuálna výročná správa,pdf,1,1,71,2020.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+365bank_2020_konsolidovana_vyrocna_sprava_8367873,365bank,2020,Konsolidovaná výročná správa,pdf,1,1,79,2020.0,image_pages,"6 z 79 strán bez textu (napr. [2, 4, 76, 77, 78])"
+365bank_2020_konsolidovana_vyrocna_sprava_8367873,365bank,2020,Konsolidovaná výročná správa,pdf,1,1,79,2020.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+365bank_2020_konsolidovana_vyrocna_sprava_8367873,365bank,2020,Konsolidovaná výročná správa,pdf,1,1,79,2020.0,missing_section:profit_distribution,nenájdené: rozdelen\w* (zisku|výsledku)|vysporiadan\w* straty
+365bank_2020_konsolidovana_vyrocna_sprava_8367873,365bank,2020,Konsolidovaná výročná správa,pdf,1,1,79,2020.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+365bank_2020_konsolidovana_vyrocna_sprava_8367873,365bank,2020,Konsolidovaná výročná správa,pdf,1,1,79,2020.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+365bank_2020_konsolidovana_vyrocna_sprava_8367873,365bank,2020,Konsolidovaná výročná správa,pdf,1,1,79,2020.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+365bank_2021_individualna_vyrocna_sprava_9245789,365bank,2021,Individuálna výročná správa,pdf,1,1,133,2021.0,image_pages,"4 z 133 strán bez textu (napr. [1, 2, 132, 133])"
+365bank_2021_individualna_vyrocna_sprava_9245789,365bank,2021,Individuálna výročná správa,pdf,1,1,133,2021.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+365bank_2021_individualna_vyrocna_sprava_9245789,365bank,2021,Individuálna výročná správa,pdf,1,1,133,2021.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+365bank_2021_konsolidovana_vyrocna_sprava_9245784,365bank,2021,Konsolidovaná výročná správa,pdf,1,1,133,2021.0,image_pages,"4 z 133 strán bez textu (napr. [1, 2, 132, 133])"
+365bank_2021_konsolidovana_vyrocna_sprava_9245784,365bank,2021,Konsolidovaná výročná správa,pdf,1,1,133,2021.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+365bank_2021_konsolidovana_vyrocna_sprava_9245784,365bank,2021,Konsolidovaná výročná správa,pdf,1,1,133,2021.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+365bank_2022_individualna_vyrocna_sprava_10010888,365bank,2022,Individuálna výročná správa,pdf,1,1,152,2022.0,image_pages,"2 z 152 strán bez textu (napr. [151, 152])"
+365bank_2022_individualna_vyrocna_sprava_10010888,365bank,2022,Individuálna výročná správa,pdf,1,1,152,2022.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+365bank_2022_individualna_vyrocna_sprava_10010888,365bank,2022,Individuálna výročná správa,pdf,1,1,152,2022.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+365bank_2022_konsolidovana_vyrocna_sprava_10010287,365bank,2022,Konsolidovaná výročná správa,pdf,1,1,152,2022.0,image_pages,"2 z 152 strán bez textu (napr. [151, 152])"
+365bank_2022_konsolidovana_vyrocna_sprava_10010287,365bank,2022,Konsolidovaná výročná správa,pdf,1,1,152,2022.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+365bank_2022_konsolidovana_vyrocna_sprava_10010287,365bank,2022,Konsolidovaná výročná správa,pdf,1,1,152,2022.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+365bank_2023_individualna_vyrocna_sprava_10793670,365bank,2023,Individuálna výročná správa,pdf,1,1,142,2023.0,image_pages,1 z 142 strán bez textu (napr. [142])
+365bank_2023_individualna_vyrocna_sprava_10793670,365bank,2023,Individuálna výročná správa,pdf,1,1,142,2023.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+365bank_2023_konsolidovana_vyrocna_sprava_10793656,365bank,2023,Konsolidovaná výročná správa,pdf,1,1,142,2023.0,image_pages,1 z 142 strán bez textu (napr. [142])
+365bank_2023_konsolidovana_vyrocna_sprava_10793656,365bank,2023,Konsolidovaná výročná správa,pdf,1,1,142,2023.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+365bank_2023_rocna_financna_sprava_10793762,365bank,2023,Ročná finančná správa,esef,1,1,204,2023.0,image_pages,"10 z 204 strán bez textu (napr. [2, 37, 197, 198, 199])"
+365bank_2023_rocna_financna_sprava_10793762,365bank,2023,Ročná finančná správa,esef,1,1,204,2023.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+365bank_2024_individualna_vyrocna_sprava_11634502,365bank,2024,Individuálna výročná správa,pdf,1,1,160,2024.0,image_pages,"2 z 160 strán bez textu (napr. [14, 160])"
+365bank_2024_individualna_vyrocna_sprava_11634502,365bank,2024,Individuálna výročná správa,pdf,1,1,160,2024.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+365bank_2024_konsolidovana_vyrocna_sprava_11633940,365bank,2024,Konsolidovaná výročná správa,pdf,1,1,160,2024.0,image_pages,"2 z 160 strán bez textu (napr. [14, 160])"
+365bank_2024_konsolidovana_vyrocna_sprava_11633940,365bank,2024,Konsolidovaná výročná správa,pdf,1,1,160,2024.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+365bank_2024_rocna_financna_sprava_11670953,365bank,2024,Ročná finančná správa,esef,2,2,247,2024.0,image_pages,"101 z 247 strán bez textu (napr. [1, 2, 3, 4, 5])"
+365bank_2024_rocna_financna_sprava_11670953,365bank,2024,Ročná finančná správa,esef,2,2,247,2024.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+365bank_2024_rocna_financna_sprava_11670953,365bank,2024,Ročná finančná správa,esef,2,2,247,2024.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+365bank_2024_rocna_financna_sprava_11670953,365bank,2024,Ročná finančná správa,esef,2,2,247,2024.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+365bank_2024_rocna_financna_sprava_11670953,365bank,2024,Ročná finančná správa,esef,2,2,247,2024.0,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+365bank_2024_rocna_financna_sprava_11670953,365bank,2024,Ročná finančná správa,esef,2,2,247,2024.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+365bank_2024_rocna_financna_sprava_11670953,365bank,2024,Ročná finančná správa,esef,2,2,247,2024.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+365bank_2024_rocna_financna_sprava_11639845,365bank,2024,Ročná finančná správa,esef,1,2,293,2024.0,image_pages,"5 z 293 strán bez textu (napr. [5, 123, 140, 146, 293])"
+365bank_2024_rocna_financna_sprava_11639845,365bank,2024,Ročná finančná správa,esef,1,2,293,2024.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+365bank_2024_rocna_financna_sprava_11639845,365bank,2024,Ročná finančná správa,esef,1,2,293,2024.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+365bank_2024_rocna_financna_sprava_11639845,365bank,2024,Ročná finančná správa,esef,1,2,293,2024.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+365bank_2024_rocna_financna_sprava_11639845,365bank,2024,Ročná finančná správa,esef,1,2,293,2024.0,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+365bank_2024_rocna_financna_sprava_11639845,365bank,2024,Ročná finančná správa,esef,1,2,293,2024.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+365bank_2024_rocna_financna_sprava_11639845,365bank,2024,Ročná finančná správa,esef,1,2,293,2024.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+365bank_2025_individualna_vyrocna_sprava_12546320,365bank,2025,Individuálna výročná správa,pdf,1,1,164,2025.0,image_pages,1 z 164 strán bez textu (napr. [164])
+365bank_2025_individualna_vyrocna_sprava_12546320,365bank,2025,Individuálna výročná správa,pdf,1,1,164,2025.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+365bank_2025_konsolidovana_vyrocna_sprava_12545568,365bank,2025,Konsolidovaná výročná správa,pdf,1,1,164,2025.0,image_pages,1 z 164 strán bez textu (napr. [164])
+365bank_2025_konsolidovana_vyrocna_sprava_12545568,365bank,2025,Konsolidovaná výročná správa,pdf,1,1,164,2025.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+365bank_2025_rocna_financna_sprava_12547181,365bank,2025,Ročná finančná správa,esef,1,1,335,2025.0,image_pages,"36 z 335 strán bez textu (napr. [1, 4, 10, 20, 21])"
+365bank_2025_rocna_financna_sprava_12547181,365bank,2025,Ročná finančná správa,esef,1,1,335,2025.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+csob_2019_individualna_vyrocna_sprava_7595576,csob,2019,Individuálna výročná správa,pdf,1,2,392,2019.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+csob_2019_individualna_vyrocna_sprava_7599287,csob,2019,Individuálna výročná správa,pdf,2,2,1,,scanned,1 z 1 strán bez textovej vrstvy - text treba získať cez OCR
+csob_2019_individualna_vyrocna_sprava_7599287,csob,2019,Individuálna výročná správa,pdf,2,2,1,,too_short,"1 strán, 0 znakov"
+csob_2019_individualna_vyrocna_sprava_7599287,csob,2019,Individuálna výročná správa,pdf,2,2,1,,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+csob_2019_individualna_vyrocna_sprava_7599287,csob,2019,Individuálna výročná správa,pdf,2,2,1,,missing_section:events_after_period,"nenájdené: udalost\w*.{0,60}(po (skončení|dátume|dni)|po súva"
+csob_2019_individualna_vyrocna_sprava_7599287,csob,2019,Individuálna výročná správa,pdf,2,2,1,,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+csob_2019_individualna_vyrocna_sprava_7599287,csob,2019,Individuálna výročná správa,pdf,2,2,1,,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+csob_2019_individualna_vyrocna_sprava_7599287,csob,2019,Individuálna výročná správa,pdf,2,2,1,,missing_section:profit_distribution,nenájdené: rozdelen\w* (zisku|výsledku)|vysporiadan\w* straty
+csob_2019_individualna_vyrocna_sprava_7599287,csob,2019,Individuálna výročná správa,pdf,2,2,1,,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+csob_2019_individualna_vyrocna_sprava_7599287,csob,2019,Individuálna výročná správa,pdf,2,2,1,,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+csob_2019_individualna_vyrocna_sprava_7599287,csob,2019,Individuálna výročná správa,pdf,2,2,1,,missing_section:employees,nenájdené: zamestnan|employees
+csob_2019_individualna_vyrocna_sprava_7599287,csob,2019,Individuálna výročná správa,pdf,2,2,1,,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+csob_2019_individualna_vyrocna_sprava_7599287,csob,2019,Individuálna výročná správa,pdf,2,2,1,,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+csob_2019_individualna_vyrocna_sprava_7599287,csob,2019,Individuálna výročná správa,pdf,2,2,1,,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+csob_2019_individualna_vyrocna_sprava_7599288,csob,2019,Individuálna výročná správa,pdf,2,2,392,2019.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+csob_2020_individualna_vyrocna_sprava_8368225,csob,2020,Individuálna výročná správa,pdf,1,1,412,2020.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+csob_2020_rocna_financna_sprava_8371943,csob,2020,Ročná finančná správa,pdf,1,1,412,2020.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+csob_2020_rocna_financna_sprava_8371944,csob,2020,Ročná finančná správa,pdf,1,1,1,,scanned,1 z 1 strán bez textovej vrstvy - text treba získať cez OCR
+csob_2020_rocna_financna_sprava_8371944,csob,2020,Ročná finančná správa,pdf,1,1,1,,too_short,"1 strán, 0 znakov"
+csob_2020_rocna_financna_sprava_8371944,csob,2020,Ročná finančná správa,pdf,1,1,1,,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+csob_2020_rocna_financna_sprava_8371944,csob,2020,Ročná finančná správa,pdf,1,1,1,,missing_section:events_after_period,"nenájdené: udalost\w*.{0,60}(po (skončení|dátume|dni)|po súva"
+csob_2020_rocna_financna_sprava_8371944,csob,2020,Ročná finančná správa,pdf,1,1,1,,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+csob_2020_rocna_financna_sprava_8371944,csob,2020,Ročná finančná správa,pdf,1,1,1,,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+csob_2020_rocna_financna_sprava_8371944,csob,2020,Ročná finančná správa,pdf,1,1,1,,missing_section:profit_distribution,nenájdené: rozdelen\w* (zisku|výsledku)|vysporiadan\w* straty
+csob_2020_rocna_financna_sprava_8371944,csob,2020,Ročná finančná správa,pdf,1,1,1,,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+csob_2020_rocna_financna_sprava_8371944,csob,2020,Ročná finančná správa,pdf,1,1,1,,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+csob_2020_rocna_financna_sprava_8371944,csob,2020,Ročná finančná správa,pdf,1,1,1,,missing_section:employees,nenájdené: zamestnan|employees
+csob_2020_rocna_financna_sprava_8371944,csob,2020,Ročná finančná správa,pdf,1,1,1,,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+csob_2020_rocna_financna_sprava_8371944,csob,2020,Ročná finančná správa,pdf,1,1,1,,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+csob_2020_rocna_financna_sprava_8371944,csob,2020,Ročná finančná správa,pdf,1,1,1,,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+csob_2021_individualna_vyrocna_sprava_9194654,csob,2021,Individuálna výročná správa,esef,2,3,442,2021.0,image_pages,"2 z 442 strán bez textu (napr. [47, 234])"
+csob_2021_individualna_vyrocna_sprava_9194654,csob,2021,Individuálna výročná správa,esef,2,3,442,2021.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+csob_2021_individualna_vyrocna_sprava_9194654,csob,2021,Individuálna výročná správa,esef,2,3,442,2021.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+csob_2021_individualna_vyrocna_sprava_9194945,csob,2021,Individuálna výročná správa,pdf,2,3,1,,scanned,1 z 1 strán bez textovej vrstvy - text treba získať cez OCR
+csob_2021_individualna_vyrocna_sprava_9194945,csob,2021,Individuálna výročná správa,pdf,2,3,1,,too_short,"1 strán, 0 znakov"
+csob_2021_individualna_vyrocna_sprava_9194945,csob,2021,Individuálna výročná správa,pdf,2,3,1,,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+csob_2021_individualna_vyrocna_sprava_9194945,csob,2021,Individuálna výročná správa,pdf,2,3,1,,missing_section:events_after_period,"nenájdené: udalost\w*.{0,60}(po (skončení|dátume|dni)|po súva"
+csob_2021_individualna_vyrocna_sprava_9194945,csob,2021,Individuálna výročná správa,pdf,2,3,1,,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+csob_2021_individualna_vyrocna_sprava_9194945,csob,2021,Individuálna výročná správa,pdf,2,3,1,,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+csob_2021_individualna_vyrocna_sprava_9194945,csob,2021,Individuálna výročná správa,pdf,2,3,1,,missing_section:profit_distribution,nenájdené: rozdelen\w* (zisku|výsledku)|vysporiadan\w* straty
+csob_2021_individualna_vyrocna_sprava_9194945,csob,2021,Individuálna výročná správa,pdf,2,3,1,,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+csob_2021_individualna_vyrocna_sprava_9194945,csob,2021,Individuálna výročná správa,pdf,2,3,1,,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+csob_2021_individualna_vyrocna_sprava_9194945,csob,2021,Individuálna výročná správa,pdf,2,3,1,,missing_section:employees,nenájdené: zamestnan|employees
+csob_2021_individualna_vyrocna_sprava_9194945,csob,2021,Individuálna výročná správa,pdf,2,3,1,,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+csob_2021_individualna_vyrocna_sprava_9194945,csob,2021,Individuálna výročná správa,pdf,2,3,1,,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+csob_2021_individualna_vyrocna_sprava_9194945,csob,2021,Individuálna výročná správa,pdf,2,3,1,,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+csob_2021_individualna_vyrocna_sprava_9191113,csob,2021,Individuálna výročná správa,pdf,1,3,442,2021.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+csob_2022_individualna_vyrocna_sprava_9991612,csob,2022,Individuálna výročná správa,pdf,1,2,442,2022.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+csob_2022_individualna_vyrocna_sprava_10308002,csob,2022,Individuálna výročná správa,pdf,2,2,442,2022.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+csob_2023_individualna_vyrocna_sprava_10977943,csob,2023,Individuálna výročná správa,pdf,1,1,444,2023.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+csob_2024_individualna_vyrocna_sprava_11671263,csob,2024,Individuálna výročná správa,pdf,1,1,608,2024.0,image_pages,"3 z 608 strán bez textu (napr. [2, 5, 438])"
+csob_2024_individualna_vyrocna_sprava_11671263,csob,2024,Individuálna výročná správa,pdf,1,1,608,2024.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+csob_2025_individualna_vyrocna_sprava_12878221,csob,2025,Individuálna výročná správa,pdf,1,1,626,2025.0,image_pages,"2 z 626 strán bez textu (napr. [2, 426])"
+csob_2025_individualna_vyrocna_sprava_12878221,csob,2025,Individuálna výročná správa,pdf,1,1,626,2025.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+eximbanka_2019_individualna_vyrocna_sprava_7845319,eximbanka,2019,Individuálna výročná správa,pdf,1,1,103,2019.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+eximbanka_2019_individualna_vyrocna_sprava_7845319,eximbanka,2019,Individuálna výročná správa,pdf,1,1,103,2019.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+eximbanka_2019_individualna_vyrocna_sprava_7845319,eximbanka,2019,Individuálna výročná správa,pdf,1,1,103,2019.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+eximbanka_2019_individualna_vyrocna_sprava_7845319,eximbanka,2019,Individuálna výročná správa,pdf,1,1,103,2019.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+eximbanka_2019_individualna_vyrocna_sprava_7845319,eximbanka,2019,Individuálna výročná správa,pdf,1,1,103,2019.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+eximbanka_2020_individualna_vyrocna_sprava_8728957,eximbanka,2020,Individuálna výročná správa,pdf,1,1,108,2020.0,image_pages,"5 z 108 strán bez textu (napr. [2, 3, 4, 5, 6])"
+eximbanka_2020_individualna_vyrocna_sprava_8728957,eximbanka,2020,Individuálna výročná správa,pdf,1,1,108,2020.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+eximbanka_2020_individualna_vyrocna_sprava_8728957,eximbanka,2020,Individuálna výročná správa,pdf,1,1,108,2020.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+eximbanka_2020_individualna_vyrocna_sprava_8728957,eximbanka,2020,Individuálna výročná správa,pdf,1,1,108,2020.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+eximbanka_2020_individualna_vyrocna_sprava_8728957,eximbanka,2020,Individuálna výročná správa,pdf,1,1,108,2020.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+eximbanka_2020_individualna_vyrocna_sprava_8728957,eximbanka,2020,Individuálna výročná správa,pdf,1,1,108,2020.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+eximbanka_2021_individualna_vyrocna_sprava_9570740,eximbanka,2021,Individuálna výročná správa,pdf,1,1,102,2021.0,image_pages,1 z 102 strán bez textu (napr. [102])
+eximbanka_2021_individualna_vyrocna_sprava_9570740,eximbanka,2021,Individuálna výročná správa,pdf,1,1,102,2021.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+eximbanka_2021_individualna_vyrocna_sprava_9570740,eximbanka,2021,Individuálna výročná správa,pdf,1,1,102,2021.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+eximbanka_2021_individualna_vyrocna_sprava_9570740,eximbanka,2021,Individuálna výročná správa,pdf,1,1,102,2021.0,missing_section:profit_distribution,nenájdené: rozdelen\w* (zisku|výsledku)|vysporiadan\w* straty
+eximbanka_2021_individualna_vyrocna_sprava_9570740,eximbanka,2021,Individuálna výročná správa,pdf,1,1,102,2021.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+eximbanka_2021_individualna_vyrocna_sprava_9570740,eximbanka,2021,Individuálna výročná správa,pdf,1,1,102,2021.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+eximbanka_2021_individualna_vyrocna_sprava_9570740,eximbanka,2021,Individuálna výročná správa,pdf,1,1,102,2021.0,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+eximbanka_2021_individualna_vyrocna_sprava_9570740,eximbanka,2021,Individuálna výročná správa,pdf,1,1,102,2021.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+eximbanka_2022_individualna_vyrocna_sprava_10330455,eximbanka,2022,Individuálna výročná správa,pdf,1,1,124,,scanned,124 z 124 strán bez textovej vrstvy - text treba získať cez OCR
+eximbanka_2022_individualna_vyrocna_sprava_10330455,eximbanka,2022,Individuálna výročná správa,pdf,1,1,124,,too_short,"124 strán, 0 znakov"
+eximbanka_2022_individualna_vyrocna_sprava_10330455,eximbanka,2022,Individuálna výročná správa,pdf,1,1,124,,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+eximbanka_2022_individualna_vyrocna_sprava_10330455,eximbanka,2022,Individuálna výročná správa,pdf,1,1,124,,missing_section:events_after_period,"nenájdené: udalost\w*.{0,60}(po (skončení|dátume|dni)|po súva"
+eximbanka_2022_individualna_vyrocna_sprava_10330455,eximbanka,2022,Individuálna výročná správa,pdf,1,1,124,,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+eximbanka_2022_individualna_vyrocna_sprava_10330455,eximbanka,2022,Individuálna výročná správa,pdf,1,1,124,,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+eximbanka_2022_individualna_vyrocna_sprava_10330455,eximbanka,2022,Individuálna výročná správa,pdf,1,1,124,,missing_section:profit_distribution,nenájdené: rozdelen\w* (zisku|výsledku)|vysporiadan\w* straty
+eximbanka_2022_individualna_vyrocna_sprava_10330455,eximbanka,2022,Individuálna výročná správa,pdf,1,1,124,,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+eximbanka_2022_individualna_vyrocna_sprava_10330455,eximbanka,2022,Individuálna výročná správa,pdf,1,1,124,,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+eximbanka_2022_individualna_vyrocna_sprava_10330455,eximbanka,2022,Individuálna výročná správa,pdf,1,1,124,,missing_section:employees,nenájdené: zamestnan|employees
+eximbanka_2022_individualna_vyrocna_sprava_10330455,eximbanka,2022,Individuálna výročná správa,pdf,1,1,124,,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+eximbanka_2022_individualna_vyrocna_sprava_10330455,eximbanka,2022,Individuálna výročná správa,pdf,1,1,124,,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+eximbanka_2022_individualna_vyrocna_sprava_10330455,eximbanka,2022,Individuálna výročná správa,pdf,1,1,124,,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+eximbanka_2022_individualna_vyrocna_sprava_10330455,eximbanka,2022,Individuálna výročná správa,pdf,1,1,124,,ico_missing,IČO 35722959 nenájdené v texte
+eximbanka_2023_individualna_vyrocna_sprava_11174971,eximbanka,2023,Individuálna výročná správa,pdf,1,1,118,2023.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+eximbanka_2023_individualna_vyrocna_sprava_11174971,eximbanka,2023,Individuálna výročná správa,pdf,1,1,118,2023.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+eximbanka_2023_individualna_vyrocna_sprava_11174971,eximbanka,2023,Individuálna výročná správa,pdf,1,1,118,2023.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+eximbanka_2024_individualna_vyrocna_sprava_12035132,eximbanka,2024,Individuálna výročná správa,pdf,1,1,126,2024.0,image_pages,"11 z 126 strán bez textu (napr. [1, 2, 3, 60, 61])"
+eximbanka_2024_individualna_vyrocna_sprava_12035132,eximbanka,2024,Individuálna výročná správa,pdf,1,1,126,2024.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+eximbanka_2024_individualna_vyrocna_sprava_12035132,eximbanka,2024,Individuálna výročná správa,pdf,1,1,126,2024.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+otp_2019_individualna_vyrocna_sprava_7760352,otp,2019,Individuálna výročná správa,pdf,2,3,105,2019.0,image_pages,"2 z 105 strán bez textu (napr. [1, 105])"
+otp_2019_individualna_vyrocna_sprava_7760352,otp,2019,Individuálna výročná správa,pdf,2,3,105,2019.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+otp_2019_individualna_vyrocna_sprava_7760352,otp,2019,Individuálna výročná správa,pdf,2,3,105,2019.0,missing_section:events_after_period,"nenájdené: udalost\w*.{0,60}(po (skončení|dátume|dni)|po súva"
+otp_2019_individualna_vyrocna_sprava_7760352,otp,2019,Individuálna výročná správa,pdf,2,3,105,2019.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+otp_2019_individualna_vyrocna_sprava_7759902,otp,2019,Individuálna výročná správa,pdf,2,3,106,2019.0,image_pages,"2 z 106 strán bez textu (napr. [1, 106])"
+otp_2019_individualna_vyrocna_sprava_7759902,otp,2019,Individuálna výročná správa,pdf,2,3,106,2019.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+otp_2019_individualna_vyrocna_sprava_7759902,otp,2019,Individuálna výročná správa,pdf,2,3,106,2019.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+otp_2019_individualna_vyrocna_sprava_7599286,otp,2019,Individuálna výročná správa,pdf,1,3,5,2019.0,too_short,"5 strán, 7729 znakov"
+otp_2019_individualna_vyrocna_sprava_7599286,otp,2019,Individuálna výročná správa,pdf,1,3,5,2019.0,missing_section:events_after_period,"nenájdené: udalost\w*.{0,60}(po (skončení|dátume|dni)|po súva"
+otp_2019_individualna_vyrocna_sprava_7599286,otp,2019,Individuálna výročná správa,pdf,1,3,5,2019.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+otp_2019_individualna_vyrocna_sprava_7599286,otp,2019,Individuálna výročná správa,pdf,1,3,5,2019.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+otp_2019_individualna_vyrocna_sprava_7599286,otp,2019,Individuálna výročná správa,pdf,1,3,5,2019.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+otp_2019_individualna_vyrocna_sprava_7599286,otp,2019,Individuálna výročná správa,pdf,1,3,5,2019.0,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+otp_2019_individualna_vyrocna_sprava_7599286,otp,2019,Individuálna výročná správa,pdf,1,3,5,2019.0,missing_section:employees,nenájdené: zamestnan|employees
+otp_2019_individualna_vyrocna_sprava_7599286,otp,2019,Individuálna výročná správa,pdf,1,3,5,2019.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+otp_2019_individualna_vyrocna_sprava_7599286,otp,2019,Individuálna výročná správa,pdf,1,3,5,2019.0,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+otp_2019_individualna_vyrocna_sprava_7599286,otp,2019,Individuálna výročná správa,pdf,1,3,5,2019.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+otp_2019_rocna_financna_sprava_7599285,otp,2019,Ročná finančná správa,pdf,1,1,21,2019.0,image_pages,"3 z 21 strán bez textu (napr. [19, 20, 21])"
+otp_2019_rocna_financna_sprava_7599285,otp,2019,Ročná finančná správa,pdf,1,1,21,2019.0,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+otp_2019_rocna_financna_sprava_7599285,otp,2019,Ročná finančná správa,pdf,1,1,21,2019.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+otp_2019_rocna_financna_sprava_7599285,otp,2019,Ročná finančná správa,pdf,1,1,21,2019.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+otp_2020_individualna_vyrocna_sprava_8372323,otp,2020,Individuálna výročná správa,pdf,1,1,4,,scanned,4 z 4 strán bez textovej vrstvy - text treba získať cez OCR
+otp_2020_individualna_vyrocna_sprava_8372323,otp,2020,Individuálna výročná správa,pdf,1,1,4,,too_short,"4 strán, 0 znakov"
+otp_2020_individualna_vyrocna_sprava_8372323,otp,2020,Individuálna výročná správa,pdf,1,1,4,,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+otp_2020_individualna_vyrocna_sprava_8372323,otp,2020,Individuálna výročná správa,pdf,1,1,4,,missing_section:events_after_period,"nenájdené: udalost\w*.{0,60}(po (skončení|dátume|dni)|po súva"
+otp_2020_individualna_vyrocna_sprava_8372323,otp,2020,Individuálna výročná správa,pdf,1,1,4,,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+otp_2020_individualna_vyrocna_sprava_8372323,otp,2020,Individuálna výročná správa,pdf,1,1,4,,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+otp_2020_individualna_vyrocna_sprava_8372323,otp,2020,Individuálna výročná správa,pdf,1,1,4,,missing_section:profit_distribution,nenájdené: rozdelen\w* (zisku|výsledku)|vysporiadan\w* straty
+otp_2020_individualna_vyrocna_sprava_8372323,otp,2020,Individuálna výročná správa,pdf,1,1,4,,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+otp_2020_individualna_vyrocna_sprava_8372323,otp,2020,Individuálna výročná správa,pdf,1,1,4,,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+otp_2020_individualna_vyrocna_sprava_8372323,otp,2020,Individuálna výročná správa,pdf,1,1,4,,missing_section:employees,nenájdené: zamestnan|employees
+otp_2020_individualna_vyrocna_sprava_8372323,otp,2020,Individuálna výročná správa,pdf,1,1,4,,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+otp_2020_individualna_vyrocna_sprava_8372323,otp,2020,Individuálna výročná správa,pdf,1,1,4,,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+otp_2020_individualna_vyrocna_sprava_8372323,otp,2020,Individuálna výročná správa,pdf,1,1,4,,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+otp_2020_individualna_vyrocna_sprava_8372323,otp,2020,Individuálna výročná správa,pdf,1,1,4,,ico_missing,IČO 31318916 nenájdené v texte
+otp_2020_rocna_financna_sprava_8372278,otp,2020,Ročná finančná správa,pdf,1,1,21,2020.0,image_pages,"3 z 21 strán bez textu (napr. [19, 20, 21])"
+otp_2020_rocna_financna_sprava_8372278,otp,2020,Ročná finančná správa,pdf,1,1,21,2020.0,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+otp_2020_rocna_financna_sprava_8372278,otp,2020,Ročná finančná správa,pdf,1,1,21,2020.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+otp_2020_rocna_financna_sprava_8372278,otp,2020,Ročná finančná správa,pdf,1,1,21,2020.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+penta_2019_individualna_vyrocna_sprava_7466397,penta,2019,Individuálna výročná správa,pdf,1,1,97,,scanned,97 z 97 strán bez textovej vrstvy - text treba získať cez OCR
+penta_2019_individualna_vyrocna_sprava_7466397,penta,2019,Individuálna výročná správa,pdf,1,1,97,,too_short,"97 strán, 0 znakov"
+penta_2019_individualna_vyrocna_sprava_7466397,penta,2019,Individuálna výročná správa,pdf,1,1,97,,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+penta_2019_individualna_vyrocna_sprava_7466397,penta,2019,Individuálna výročná správa,pdf,1,1,97,,missing_section:events_after_period,"nenájdené: udalost\w*.{0,60}(po (skončení|dátume|dni)|po súva"
+penta_2019_individualna_vyrocna_sprava_7466397,penta,2019,Individuálna výročná správa,pdf,1,1,97,,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+penta_2019_individualna_vyrocna_sprava_7466397,penta,2019,Individuálna výročná správa,pdf,1,1,97,,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+penta_2019_individualna_vyrocna_sprava_7466397,penta,2019,Individuálna výročná správa,pdf,1,1,97,,missing_section:profit_distribution,nenájdené: rozdelen\w* (zisku|výsledku)|vysporiadan\w* straty
+penta_2019_individualna_vyrocna_sprava_7466397,penta,2019,Individuálna výročná správa,pdf,1,1,97,,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+penta_2019_individualna_vyrocna_sprava_7466397,penta,2019,Individuálna výročná správa,pdf,1,1,97,,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+penta_2019_individualna_vyrocna_sprava_7466397,penta,2019,Individuálna výročná správa,pdf,1,1,97,,missing_section:employees,nenájdené: zamestnan|employees
+penta_2019_individualna_vyrocna_sprava_7466397,penta,2019,Individuálna výročná správa,pdf,1,1,97,,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+penta_2019_individualna_vyrocna_sprava_7466397,penta,2019,Individuálna výročná správa,pdf,1,1,97,,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+penta_2019_individualna_vyrocna_sprava_7466397,penta,2019,Individuálna výročná správa,pdf,1,1,97,,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+penta_2019_individualna_vyrocna_sprava_7466397,penta,2019,Individuálna výročná správa,pdf,1,1,97,,ico_missing,IČO 31634419 nenájdené v texte
+penta_2020_individualna_vyrocna_sprava_8346401,penta,2020,Individuálna výročná správa,pdf,1,1,101,,scanned,101 z 101 strán bez textovej vrstvy - text treba získať cez OCR
+penta_2020_individualna_vyrocna_sprava_8346401,penta,2020,Individuálna výročná správa,pdf,1,1,101,,too_short,"101 strán, 0 znakov"
+penta_2020_individualna_vyrocna_sprava_8346401,penta,2020,Individuálna výročná správa,pdf,1,1,101,,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+penta_2020_individualna_vyrocna_sprava_8346401,penta,2020,Individuálna výročná správa,pdf,1,1,101,,missing_section:events_after_period,"nenájdené: udalost\w*.{0,60}(po (skončení|dátume|dni)|po súva"
+penta_2020_individualna_vyrocna_sprava_8346401,penta,2020,Individuálna výročná správa,pdf,1,1,101,,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+penta_2020_individualna_vyrocna_sprava_8346401,penta,2020,Individuálna výročná správa,pdf,1,1,101,,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+penta_2020_individualna_vyrocna_sprava_8346401,penta,2020,Individuálna výročná správa,pdf,1,1,101,,missing_section:profit_distribution,nenájdené: rozdelen\w* (zisku|výsledku)|vysporiadan\w* straty
+penta_2020_individualna_vyrocna_sprava_8346401,penta,2020,Individuálna výročná správa,pdf,1,1,101,,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+penta_2020_individualna_vyrocna_sprava_8346401,penta,2020,Individuálna výročná správa,pdf,1,1,101,,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+penta_2020_individualna_vyrocna_sprava_8346401,penta,2020,Individuálna výročná správa,pdf,1,1,101,,missing_section:employees,nenájdené: zamestnan|employees
+penta_2020_individualna_vyrocna_sprava_8346401,penta,2020,Individuálna výročná správa,pdf,1,1,101,,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+penta_2020_individualna_vyrocna_sprava_8346401,penta,2020,Individuálna výročná správa,pdf,1,1,101,,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+penta_2020_individualna_vyrocna_sprava_8346401,penta,2020,Individuálna výročná správa,pdf,1,1,101,,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+penta_2020_individualna_vyrocna_sprava_8346401,penta,2020,Individuálna výročná správa,pdf,1,1,101,,ico_missing,IČO 31634419 nenájdené v texte
+penta_2021_individualna_vyrocna_sprava_9330704,penta,2021,Individuálna výročná správa,pdf,1,1,98,2021.0,image_pages,"6 z 98 strán bez textu (napr. [15, 16, 17, 18, 19])"
+penta_2021_individualna_vyrocna_sprava_9330704,penta,2021,Individuálna výročná správa,pdf,1,1,98,2021.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+penta_2021_individualna_vyrocna_sprava_9330704,penta,2021,Individuálna výročná správa,pdf,1,1,98,2021.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+penta_2021_individualna_vyrocna_sprava_9330704,penta,2021,Individuálna výročná správa,pdf,1,1,98,2021.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+penta_2022_individualna_vyrocna_sprava_10030361,penta,2022,Individuálna výročná správa,pdf,1,1,92,2022.0,image_pages,"6 z 92 strán bez textu (napr. [15, 16, 17, 18, 19])"
+penta_2022_individualna_vyrocna_sprava_10030361,penta,2022,Individuálna výročná správa,pdf,1,1,92,2022.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+penta_2022_individualna_vyrocna_sprava_10030361,penta,2022,Individuálna výročná správa,pdf,1,1,92,2022.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+penta_2022_individualna_vyrocna_sprava_10030361,penta,2022,Individuálna výročná správa,pdf,1,1,92,2022.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+penta_2023_individualna_vyrocna_sprava_10786321,penta,2023,Individuálna výročná správa,pdf,1,1,91,2023.0,image_pages,"6 z 91 strán bez textu (napr. [15, 16, 17, 18, 19])"
+penta_2023_individualna_vyrocna_sprava_10786321,penta,2023,Individuálna výročná správa,pdf,1,1,91,2023.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+penta_2023_individualna_vyrocna_sprava_10786321,penta,2023,Individuálna výročná správa,pdf,1,1,91,2023.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+penta_2023_individualna_vyrocna_sprava_10786321,penta,2023,Individuálna výročná správa,pdf,1,1,91,2023.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+penta_2024_individualna_vyrocna_sprava_11655891,penta,2024,Individuálna výročná správa,pdf,1,1,92,2024.0,image_pages,1 z 92 strán bez textu (napr. [92])
+penta_2024_individualna_vyrocna_sprava_11655891,penta,2024,Individuálna výročná správa,pdf,1,1,92,2024.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+penta_2024_individualna_vyrocna_sprava_11655891,penta,2024,Individuálna výročná správa,pdf,1,1,92,2024.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+penta_2024_individualna_vyrocna_sprava_11655891,penta,2024,Individuálna výročná správa,pdf,1,1,92,2024.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+penta_2025_individualna_vyrocna_sprava_12636401,penta,2025,Individuálna výročná správa,pdf,1,1,92,2025.0,image_pages,"6 z 92 strán bez textu (napr. [15, 16, 17, 18, 19])"
+penta_2025_individualna_vyrocna_sprava_12636401,penta,2025,Individuálna výročná správa,pdf,1,1,92,2025.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+penta_2025_individualna_vyrocna_sprava_12636401,penta,2025,Individuálna výročná správa,pdf,1,1,92,2025.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+penta_2025_individualna_vyrocna_sprava_12636401,penta,2025,Individuálna výročná správa,pdf,1,1,92,2025.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+prima_2019_individualna_vyrocna_sprava_7599380,prima,2019,Individuálna výročná správa,pdf,1,1,77,2019.0,image_pages,"6 z 77 strán bez textu (napr. [1, 24, 25, 26, 27])"
+prima_2019_individualna_vyrocna_sprava_7599380,prima,2019,Individuálna výročná správa,pdf,1,1,77,2019.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+prima_2019_individualna_vyrocna_sprava_7599380,prima,2019,Individuálna výročná správa,pdf,1,1,77,2019.0,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+prima_2019_individualna_vyrocna_sprava_7599380,prima,2019,Individuálna výročná správa,pdf,1,1,77,2019.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+prima_2019_rocna_financna_sprava_7598811,prima,2019,Ročná finančná správa,pdf,1,1,6,2019.0,image_pages,1 z 6 strán bez textu (napr. [4])
+prima_2019_rocna_financna_sprava_7598811,prima,2019,Ročná finančná správa,pdf,1,1,6,2019.0,too_short,"6 strán, 12143 znakov"
+prima_2019_rocna_financna_sprava_7598811,prima,2019,Ročná finančná správa,pdf,1,1,6,2019.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+prima_2019_rocna_financna_sprava_7598811,prima,2019,Ročná finančná správa,pdf,1,1,6,2019.0,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+prima_2019_rocna_financna_sprava_7598811,prima,2019,Ročná finančná správa,pdf,1,1,6,2019.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+prima_2019_rocna_financna_sprava_7598811,prima,2019,Ročná finančná správa,pdf,1,1,6,2019.0,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+prima_2019_rocna_financna_sprava_7598811,prima,2019,Ročná finančná správa,pdf,1,1,6,2019.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+prima_2020_individualna_vyrocna_sprava_8368170,prima,2020,Individuálna výročná správa,pdf,1,1,77,2020.0,image_pages,"6 z 77 strán bez textu (napr. [1, 24, 25, 26, 27])"
+prima_2020_individualna_vyrocna_sprava_8368170,prima,2020,Individuálna výročná správa,pdf,1,1,77,2020.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+prima_2020_individualna_vyrocna_sprava_8368170,prima,2020,Individuálna výročná správa,pdf,1,1,77,2020.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+prima_2020_rocna_financna_sprava_8367677,prima,2020,Ročná finančná správa,pdf,1,1,6,2020.0,image_pages,1 z 6 strán bez textu (napr. [4])
+prima_2020_rocna_financna_sprava_8367677,prima,2020,Ročná finančná správa,pdf,1,1,6,2020.0,too_short,"6 strán, 11278 znakov"
+prima_2020_rocna_financna_sprava_8367677,prima,2020,Ročná finančná správa,pdf,1,1,6,2020.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+prima_2020_rocna_financna_sprava_8367677,prima,2020,Ročná finančná správa,pdf,1,1,6,2020.0,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+prima_2020_rocna_financna_sprava_8367677,prima,2020,Ročná finančná správa,pdf,1,1,6,2020.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+prima_2020_rocna_financna_sprava_8367677,prima,2020,Ročná finančná správa,pdf,1,1,6,2020.0,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+prima_2020_rocna_financna_sprava_8367677,prima,2020,Ročná finančná správa,pdf,1,1,6,2020.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+prima_2021_individualna_vyrocna_sprava_9195049,prima,2021,Individuálna výročná správa,pdf,1,1,78,2021.0,image_pages,"6 z 78 strán bez textu (napr. [1, 24, 25, 26, 27])"
+prima_2021_individualna_vyrocna_sprava_9195049,prima,2021,Individuálna výročná správa,pdf,1,1,78,2021.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+prima_2021_individualna_vyrocna_sprava_9195049,prima,2021,Individuálna výročná správa,pdf,1,1,78,2021.0,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+prima_2021_individualna_vyrocna_sprava_9195049,prima,2021,Individuálna výročná správa,pdf,1,1,78,2021.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+prima_2021_rocna_financna_sprava_9195046,prima,2021,Ročná finančná správa,pdf,1,1,6,2021.0,too_short,"6 strán, 11762 znakov"
+prima_2021_rocna_financna_sprava_9195046,prima,2021,Ročná finančná správa,pdf,1,1,6,2021.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+prima_2021_rocna_financna_sprava_9195046,prima,2021,Ročná finančná správa,pdf,1,1,6,2021.0,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+prima_2021_rocna_financna_sprava_9195046,prima,2021,Ročná finančná správa,pdf,1,1,6,2021.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+prima_2021_rocna_financna_sprava_9195046,prima,2021,Ročná finančná správa,pdf,1,1,6,2021.0,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+prima_2021_rocna_financna_sprava_9195046,prima,2021,Ročná finančná správa,pdf,1,1,6,2021.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+prima_2021_rocna_financna_sprava_9195046,prima,2021,Ročná finančná správa,pdf,1,1,6,2021.0,esef_expected,ročná finančná správa za 2021 podaná ako PDF
+prima_2022_individualna_vyrocna_sprava_9983032,prima,2022,Individuálna výročná správa,pdf,1,1,78,2022.0,image_pages,"6 z 78 strán bez textu (napr. [1, 24, 25, 26, 27])"
+prima_2022_individualna_vyrocna_sprava_9983032,prima,2022,Individuálna výročná správa,pdf,1,1,78,2022.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+prima_2022_individualna_vyrocna_sprava_9983032,prima,2022,Individuálna výročná správa,pdf,1,1,78,2022.0,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+prima_2022_individualna_vyrocna_sprava_9983032,prima,2022,Individuálna výročná správa,pdf,1,1,78,2022.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+prima_2022_rocna_financna_sprava_9982654,prima,2022,Ročná finančná správa,pdf,1,1,6,2022.0,image_pages,1 z 6 strán bez textu (napr. [4])
+prima_2022_rocna_financna_sprava_9982654,prima,2022,Ročná finančná správa,pdf,1,1,6,2022.0,too_short,"6 strán, 11062 znakov"
+prima_2022_rocna_financna_sprava_9982654,prima,2022,Ročná finančná správa,pdf,1,1,6,2022.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+prima_2022_rocna_financna_sprava_9982654,prima,2022,Ročná finančná správa,pdf,1,1,6,2022.0,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+prima_2022_rocna_financna_sprava_9982654,prima,2022,Ročná finančná správa,pdf,1,1,6,2022.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+prima_2022_rocna_financna_sprava_9982654,prima,2022,Ročná finančná správa,pdf,1,1,6,2022.0,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+prima_2022_rocna_financna_sprava_9982654,prima,2022,Ročná finančná správa,pdf,1,1,6,2022.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+prima_2022_rocna_financna_sprava_9982654,prima,2022,Ročná finančná správa,pdf,1,1,6,2022.0,esef_expected,ročná finančná správa za 2022 podaná ako PDF
+prima_2023_individualna_vyrocna_sprava_11108750,prima,2023,Individuálna výročná správa,pdf,1,1,80,2023.0,image_pages,"7 z 80 strán bez textu (napr. [1, 25, 26, 27, 28])"
+prima_2023_individualna_vyrocna_sprava_11108750,prima,2023,Individuálna výročná správa,pdf,1,1,80,2023.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+prima_2023_individualna_vyrocna_sprava_11108750,prima,2023,Individuálna výročná správa,pdf,1,1,80,2023.0,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+prima_2023_individualna_vyrocna_sprava_11108750,prima,2023,Individuálna výročná správa,pdf,1,1,80,2023.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+prima_2023_rocna_financna_sprava_11109172,prima,2023,Ročná finančná správa,pdf,1,1,6,2023.0,too_short,"6 strán, 12045 znakov"
+prima_2023_rocna_financna_sprava_11109172,prima,2023,Ročná finančná správa,pdf,1,1,6,2023.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+prima_2023_rocna_financna_sprava_11109172,prima,2023,Ročná finančná správa,pdf,1,1,6,2023.0,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+prima_2023_rocna_financna_sprava_11109172,prima,2023,Ročná finančná správa,pdf,1,1,6,2023.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+prima_2023_rocna_financna_sprava_11109172,prima,2023,Ročná finančná správa,pdf,1,1,6,2023.0,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+prima_2023_rocna_financna_sprava_11109172,prima,2023,Ročná finančná správa,pdf,1,1,6,2023.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+prima_2023_rocna_financna_sprava_11109172,prima,2023,Ročná finančná správa,pdf,1,1,6,2023.0,esef_expected,ročná finančná správa za 2023 podaná ako PDF
+prima_2024_individualna_vyrocna_sprava_11641693,prima,2024,Individuálna výročná správa,pdf,1,1,255,2024.0,image_pages,"13 z 255 strán bez textu (napr. [1, 2, 23, 24, 25])"
+prima_2024_individualna_vyrocna_sprava_11641693,prima,2024,Individuálna výročná správa,pdf,1,1,255,2024.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+prima_2024_individualna_vyrocna_sprava_11641693,prima,2024,Individuálna výročná správa,pdf,1,1,255,2024.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+prima_2024_rocna_financna_sprava_11641285,prima,2024,Ročná finančná správa,pdf,1,1,255,2024.0,image_pages,"13 z 255 strán bez textu (napr. [1, 2, 23, 24, 25])"
+prima_2024_rocna_financna_sprava_11641285,prima,2024,Ročná finančná správa,pdf,1,1,255,2024.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+prima_2024_rocna_financna_sprava_11641285,prima,2024,Ročná finančná správa,pdf,1,1,255,2024.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+prima_2024_rocna_financna_sprava_11641285,prima,2024,Ročná finančná správa,pdf,1,1,255,2024.0,esef_expected,ročná finančná správa za 2024 podaná ako PDF
+prima_2024_rocna_financna_sprava_11641284,prima,2024,Ročná finančná správa,pdf,1,1,6,2024.0,too_short,"6 strán, 12227 znakov"
+prima_2024_rocna_financna_sprava_11641284,prima,2024,Ročná finančná správa,pdf,1,1,6,2024.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+prima_2024_rocna_financna_sprava_11641284,prima,2024,Ročná finančná správa,pdf,1,1,6,2024.0,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+prima_2024_rocna_financna_sprava_11641284,prima,2024,Ročná finančná správa,pdf,1,1,6,2024.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+prima_2024_rocna_financna_sprava_11641284,prima,2024,Ročná finančná správa,pdf,1,1,6,2024.0,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+prima_2024_rocna_financna_sprava_11641284,prima,2024,Ročná finančná správa,pdf,1,1,6,2024.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+prima_2024_rocna_financna_sprava_11641284,prima,2024,Ročná finančná správa,pdf,1,1,6,2024.0,esef_expected,ročná finančná správa za 2024 podaná ako PDF
+prima_2025_individualna_vyrocna_sprava_12522892,prima,2025,Individuálna výročná správa,pdf,1,1,280,2025.0,image_pages,"65 z 280 strán bez textu (napr. [1, 2, 23, 24, 25])"
+prima_2025_individualna_vyrocna_sprava_12522892,prima,2025,Individuálna výročná správa,pdf,1,1,280,2025.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+prima_2025_individualna_vyrocna_sprava_12522892,prima,2025,Individuálna výročná správa,pdf,1,1,280,2025.0,missing_section:events_after_period,"nenájdené: udalost\w*.{0,60}(po (skončení|dátume|dni)|po súva"
+prima_2025_individualna_vyrocna_sprava_12522892,prima,2025,Individuálna výročná správa,pdf,1,1,280,2025.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+prima_2025_individualna_vyrocna_sprava_12522892,prima,2025,Individuálna výročná správa,pdf,1,1,280,2025.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+prima_2025_individualna_vyrocna_sprava_12522892,prima,2025,Individuálna výročná správa,pdf,1,1,280,2025.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+prima_2025_individualna_vyrocna_sprava_12522892,prima,2025,Individuálna výročná správa,pdf,1,1,280,2025.0,ico_missing,IČO 31575951 nenájdené v texte
+prima_2025_rocna_financna_sprava_12522323,prima,2025,Ročná finančná správa,pdf,1,1,6,2025.0,too_short,"6 strán, 12202 znakov"
+prima_2025_rocna_financna_sprava_12522323,prima,2025,Ročná finančná správa,pdf,1,1,6,2025.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+prima_2025_rocna_financna_sprava_12522323,prima,2025,Ročná finančná správa,pdf,1,1,6,2025.0,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+prima_2025_rocna_financna_sprava_12522323,prima,2025,Ročná finančná správa,pdf,1,1,6,2025.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+prima_2025_rocna_financna_sprava_12522323,prima,2025,Ročná finančná správa,pdf,1,1,6,2025.0,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+prima_2025_rocna_financna_sprava_12522323,prima,2025,Ročná finančná správa,pdf,1,1,6,2025.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+prima_2025_rocna_financna_sprava_12522323,prima,2025,Ročná finančná správa,pdf,1,1,6,2025.0,esef_expected,ročná finančná správa za 2025 podaná ako PDF
+prima_2025_rocna_financna_sprava_12522324,prima,2025,Ročná finančná správa,pdf,1,1,6,,scanned,6 z 6 strán bez textovej vrstvy - text treba získať cez OCR
+prima_2025_rocna_financna_sprava_12522324,prima,2025,Ročná finančná správa,pdf,1,1,6,,too_short,"6 strán, 0 znakov"
+prima_2025_rocna_financna_sprava_12522324,prima,2025,Ročná finančná správa,pdf,1,1,6,,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+prima_2025_rocna_financna_sprava_12522324,prima,2025,Ročná finančná správa,pdf,1,1,6,,missing_section:events_after_period,"nenájdené: udalost\w*.{0,60}(po (skončení|dátume|dni)|po súva"
+prima_2025_rocna_financna_sprava_12522324,prima,2025,Ročná finančná správa,pdf,1,1,6,,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+prima_2025_rocna_financna_sprava_12522324,prima,2025,Ročná finančná správa,pdf,1,1,6,,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+prima_2025_rocna_financna_sprava_12522324,prima,2025,Ročná finančná správa,pdf,1,1,6,,missing_section:profit_distribution,nenájdené: rozdelen\w* (zisku|výsledku)|vysporiadan\w* straty
+prima_2025_rocna_financna_sprava_12522324,prima,2025,Ročná finančná správa,pdf,1,1,6,,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+prima_2025_rocna_financna_sprava_12522324,prima,2025,Ročná finančná správa,pdf,1,1,6,,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+prima_2025_rocna_financna_sprava_12522324,prima,2025,Ročná finančná správa,pdf,1,1,6,,missing_section:employees,nenájdené: zamestnan|employees
+prima_2025_rocna_financna_sprava_12522324,prima,2025,Ročná finančná správa,pdf,1,1,6,,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+prima_2025_rocna_financna_sprava_12522324,prima,2025,Ročná finančná správa,pdf,1,1,6,,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+prima_2025_rocna_financna_sprava_12522324,prima,2025,Ročná finančná správa,pdf,1,1,6,,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+prima_2025_rocna_financna_sprava_12522324,prima,2025,Ročná finančná správa,pdf,1,1,6,,ico_missing,IČO 31575951 nenájdené v texte
+prima_2025_rocna_financna_sprava_12522324,prima,2025,Ročná finančná správa,pdf,1,1,6,,esef_expected,ročná finančná správa za 2025 podaná ako PDF
+slsp_2019_individualna_vyrocna_sprava_7489170,slsp,2019,Individuálna výročná správa,pdf,1,1,324,2019.0,image_pages,"10 z 324 strán bez textu (napr. [2, 3, 4, 23, 41])"
+slsp_2019_individualna_vyrocna_sprava_7489170,slsp,2019,Individuálna výročná správa,pdf,1,1,324,2019.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+slsp_2019_individualna_vyrocna_sprava_7489170,slsp,2019,Individuálna výročná správa,pdf,1,1,324,2019.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+slsp_2019_rocna_financna_sprava_7493837,slsp,2019,Ročná finančná správa,pdf,1,1,324,2019.0,image_pages,"11 z 324 strán bez textu (napr. [2, 3, 23, 41, 55])"
+slsp_2019_rocna_financna_sprava_7493837,slsp,2019,Ročná finančná správa,pdf,1,1,324,2019.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+slsp_2019_rocna_financna_sprava_7493838,slsp,2019,Ročná finančná správa,pdf,1,1,2,,scanned,2 z 2 strán bez textovej vrstvy - text treba získať cez OCR
+slsp_2019_rocna_financna_sprava_7493838,slsp,2019,Ročná finančná správa,pdf,1,1,2,,too_short,"2 strán, 0 znakov"
+slsp_2019_rocna_financna_sprava_7493838,slsp,2019,Ročná finančná správa,pdf,1,1,2,,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+slsp_2019_rocna_financna_sprava_7493838,slsp,2019,Ročná finančná správa,pdf,1,1,2,,missing_section:events_after_period,"nenájdené: udalost\w*.{0,60}(po (skončení|dátume|dni)|po súva"
+slsp_2019_rocna_financna_sprava_7493838,slsp,2019,Ročná finančná správa,pdf,1,1,2,,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+slsp_2019_rocna_financna_sprava_7493838,slsp,2019,Ročná finančná správa,pdf,1,1,2,,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+slsp_2019_rocna_financna_sprava_7493838,slsp,2019,Ročná finančná správa,pdf,1,1,2,,missing_section:profit_distribution,nenájdené: rozdelen\w* (zisku|výsledku)|vysporiadan\w* straty
+slsp_2019_rocna_financna_sprava_7493838,slsp,2019,Ročná finančná správa,pdf,1,1,2,,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+slsp_2019_rocna_financna_sprava_7493838,slsp,2019,Ročná finančná správa,pdf,1,1,2,,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+slsp_2019_rocna_financna_sprava_7493838,slsp,2019,Ročná finančná správa,pdf,1,1,2,,missing_section:employees,nenájdené: zamestnan|employees
+slsp_2019_rocna_financna_sprava_7493838,slsp,2019,Ročná finančná správa,pdf,1,1,2,,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+slsp_2019_rocna_financna_sprava_7493838,slsp,2019,Ročná finančná správa,pdf,1,1,2,,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+slsp_2019_rocna_financna_sprava_7493838,slsp,2019,Ročná finančná správa,pdf,1,1,2,,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+slsp_2019_rocna_financna_sprava_7493838,slsp,2019,Ročná finančná správa,pdf,1,1,2,,ico_missing,IČO 00151653 nenájdené v texte
+slsp_2019_rocna_financna_sprava_7493839,slsp,2019,Ročná finančná správa,pdf,1,1,1,,too_short,"1 strán, 1034 znakov"
+slsp_2019_rocna_financna_sprava_7493839,slsp,2019,Ročná finančná správa,pdf,1,1,1,,no_auditor_report,správa nezávislého audítora nenájdená v texte
+slsp_2019_rocna_financna_sprava_7493839,slsp,2019,Ročná finančná správa,pdf,1,1,1,,missing_section:events_after_period,"nenájdené: udalost\w*.{0,60}(po (skončení|dátume|dni)|po súva"
+slsp_2019_rocna_financna_sprava_7493839,slsp,2019,Ročná finančná správa,pdf,1,1,1,,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+slsp_2019_rocna_financna_sprava_7493839,slsp,2019,Ročná finančná správa,pdf,1,1,1,,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+slsp_2019_rocna_financna_sprava_7493839,slsp,2019,Ročná finančná správa,pdf,1,1,1,,missing_section:profit_distribution,nenájdené: rozdelen\w* (zisku|výsledku)|vysporiadan\w* straty
+slsp_2019_rocna_financna_sprava_7493839,slsp,2019,Ročná finančná správa,pdf,1,1,1,,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+slsp_2019_rocna_financna_sprava_7493839,slsp,2019,Ročná finančná správa,pdf,1,1,1,,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+slsp_2019_rocna_financna_sprava_7493839,slsp,2019,Ročná finančná správa,pdf,1,1,1,,missing_section:employees,nenájdené: zamestnan|employees
+slsp_2019_rocna_financna_sprava_7493839,slsp,2019,Ročná finančná správa,pdf,1,1,1,,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+slsp_2019_rocna_financna_sprava_7493839,slsp,2019,Ročná finančná správa,pdf,1,1,1,,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+slsp_2019_rocna_financna_sprava_7493839,slsp,2019,Ročná finančná správa,pdf,1,1,1,,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+slsp_2019_rocna_financna_sprava_7493839,slsp,2019,Ročná finančná správa,pdf,1,1,1,,ico_missing,IČO 00151653 nenájdené v texte
+slsp_2020_individualna_vyrocna_sprava_8324515,slsp,2020,Individuálna výročná správa,pdf,1,1,338,2020.0,image_pages,"17 z 338 strán bez textu (napr. [2, 3, 4, 53, 54])"
+slsp_2020_individualna_vyrocna_sprava_8324515,slsp,2020,Individuálna výročná správa,pdf,1,1,338,2020.0,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+slsp_2020_individualna_vyrocna_sprava_8324515,slsp,2020,Individuálna výročná správa,pdf,1,1,338,2020.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+slsp_2020_individualna_vyrocna_sprava_8324515,slsp,2020,Individuálna výročná správa,pdf,1,1,338,2020.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+slsp_2020_rocna_financna_sprava_8290423,slsp,2020,Ročná finančná správa,pdf,1,1,338,2020.0,image_pages,"17 z 338 strán bez textu (napr. [2, 3, 4, 53, 54])"
+slsp_2020_rocna_financna_sprava_8290423,slsp,2020,Ročná finančná správa,pdf,1,1,338,2020.0,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+slsp_2020_rocna_financna_sprava_8290423,slsp,2020,Ročná finančná správa,pdf,1,1,338,2020.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+slsp_2020_rocna_financna_sprava_8290423,slsp,2020,Ročná finančná správa,pdf,1,1,338,2020.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+slsp_2020_rocna_financna_sprava_8290424,slsp,2020,Ročná finančná správa,pdf,1,1,2,2020.0,too_short,"2 strán, 17810 znakov"
+slsp_2020_rocna_financna_sprava_8290424,slsp,2020,Ročná finančná správa,pdf,1,1,2,2020.0,no_auditor_report,správa nezávislého audítora nenájdená v texte
+slsp_2020_rocna_financna_sprava_8290424,slsp,2020,Ročná finančná správa,pdf,1,1,2,2020.0,missing_section:events_after_period,"nenájdené: udalost\w*.{0,60}(po (skončení|dátume|dni)|po súva"
+slsp_2020_rocna_financna_sprava_8290424,slsp,2020,Ročná finančná správa,pdf,1,1,2,2020.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+slsp_2020_rocna_financna_sprava_8290424,slsp,2020,Ročná finančná správa,pdf,1,1,2,2020.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+slsp_2020_rocna_financna_sprava_8290424,slsp,2020,Ročná finančná správa,pdf,1,1,2,2020.0,missing_section:profit_distribution,nenájdené: rozdelen\w* (zisku|výsledku)|vysporiadan\w* straty
+slsp_2020_rocna_financna_sprava_8290424,slsp,2020,Ročná finančná správa,pdf,1,1,2,2020.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+slsp_2020_rocna_financna_sprava_8290424,slsp,2020,Ročná finančná správa,pdf,1,1,2,2020.0,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+slsp_2020_rocna_financna_sprava_8290424,slsp,2020,Ročná finančná správa,pdf,1,1,2,2020.0,missing_section:employees,nenájdené: zamestnan|employees
+slsp_2020_rocna_financna_sprava_8290424,slsp,2020,Ročná finančná správa,pdf,1,1,2,2020.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+slsp_2020_rocna_financna_sprava_8290424,slsp,2020,Ročná finančná správa,pdf,1,1,2,2020.0,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+slsp_2020_rocna_financna_sprava_8290424,slsp,2020,Ročná finančná správa,pdf,1,1,2,2020.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+slsp_2020_rocna_financna_sprava_8290425,slsp,2020,Ročná finančná správa,pdf,1,1,1,,scanned,1 z 1 strán bez textovej vrstvy - text treba získať cez OCR
+slsp_2020_rocna_financna_sprava_8290425,slsp,2020,Ročná finančná správa,pdf,1,1,1,,too_short,"1 strán, 0 znakov"
+slsp_2020_rocna_financna_sprava_8290425,slsp,2020,Ročná finančná správa,pdf,1,1,1,,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+slsp_2020_rocna_financna_sprava_8290425,slsp,2020,Ročná finančná správa,pdf,1,1,1,,missing_section:events_after_period,"nenájdené: udalost\w*.{0,60}(po (skončení|dátume|dni)|po súva"
+slsp_2020_rocna_financna_sprava_8290425,slsp,2020,Ročná finančná správa,pdf,1,1,1,,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+slsp_2020_rocna_financna_sprava_8290425,slsp,2020,Ročná finančná správa,pdf,1,1,1,,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+slsp_2020_rocna_financna_sprava_8290425,slsp,2020,Ročná finančná správa,pdf,1,1,1,,missing_section:profit_distribution,nenájdené: rozdelen\w* (zisku|výsledku)|vysporiadan\w* straty
+slsp_2020_rocna_financna_sprava_8290425,slsp,2020,Ročná finančná správa,pdf,1,1,1,,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+slsp_2020_rocna_financna_sprava_8290425,slsp,2020,Ročná finančná správa,pdf,1,1,1,,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+slsp_2020_rocna_financna_sprava_8290425,slsp,2020,Ročná finančná správa,pdf,1,1,1,,missing_section:employees,nenájdené: zamestnan|employees
+slsp_2020_rocna_financna_sprava_8290425,slsp,2020,Ročná finančná správa,pdf,1,1,1,,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+slsp_2020_rocna_financna_sprava_8290425,slsp,2020,Ročná finančná správa,pdf,1,1,1,,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+slsp_2020_rocna_financna_sprava_8290425,slsp,2020,Ročná finančná správa,pdf,1,1,1,,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+slsp_2021_individualna_vyrocna_sprava_9160078,slsp,2021,Individuálna výročná správa,pdf,1,1,406,2021.0,image_pages,"7 z 406 strán bez textu (napr. [2, 4, 6, 14, 17])"
+slsp_2021_individualna_vyrocna_sprava_9160078,slsp,2021,Individuálna výročná správa,pdf,1,1,406,2021.0,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+slsp_2021_individualna_vyrocna_sprava_9160078,slsp,2021,Individuálna výročná správa,pdf,1,1,406,2021.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+slsp_2021_individualna_vyrocna_sprava_9160078,slsp,2021,Individuálna výročná správa,pdf,1,1,406,2021.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+slsp_2021_individualna_vyrocna_sprava_9160078,slsp,2021,Individuálna výročná správa,pdf,1,1,406,2021.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+slsp_2022_individualna_vyrocna_sprava_9969921,slsp,2022,Individuálna výročná správa,pdf,1,1,308,2022.0,image_pages,"9 z 308 strán bez textu (napr. [2, 4, 6, 15, 17])"
+slsp_2022_individualna_vyrocna_sprava_9969921,slsp,2022,Individuálna výročná správa,pdf,1,1,308,2022.0,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+slsp_2022_individualna_vyrocna_sprava_9969921,slsp,2022,Individuálna výročná správa,pdf,1,1,308,2022.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+slsp_2022_individualna_vyrocna_sprava_9969921,slsp,2022,Individuálna výročná správa,pdf,1,1,308,2022.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+slsp_2022_individualna_vyrocna_sprava_9969921,slsp,2022,Individuálna výročná správa,pdf,1,1,308,2022.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+slsp_2022_rocna_financna_sprava_9969885,slsp,2022,Ročná finančná správa,pdf,1,1,308,2022.0,image_pages,"9 z 308 strán bez textu (napr. [2, 4, 6, 15, 17])"
+slsp_2022_rocna_financna_sprava_9969885,slsp,2022,Ročná finančná správa,pdf,1,1,308,2022.0,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+slsp_2022_rocna_financna_sprava_9969885,slsp,2022,Ročná finančná správa,pdf,1,1,308,2022.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+slsp_2022_rocna_financna_sprava_9969885,slsp,2022,Ročná finančná správa,pdf,1,1,308,2022.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+slsp_2022_rocna_financna_sprava_9969885,slsp,2022,Ročná finančná správa,pdf,1,1,308,2022.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+slsp_2022_rocna_financna_sprava_9969885,slsp,2022,Ročná finančná správa,pdf,1,1,308,2022.0,esef_expected,ročná finančná správa za 2022 podaná ako PDF
+slsp_2022_rocna_financna_sprava_9969886,slsp,2022,Ročná finančná správa,pdf,1,1,1,2022.0,too_short,"1 strán, 14470 znakov"
+slsp_2022_rocna_financna_sprava_9969886,slsp,2022,Ročná finančná správa,pdf,1,1,1,2022.0,no_auditor_report,správa nezávislého audítora nenájdená v texte
+slsp_2022_rocna_financna_sprava_9969886,slsp,2022,Ročná finančná správa,pdf,1,1,1,2022.0,missing_section:events_after_period,"nenájdené: udalost\w*.{0,60}(po (skončení|dátume|dni)|po súva"
+slsp_2022_rocna_financna_sprava_9969886,slsp,2022,Ročná finančná správa,pdf,1,1,1,2022.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+slsp_2022_rocna_financna_sprava_9969886,slsp,2022,Ročná finančná správa,pdf,1,1,1,2022.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+slsp_2022_rocna_financna_sprava_9969886,slsp,2022,Ročná finančná správa,pdf,1,1,1,2022.0,missing_section:profit_distribution,nenájdené: rozdelen\w* (zisku|výsledku)|vysporiadan\w* straty
+slsp_2022_rocna_financna_sprava_9969886,slsp,2022,Ročná finančná správa,pdf,1,1,1,2022.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+slsp_2022_rocna_financna_sprava_9969886,slsp,2022,Ročná finančná správa,pdf,1,1,1,2022.0,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+slsp_2022_rocna_financna_sprava_9969886,slsp,2022,Ročná finančná správa,pdf,1,1,1,2022.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+slsp_2022_rocna_financna_sprava_9969886,slsp,2022,Ročná finančná správa,pdf,1,1,1,2022.0,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+slsp_2022_rocna_financna_sprava_9969886,slsp,2022,Ročná finančná správa,pdf,1,1,1,2022.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+slsp_2022_rocna_financna_sprava_9969886,slsp,2022,Ročná finančná správa,pdf,1,1,1,2022.0,esef_expected,ročná finančná správa za 2022 podaná ako PDF
+slsp_2022_rocna_financna_sprava_9969887,slsp,2022,Ročná finančná správa,pdf,1,1,1,,scanned,1 z 1 strán bez textovej vrstvy - text treba získať cez OCR
+slsp_2022_rocna_financna_sprava_9969887,slsp,2022,Ročná finančná správa,pdf,1,1,1,,too_short,"1 strán, 0 znakov"
+slsp_2022_rocna_financna_sprava_9969887,slsp,2022,Ročná finančná správa,pdf,1,1,1,,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+slsp_2022_rocna_financna_sprava_9969887,slsp,2022,Ročná finančná správa,pdf,1,1,1,,missing_section:events_after_period,"nenájdené: udalost\w*.{0,60}(po (skončení|dátume|dni)|po súva"
+slsp_2022_rocna_financna_sprava_9969887,slsp,2022,Ročná finančná správa,pdf,1,1,1,,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+slsp_2022_rocna_financna_sprava_9969887,slsp,2022,Ročná finančná správa,pdf,1,1,1,,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+slsp_2022_rocna_financna_sprava_9969887,slsp,2022,Ročná finančná správa,pdf,1,1,1,,missing_section:profit_distribution,nenájdené: rozdelen\w* (zisku|výsledku)|vysporiadan\w* straty
+slsp_2022_rocna_financna_sprava_9969887,slsp,2022,Ročná finančná správa,pdf,1,1,1,,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+slsp_2022_rocna_financna_sprava_9969887,slsp,2022,Ročná finančná správa,pdf,1,1,1,,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+slsp_2022_rocna_financna_sprava_9969887,slsp,2022,Ročná finančná správa,pdf,1,1,1,,missing_section:employees,nenájdené: zamestnan|employees
+slsp_2022_rocna_financna_sprava_9969887,slsp,2022,Ročná finančná správa,pdf,1,1,1,,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+slsp_2022_rocna_financna_sprava_9969887,slsp,2022,Ročná finančná správa,pdf,1,1,1,,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+slsp_2022_rocna_financna_sprava_9969887,slsp,2022,Ročná finančná správa,pdf,1,1,1,,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+slsp_2022_rocna_financna_sprava_9969887,slsp,2022,Ročná finančná správa,pdf,1,1,1,,esef_expected,ročná finančná správa za 2022 podaná ako PDF
+slsp_2023_individualna_vyrocna_sprava_10770991,slsp,2023,Individuálna výročná správa,pdf,1,1,316,2023.0,image_pages,"9 z 316 strán bez textu (napr. [2, 4, 6, 15, 17])"
+slsp_2023_individualna_vyrocna_sprava_10770991,slsp,2023,Individuálna výročná správa,pdf,1,1,316,2023.0,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+slsp_2023_individualna_vyrocna_sprava_10770991,slsp,2023,Individuálna výročná správa,pdf,1,1,316,2023.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+slsp_2023_individualna_vyrocna_sprava_10770991,slsp,2023,Individuálna výročná správa,pdf,1,1,316,2023.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+slsp_2023_individualna_vyrocna_sprava_10770991,slsp,2023,Individuálna výročná správa,pdf,1,1,316,2023.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+slsp_2024_individualna_vyrocna_sprava_11641763,slsp,2024,Individuálna výročná správa,pdf,1,1,463,2024.0,image_pages,"6 z 463 strán bez textu (napr. [2, 4, 13, 212, 215])"
+slsp_2024_individualna_vyrocna_sprava_11641763,slsp,2024,Individuálna výročná správa,pdf,1,1,463,2024.0,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+slsp_2024_individualna_vyrocna_sprava_11641763,slsp,2024,Individuálna výročná správa,pdf,1,1,463,2024.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+slsp_2024_individualna_vyrocna_sprava_11641763,slsp,2024,Individuálna výročná správa,pdf,1,1,463,2024.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+slsp_2025_individualna_vyrocna_sprava_12541209,slsp,2025,Individuálna výročná správa,pdf,1,1,404,2025.0,image_pages,"33 z 404 strán bez textu (napr. [2, 4, 14, 37, 38])"
+slsp_2025_individualna_vyrocna_sprava_12541209,slsp,2025,Individuálna výročná správa,pdf,1,1,404,2025.0,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+slsp_2025_individualna_vyrocna_sprava_12541209,slsp,2025,Individuálna výročná správa,pdf,1,1,404,2025.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+slsp_2025_individualna_vyrocna_sprava_12541209,slsp,2025,Individuálna výročná správa,pdf,1,1,404,2025.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+slsp_2025_rocna_financna_sprava_12540150,slsp,2025,Ročná finančná správa,pdf,1,1,105,2025.0,image_pages,"7 z 105 strán bez textu (napr. [2, 3, 4, 5, 6])"
+slsp_2025_rocna_financna_sprava_12540150,slsp,2025,Ročná finančná správa,pdf,1,1,105,2025.0,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+slsp_2025_rocna_financna_sprava_12540150,slsp,2025,Ročná finančná správa,pdf,1,1,105,2025.0,missing_section:events_after_period,"nenájdené: udalost\w*.{0,60}(po (skončení|dátume|dni)|po súva"
+slsp_2025_rocna_financna_sprava_12540150,slsp,2025,Ročná finančná správa,pdf,1,1,105,2025.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+slsp_2025_rocna_financna_sprava_12540150,slsp,2025,Ročná finančná správa,pdf,1,1,105,2025.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+slsp_2025_rocna_financna_sprava_12540150,slsp,2025,Ročná finančná správa,pdf,1,1,105,2025.0,missing_section:profit_distribution,nenájdené: rozdelen\w* (zisku|výsledku)|vysporiadan\w* straty
+slsp_2025_rocna_financna_sprava_12540150,slsp,2025,Ročná finančná správa,pdf,1,1,105,2025.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+slsp_2025_rocna_financna_sprava_12540150,slsp,2025,Ročná finančná správa,pdf,1,1,105,2025.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+slsp_2025_rocna_financna_sprava_12540150,slsp,2025,Ročná finančná správa,pdf,1,1,105,2025.0,ico_missing,IČO 00151653 nenájdené v texte
+slsp_2025_rocna_financna_sprava_12540150,slsp,2025,Ročná finančná správa,pdf,1,1,105,2025.0,esef_expected,ročná finančná správa za 2025 podaná ako PDF
+szrb_2019_konsolidovana_vyrocna_sprava_7759553,szrb,2019,Konsolidovaná výročná správa,pdf,1,1,152,,scanned,152 z 152 strán bez textovej vrstvy - text treba získať cez OCR
+szrb_2019_konsolidovana_vyrocna_sprava_7759553,szrb,2019,Konsolidovaná výročná správa,pdf,1,1,152,,too_short,"152 strán, 0 znakov"
+szrb_2019_konsolidovana_vyrocna_sprava_7759553,szrb,2019,Konsolidovaná výročná správa,pdf,1,1,152,,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+szrb_2019_konsolidovana_vyrocna_sprava_7759553,szrb,2019,Konsolidovaná výročná správa,pdf,1,1,152,,missing_section:events_after_period,"nenájdené: udalost\w*.{0,60}(po (skončení|dátume|dni)|po súva"
+szrb_2019_konsolidovana_vyrocna_sprava_7759553,szrb,2019,Konsolidovaná výročná správa,pdf,1,1,152,,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+szrb_2019_konsolidovana_vyrocna_sprava_7759553,szrb,2019,Konsolidovaná výročná správa,pdf,1,1,152,,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+szrb_2019_konsolidovana_vyrocna_sprava_7759553,szrb,2019,Konsolidovaná výročná správa,pdf,1,1,152,,missing_section:profit_distribution,nenájdené: rozdelen\w* (zisku|výsledku)|vysporiadan\w* straty
+szrb_2019_konsolidovana_vyrocna_sprava_7759553,szrb,2019,Konsolidovaná výročná správa,pdf,1,1,152,,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+szrb_2019_konsolidovana_vyrocna_sprava_7759553,szrb,2019,Konsolidovaná výročná správa,pdf,1,1,152,,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+szrb_2019_konsolidovana_vyrocna_sprava_7759553,szrb,2019,Konsolidovaná výročná správa,pdf,1,1,152,,missing_section:employees,nenájdené: zamestnan|employees
+szrb_2019_konsolidovana_vyrocna_sprava_7759553,szrb,2019,Konsolidovaná výročná správa,pdf,1,1,152,,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+szrb_2019_konsolidovana_vyrocna_sprava_7759553,szrb,2019,Konsolidovaná výročná správa,pdf,1,1,152,,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+szrb_2019_konsolidovana_vyrocna_sprava_7759553,szrb,2019,Konsolidovaná výročná správa,pdf,1,1,152,,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+szrb_2019_konsolidovana_vyrocna_sprava_7759553,szrb,2019,Konsolidovaná výročná správa,pdf,1,1,152,,ico_missing,IČO 00682420 nenájdené v texte
+szrb_2020_konsolidovana_vyrocna_sprava_8594863,szrb,2020,Konsolidovaná výročná správa,pdf,1,1,155,,scanned,155 z 155 strán bez textovej vrstvy - text treba získať cez OCR
+szrb_2020_konsolidovana_vyrocna_sprava_8594863,szrb,2020,Konsolidovaná výročná správa,pdf,1,1,155,,too_short,"155 strán, 0 znakov"
+szrb_2020_konsolidovana_vyrocna_sprava_8594863,szrb,2020,Konsolidovaná výročná správa,pdf,1,1,155,,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+szrb_2020_konsolidovana_vyrocna_sprava_8594863,szrb,2020,Konsolidovaná výročná správa,pdf,1,1,155,,missing_section:events_after_period,"nenájdené: udalost\w*.{0,60}(po (skončení|dátume|dni)|po súva"
+szrb_2020_konsolidovana_vyrocna_sprava_8594863,szrb,2020,Konsolidovaná výročná správa,pdf,1,1,155,,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+szrb_2020_konsolidovana_vyrocna_sprava_8594863,szrb,2020,Konsolidovaná výročná správa,pdf,1,1,155,,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+szrb_2020_konsolidovana_vyrocna_sprava_8594863,szrb,2020,Konsolidovaná výročná správa,pdf,1,1,155,,missing_section:profit_distribution,nenájdené: rozdelen\w* (zisku|výsledku)|vysporiadan\w* straty
+szrb_2020_konsolidovana_vyrocna_sprava_8594863,szrb,2020,Konsolidovaná výročná správa,pdf,1,1,155,,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+szrb_2020_konsolidovana_vyrocna_sprava_8594863,szrb,2020,Konsolidovaná výročná správa,pdf,1,1,155,,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+szrb_2020_konsolidovana_vyrocna_sprava_8594863,szrb,2020,Konsolidovaná výročná správa,pdf,1,1,155,,missing_section:employees,nenájdené: zamestnan|employees
+szrb_2020_konsolidovana_vyrocna_sprava_8594863,szrb,2020,Konsolidovaná výročná správa,pdf,1,1,155,,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+szrb_2020_konsolidovana_vyrocna_sprava_8594863,szrb,2020,Konsolidovaná výročná správa,pdf,1,1,155,,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+szrb_2020_konsolidovana_vyrocna_sprava_8594863,szrb,2020,Konsolidovaná výročná správa,pdf,1,1,155,,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+szrb_2020_konsolidovana_vyrocna_sprava_8594863,szrb,2020,Konsolidovaná výročná správa,pdf,1,1,155,,ico_missing,IČO 00682420 nenájdené v texte
+szrb_2021_konsolidovana_vyrocna_sprava_9502472,szrb,2021,Konsolidovaná výročná správa,pdf,1,1,162,2021.0,scanned,143 z 162 strán bez textovej vrstvy - text treba získať cez OCR
+szrb_2021_konsolidovana_vyrocna_sprava_9502472,szrb,2021,Konsolidovaná výročná správa,pdf,1,1,162,2021.0,too_short,"162 strán, 32970 znakov"
+szrb_2021_konsolidovana_vyrocna_sprava_9502472,szrb,2021,Konsolidovaná výročná správa,pdf,1,1,162,2021.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+szrb_2021_konsolidovana_vyrocna_sprava_9502472,szrb,2021,Konsolidovaná výročná správa,pdf,1,1,162,2021.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+szrb_2021_konsolidovana_vyrocna_sprava_9502472,szrb,2021,Konsolidovaná výročná správa,pdf,1,1,162,2021.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+szrb_2021_konsolidovana_vyrocna_sprava_9502472,szrb,2021,Konsolidovaná výročná správa,pdf,1,1,162,2021.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+szrb_2021_konsolidovana_vyrocna_sprava_9502472,szrb,2021,Konsolidovaná výročná správa,pdf,1,1,162,2021.0,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+szrb_2021_konsolidovana_vyrocna_sprava_9502472,szrb,2021,Konsolidovaná výročná správa,pdf,1,1,162,2021.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+szrb_2021_konsolidovana_vyrocna_sprava_9502472,szrb,2021,Konsolidovaná výročná správa,pdf,1,1,162,2021.0,ico_missing,IČO 00682420 nenájdené v texte
+szrb_2022_konsolidovana_vyrocna_sprava_9533106,szrb,2022,Konsolidovaná výročná správa,pdf,1,2,228,2021.0,image_pages,"4 z 228 strán bez textu (napr. [5, 8, 10, 227])"
+szrb_2022_konsolidovana_vyrocna_sprava_9533106,szrb,2022,Konsolidovaná výročná správa,pdf,1,2,228,2021.0,year_mismatch,"dokument je za rok 2021, podanie za rok 2022"
+szrb_2022_konsolidovana_vyrocna_sprava_9533106,szrb,2022,Konsolidovaná výročná správa,pdf,1,2,228,2021.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+szrb_2022_konsolidovana_vyrocna_sprava_9533106,szrb,2022,Konsolidovaná výročná správa,pdf,1,2,228,2021.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+szrb_2022_konsolidovana_vyrocna_sprava_9533106,szrb,2022,Konsolidovaná výročná správa,pdf,1,2,228,2021.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+szrb_2022_konsolidovana_vyrocna_sprava_9533106,szrb,2022,Konsolidovaná výročná správa,pdf,1,2,228,2021.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+szrb_2022_konsolidovana_vyrocna_sprava_9533106,szrb,2022,Konsolidovaná výročná správa,pdf,1,2,228,2021.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+szrb_2022_konsolidovana_vyrocna_sprava_10301376,szrb,2022,Konsolidovaná výročná správa,pdf,2,2,215,2022.0,image_pages,"3 z 215 strán bez textu (napr. [5, 8, 10])"
+szrb_2022_konsolidovana_vyrocna_sprava_10301376,szrb,2022,Konsolidovaná výročná správa,pdf,2,2,215,2022.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+szrb_2022_konsolidovana_vyrocna_sprava_10301376,szrb,2022,Konsolidovaná výročná správa,pdf,2,2,215,2022.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+szrb_2022_konsolidovana_vyrocna_sprava_10301376,szrb,2022,Konsolidovaná výročná správa,pdf,2,2,215,2022.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+szrb_2022_konsolidovana_vyrocna_sprava_10301376,szrb,2022,Konsolidovaná výročná správa,pdf,2,2,215,2022.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+szrb_2022_konsolidovana_vyrocna_sprava_10301376,szrb,2022,Konsolidovaná výročná správa,pdf,2,2,215,2022.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+szrb_2023_konsolidovana_vyrocna_sprava_11113675,szrb,2023,Konsolidovaná výročná správa,pdf,1,1,148,,scanned,148 z 148 strán bez textovej vrstvy - text treba získať cez OCR
+szrb_2023_konsolidovana_vyrocna_sprava_11113675,szrb,2023,Konsolidovaná výročná správa,pdf,1,1,148,,too_short,"148 strán, 0 znakov"
+szrb_2023_konsolidovana_vyrocna_sprava_11113675,szrb,2023,Konsolidovaná výročná správa,pdf,1,1,148,,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+szrb_2023_konsolidovana_vyrocna_sprava_11113675,szrb,2023,Konsolidovaná výročná správa,pdf,1,1,148,,missing_section:events_after_period,"nenájdené: udalost\w*.{0,60}(po (skončení|dátume|dni)|po súva"
+szrb_2023_konsolidovana_vyrocna_sprava_11113675,szrb,2023,Konsolidovaná výročná správa,pdf,1,1,148,,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+szrb_2023_konsolidovana_vyrocna_sprava_11113675,szrb,2023,Konsolidovaná výročná správa,pdf,1,1,148,,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+szrb_2023_konsolidovana_vyrocna_sprava_11113675,szrb,2023,Konsolidovaná výročná správa,pdf,1,1,148,,missing_section:profit_distribution,nenájdené: rozdelen\w* (zisku|výsledku)|vysporiadan\w* straty
+szrb_2023_konsolidovana_vyrocna_sprava_11113675,szrb,2023,Konsolidovaná výročná správa,pdf,1,1,148,,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+szrb_2023_konsolidovana_vyrocna_sprava_11113675,szrb,2023,Konsolidovaná výročná správa,pdf,1,1,148,,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+szrb_2023_konsolidovana_vyrocna_sprava_11113675,szrb,2023,Konsolidovaná výročná správa,pdf,1,1,148,,missing_section:employees,nenájdené: zamestnan|employees
+szrb_2023_konsolidovana_vyrocna_sprava_11113675,szrb,2023,Konsolidovaná výročná správa,pdf,1,1,148,,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+szrb_2023_konsolidovana_vyrocna_sprava_11113675,szrb,2023,Konsolidovaná výročná správa,pdf,1,1,148,,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+szrb_2023_konsolidovana_vyrocna_sprava_11113675,szrb,2023,Konsolidovaná výročná správa,pdf,1,1,148,,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+szrb_2023_konsolidovana_vyrocna_sprava_11113675,szrb,2023,Konsolidovaná výročná správa,pdf,1,1,148,,ico_missing,IČO 00682420 nenájdené v texte
+szrb_2024_konsolidovana_vyrocna_sprava_11756386,szrb,2024,Konsolidovaná výročná správa,pdf,1,2,145,2024.0,image_pages,"16 z 145 strán bez textu (napr. [1, 2, 4, 5, 23])"
+szrb_2024_konsolidovana_vyrocna_sprava_11756386,szrb,2024,Konsolidovaná výročná správa,pdf,1,2,145,2024.0,draft,na prvých stranách je návrh / draft
+szrb_2024_konsolidovana_vyrocna_sprava_11756386,szrb,2024,Konsolidovaná výročná správa,pdf,1,2,145,2024.0,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+szrb_2024_konsolidovana_vyrocna_sprava_11756386,szrb,2024,Konsolidovaná výročná správa,pdf,1,2,145,2024.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+szrb_2024_konsolidovana_vyrocna_sprava_11756386,szrb,2024,Konsolidovaná výročná správa,pdf,1,2,145,2024.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+szrb_2024_konsolidovana_vyrocna_sprava_11756386,szrb,2024,Konsolidovaná výročná správa,pdf,1,2,145,2024.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+szrb_2024_konsolidovana_vyrocna_sprava_11756386,szrb,2024,Konsolidovaná výročná správa,pdf,1,2,145,2024.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+szrb_2024_konsolidovana_vyrocna_sprava_11756386,szrb,2024,Konsolidovaná výročná správa,pdf,1,2,145,2024.0,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+szrb_2024_konsolidovana_vyrocna_sprava_11756386,szrb,2024,Konsolidovaná výročná správa,pdf,1,2,145,2024.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+szrb_2024_konsolidovana_vyrocna_sprava_12047320,szrb,2024,Konsolidovaná výročná správa,pdf,2,2,194,2024.0,image_pages,"29 z 194 strán bez textu (napr. [1, 2, 3, 32, 33])"
+szrb_2024_konsolidovana_vyrocna_sprava_12047320,szrb,2024,Konsolidovaná výročná správa,pdf,2,2,194,2024.0,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+szrb_2024_konsolidovana_vyrocna_sprava_12047320,szrb,2024,Konsolidovaná výročná správa,pdf,2,2,194,2024.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+szrb_2024_konsolidovana_vyrocna_sprava_12047320,szrb,2024,Konsolidovaná výročná správa,pdf,2,2,194,2024.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+szrb_2024_konsolidovana_vyrocna_sprava_12047320,szrb,2024,Konsolidovaná výročná správa,pdf,2,2,194,2024.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+szrb_2024_konsolidovana_vyrocna_sprava_12047320,szrb,2024,Konsolidovaná výročná správa,pdf,2,2,194,2024.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+szrb_2024_konsolidovana_vyrocna_sprava_12047320,szrb,2024,Konsolidovaná výročná správa,pdf,2,2,194,2024.0,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+szrb_2024_konsolidovana_vyrocna_sprava_12047320,szrb,2024,Konsolidovaná výročná správa,pdf,2,2,194,2024.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+szrb_2025_individualna_vyrocna_sprava_12634047,szrb,2025,Individuálna výročná správa,pdf,1,1,151,2025.0,image_pages,"75 z 151 strán bez textu (napr. [1, 2, 15, 22, 24])"
+szrb_2025_individualna_vyrocna_sprava_12634047,szrb,2025,Individuálna výročná správa,pdf,1,1,151,2025.0,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+szrb_2025_individualna_vyrocna_sprava_12634047,szrb,2025,Individuálna výročná správa,pdf,1,1,151,2025.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+szrb_2025_individualna_vyrocna_sprava_12634047,szrb,2025,Individuálna výročná správa,pdf,1,1,151,2025.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+szrb_2025_individualna_vyrocna_sprava_12634047,szrb,2025,Individuálna výročná správa,pdf,1,1,151,2025.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+szrb_2025_konsolidovana_vyrocna_sprava_12634048,szrb,2025,Konsolidovaná výročná správa,pdf,1,1,151,2025.0,image_pages,"75 z 151 strán bez textu (napr. [1, 2, 15, 22, 24])"
+szrb_2025_konsolidovana_vyrocna_sprava_12634048,szrb,2025,Konsolidovaná výročná správa,pdf,1,1,151,2025.0,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+szrb_2025_konsolidovana_vyrocna_sprava_12634048,szrb,2025,Konsolidovaná výročná správa,pdf,1,1,151,2025.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+szrb_2025_konsolidovana_vyrocna_sprava_12634048,szrb,2025,Konsolidovaná výročná správa,pdf,1,1,151,2025.0,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+szrb_2025_konsolidovana_vyrocna_sprava_12634048,szrb,2025,Konsolidovaná výročná správa,pdf,1,1,151,2025.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+tatra_2019_konsolidovana_vyrocna_sprava_7688929,tatra,2019,Konsolidovaná výročná správa,pdf,2,2,348,2019.0,image_pages,1 z 348 strán bez textu (napr. [346])
+tatra_2019_konsolidovana_vyrocna_sprava_7688929,tatra,2019,Konsolidovaná výročná správa,pdf,2,2,348,2019.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+tatra_2019_konsolidovana_vyrocna_sprava_7688929,tatra,2019,Konsolidovaná výročná správa,pdf,2,2,348,2019.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+tatra_2019_konsolidovana_vyrocna_sprava_7595961,tatra,2019,Konsolidovaná výročná správa,pdf,1,2,348,2019.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+tatra_2019_konsolidovana_vyrocna_sprava_7595961,tatra,2019,Konsolidovaná výročná správa,pdf,1,2,348,2019.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+tatra_2019_konsolidovana_vyrocna_sprava_7595961,tatra,2019,Konsolidovaná výročná správa,pdf,1,2,348,2019.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+tatra_2019_rocna_financna_sprava_7596499,tatra,2019,Ročná finančná správa,pdf,1,1,371,2019.0,image_pages,1 z 371 strán bez textu (napr. [10])
+tatra_2019_rocna_financna_sprava_7596499,tatra,2019,Ročná finančná správa,pdf,1,1,371,2019.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+tatra_2020_konsolidovana_vyrocna_sprava_8372955,tatra,2020,Konsolidovaná výročná správa,pdf,1,1,373,2020.0,image_pages,"3 z 373 strán bez textu (napr. [371, 372, 373])"
+tatra_2020_konsolidovana_vyrocna_sprava_8372955,tatra,2020,Konsolidovaná výročná správa,pdf,1,1,373,2020.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+tatra_2020_konsolidovana_vyrocna_sprava_8372955,tatra,2020,Konsolidovaná výročná správa,pdf,1,1,373,2020.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+tatra_2020_konsolidovana_vyrocna_sprava_8372955,tatra,2020,Konsolidovaná výročná správa,pdf,1,1,373,2020.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+tatra_2020_rocna_financna_sprava_8370819,tatra,2020,Ročná finančná správa,pdf,1,1,383,2020.0,image_pages,"4 z 383 strán bez textu (napr. [10, 381, 382, 383])"
+tatra_2020_rocna_financna_sprava_8370819,tatra,2020,Ročná finančná správa,pdf,1,1,383,2020.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+tatra_2021_konsolidovana_vyrocna_sprava_9191480,tatra,2021,Konsolidovaná výročná správa,pdf,1,1,357,2021.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+tatra_2021_konsolidovana_vyrocna_sprava_9191480,tatra,2021,Konsolidovaná výročná správa,pdf,1,1,357,2021.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+tatra_2021_rocna_financna_sprava_9191561,tatra,2021,Ročná finančná správa,esef,1,1,302,2021.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+tatra_2022_konsolidovana_vyrocna_sprava_9930206,tatra,2022,Konsolidovaná výročná správa,pdf,1,1,358,2022.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+tatra_2022_konsolidovana_vyrocna_sprava_9930206,tatra,2022,Konsolidovaná výročná správa,pdf,1,1,358,2022.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+tatra_2022_konsolidovana_vyrocna_sprava_9930206,tatra,2022,Konsolidovaná výročná správa,pdf,1,1,358,2022.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+tatra_2022_rocna_financna_sprava_9985209,tatra,2022,Ročná finančná správa,esef,1,1,376,2022.0,image_pages,"18 z 376 strán bez textu (napr. [71, 72, 73, 74, 75])"
+tatra_2022_rocna_financna_sprava_9985209,tatra,2022,Ročná finančná správa,esef,1,1,376,2022.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+tatra_2023_konsolidovana_vyrocna_sprava_10671856,tatra,2023,Konsolidovaná výročná správa,pdf,1,1,353,2023.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+tatra_2023_konsolidovana_vyrocna_sprava_10671856,tatra,2023,Konsolidovaná výročná správa,pdf,1,1,353,2023.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+tatra_2023_konsolidovana_vyrocna_sprava_10671856,tatra,2023,Konsolidovaná výročná správa,pdf,1,1,353,2023.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+tatra_2023_rocna_financna_sprava_10774081,tatra,2023,Ročná finančná správa,esef,1,1,370,2023.0,image_pages,"14 z 370 strán bez textu (napr. [12, 73, 74, 75, 76])"
+tatra_2023_rocna_financna_sprava_10774081,tatra,2023,Ročná finančná správa,esef,1,1,370,2023.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+tatra_2024_konsolidovana_vyrocna_sprava_11601599,tatra,2024,Konsolidovaná výročná správa,pdf,1,1,596,2024.0,image_pages,"3 z 596 strán bez textu (napr. [2, 4, 592])"
+tatra_2024_konsolidovana_vyrocna_sprava_11601599,tatra,2024,Konsolidovaná výročná správa,pdf,1,1,596,2024.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+tatra_2024_konsolidovana_vyrocna_sprava_11601599,tatra,2024,Konsolidovaná výročná správa,pdf,1,1,596,2024.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+tatra_2024_rocna_financna_sprava_11628939,tatra,2024,Ročná finančná správa,esef,1,1,607,2024.0,image_pages,"12 z 607 strán bez textu (napr. [12, 318, 319, 320, 321])"
+tatra_2024_rocna_financna_sprava_11628939,tatra,2024,Ročná finančná správa,esef,1,1,607,2024.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+tatra_2025_konsolidovana_vyrocna_sprava_12482837,tatra,2025,Konsolidovaná výročná správa,pdf,1,1,571,2025.0,image_pages,"2 z 571 strán bez textu (napr. [2, 4])"
+tatra_2025_konsolidovana_vyrocna_sprava_12482837,tatra,2025,Konsolidovaná výročná správa,pdf,1,1,571,2025.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+tatra_2025_konsolidovana_vyrocna_sprava_12482837,tatra,2025,Konsolidovaná výročná správa,pdf,1,1,571,2025.0,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+tatra_2025_rocna_financna_sprava_12530354,tatra,2025,Ročná finančná správa,esef_nested,1,1,585,2025.0,image_pages,"15 z 585 strán bez textu (napr. [11, 12, 14, 16, 71])"
+tatra_2025_rocna_financna_sprava_12530354,tatra,2025,Ročná finančná správa,esef_nested,1,1,585,2025.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+vub_2019_konsolidovana_vyrocna_sprava_7557419,vub,2019,Konsolidovaná výročná správa,pdf,1,1,454,2019.0,image_pages,"20 z 454 strán bez textu (napr. [2, 4, 34, 35, 36])"
+vub_2019_konsolidovana_vyrocna_sprava_7557419,vub,2019,Konsolidovaná výročná správa,pdf,1,1,454,2019.0,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+vub_2019_konsolidovana_vyrocna_sprava_7557419,vub,2019,Konsolidovaná výročná správa,pdf,1,1,454,2019.0,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+vub_2019_konsolidovana_vyrocna_sprava_7557419,vub,2019,Konsolidovaná výročná správa,pdf,1,1,454,2019.0,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+vub_2019_konsolidovana_vyrocna_sprava_7557419,vub,2019,Konsolidovaná výročná správa,pdf,1,1,454,2019.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+vub_2019_rocna_financna_sprava_7599060,vub,2019,Ročná finančná správa,pdf,1,1,33,2019.0,no_auditor_report,správa nezávislého audítora nenájdená v texte
+vub_2019_rocna_financna_sprava_7599060,vub,2019,Ročná finančná správa,pdf,1,1,33,2019.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+vub_2019_rocna_financna_sprava_7599060,vub,2019,Ročná finančná správa,pdf,1,1,33,2019.0,ico_missing,IČO 31320155 nenájdené v texte
+vub_2020_konsolidovana_vyrocna_sprava_8344573,vub,2020,Konsolidovaná výročná správa,pdf,1,1,450,2020.0,image_pages,"4 z 450 strán bez textu (napr. [2, 4, 449, 450])"
+vub_2020_konsolidovana_vyrocna_sprava_8344573,vub,2020,Konsolidovaná výročná správa,pdf,1,1,450,2020.0,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+vub_2020_konsolidovana_vyrocna_sprava_8344573,vub,2020,Konsolidovaná výročná správa,pdf,1,1,450,2020.0,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+vub_2020_rocna_financna_sprava_8370825,vub,2020,Ročná finančná správa,pdf,1,1,36,2020.0,no_auditor_report,správa nezávislého audítora nenájdená v texte
+vub_2020_rocna_financna_sprava_8370825,vub,2020,Ročná finančná správa,pdf,1,1,36,2020.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+vub_2020_rocna_financna_sprava_8370825,vub,2020,Ročná finančná správa,pdf,1,1,36,2020.0,ico_missing,IČO 31320155 nenájdené v texte
+vub_2021_konsolidovana_vyrocna_sprava_9194529,vub,2021,Konsolidovaná výročná správa,esef_nested,1,1,1,2021.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+vub_2021_rocna_financna_sprava_9194952,vub,2021,Ročná finančná správa,esef_nested,1,1,1,2021.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+vub_2021_rocna_financna_sprava_9194953,vub,2021,Ročná finančná správa,pdf,1,1,1,,scanned,1 z 1 strán bez textovej vrstvy - text treba získať cez OCR
+vub_2021_rocna_financna_sprava_9194953,vub,2021,Ročná finančná správa,pdf,1,1,1,,too_short,"1 strán, 0 znakov"
+vub_2021_rocna_financna_sprava_9194953,vub,2021,Ročná finančná správa,pdf,1,1,1,,no_auditor_report,správa nezávislého audítora nenájdená v texte (môže byť v stranách bez textu)
+vub_2021_rocna_financna_sprava_9194953,vub,2021,Ročná finančná správa,pdf,1,1,1,,missing_section:events_after_period,"nenájdené: udalost\w*.{0,60}(po (skončení|dátume|dni)|po súva"
+vub_2021_rocna_financna_sprava_9194953,vub,2021,Ročná finančná správa,pdf,1,1,1,,missing_section:research_development,nenájdené: výskum\w* a vývoj|research and development
+vub_2021_rocna_financna_sprava_9194953,vub,2021,Ročná finančná správa,pdf,1,1,1,,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+vub_2021_rocna_financna_sprava_9194953,vub,2021,Ročná finančná správa,pdf,1,1,1,,missing_section:profit_distribution,nenájdené: rozdelen\w* (zisku|výsledku)|vysporiadan\w* straty
+vub_2021_rocna_financna_sprava_9194953,vub,2021,Ročná finančná správa,pdf,1,1,1,,missing_section:foreign_branch,nenájdené: organizačn\w+ zložk\w+ v zahraničí|branch(es)? abr
+vub_2021_rocna_financna_sprava_9194953,vub,2021,Ročná finančná správa,pdf,1,1,1,,missing_section:environment,nenájdené: životné prostredie|životné(ho)? prostredi|environm
+vub_2021_rocna_financna_sprava_9194953,vub,2021,Ročná finančná správa,pdf,1,1,1,,missing_section:employees,nenájdené: zamestnan|employees
+vub_2021_rocna_financna_sprava_9194953,vub,2021,Ročná finančná správa,pdf,1,1,1,,missing_section:corporate_governance,nenájdené: správ\w+ o riadení|kódex\w* (správy|riadenia)|corp
+vub_2021_rocna_financna_sprava_9194953,vub,2021,Ročná finančná správa,pdf,1,1,1,,missing_section:non_financial,nenájdené: nefinančn|non-financial|udržateľnost|sustainabilit
+vub_2021_rocna_financna_sprava_9194953,vub,2021,Ročná finančná správa,pdf,1,1,1,,missing_section:diversity,nenájdené: rozmanitos|diverzit|diversity
+vub_2021_rocna_financna_sprava_9194953,vub,2021,Ročná finančná správa,pdf,1,1,1,,esef_expected,ročná finančná správa za 2021 podaná ako PDF
+vub_2022_konsolidovana_vyrocna_sprava_9989696,vub,2022,Konsolidovaná výročná správa,esef,1,2,1,2022.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+vub_2022_konsolidovana_vyrocna_sprava_10005267,vub,2022,Konsolidovaná výročná správa,esef_nested,2,2,1,2022.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+vub_2022_rocna_financna_sprava_9990848,vub,2022,Ročná finančná správa,esef,1,2,1,2022.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+vub_2022_rocna_financna_sprava_10005420,vub,2022,Ročná finančná správa,esef_nested,2,2,1,2022.0,profit_distribution_proposal,"len návrh na rozdelenie zisku, schválenie valným zhromaždením chýba"
+vub_2023_konsolidovana_vyrocna_sprava_10790678,vub,2023,Konsolidovaná výročná správa,pdf,1,1,455,2023.0,image_pages,"8 z 455 strán bez textu (napr. [1, 2, 4, 40, 41])"
+vub_2023_konsolidovana_vyrocna_sprava_10790678,vub,2023,Konsolidovaná výročná správa,pdf,1,1,455,2023.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+vub_2023_rocna_financna_sprava_10808499,vub,2023,Ročná finančná správa,esef,2,2,455,2023.0,image_pages,"9 z 455 strán bez textu (napr. [1, 2, 4, 40, 41])"
+vub_2023_rocna_financna_sprava_10808499,vub,2023,Ročná finančná správa,esef,2,2,455,2023.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+vub_2023_rocna_financna_sprava_10791540,vub,2023,Ročná finančná správa,pdf,1,2,455,2023.0,image_pages,"8 z 455 strán bez textu (napr. [1, 2, 4, 40, 41])"
+vub_2023_rocna_financna_sprava_10791540,vub,2023,Ročná finančná správa,pdf,1,2,455,2023.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+vub_2023_rocna_financna_sprava_10791540,vub,2023,Ročná finančná správa,pdf,1,2,455,2023.0,esef_expected,ročná finančná správa za 2023 podaná ako PDF
+vub_2024_rocna_financna_sprava_11641203,vub,2024,Ročná finančná správa,esef_nested,1,1,504,2024.0,image_pages,"20 z 504 strán bez textu (napr. [1, 2, 4, 38, 39])"
+vub_2024_rocna_financna_sprava_11641203,vub,2024,Ročná finančná správa,esef_nested,1,1,504,2024.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+vub_2024_rocna_financna_sprava_11641202,vub,2024,Ročná finančná správa,esef_nested,1,1,504,2024.0,image_pages,"20 z 504 strán bez textu (napr. [1, 2, 4, 38, 39])"
+vub_2024_rocna_financna_sprava_11641202,vub,2024,Ročná finančná správa,esef_nested,1,1,504,2024.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+vub_2025_rocna_financna_sprava_12532385,vub,2025,Ročná finančná správa,esef_nested,1,1,401,2025.0,image_pages,"5 z 401 strán bez textu (napr. [1, 5, 374, 390, 401])"
+vub_2025_rocna_financna_sprava_12532385,vub,2025,Ročná finančná správa,esef_nested,1,1,401,2025.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
+vub_2025_rocna_financna_sprava_12532386,vub,2025,Ročná finančná správa,esef_nested,1,1,401,2025.0,image_pages,"5 z 401 strán bez textu (napr. [1, 5, 374, 390, 401])"
+vub_2025_rocna_financna_sprava_12532386,vub,2025,Ročná finančná správa,esef_nested,1,1,401,2025.0,missing_section:own_shares,nenájdené: vlastn\w+ akci|own shares|treasury shares
