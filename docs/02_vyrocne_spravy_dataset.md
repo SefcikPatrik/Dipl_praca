@@ -2,6 +2,12 @@
 
 ## Zdroj
 
+**Kód:**
+- [`reports/ruz_api.py`](../reports/ruz_api.py): klient API RÚZ
+- [`reports/download.py`](../reports/download.py): `collect_reports`, `main` (stiahnutie správ)
+- [`reports/packages.py`](../reports/packages.py): `detect_format`, `find_esef_package` (rozpoznanie formátu, vybalenie ESEF)
+- [`reports/organize.py`](../reports/organize.py): `main` (roztriedenie na PDF a ESEF)
+
 Výročné správy sú stiahnuté cez API Registra účtovných závierok (RÚZ). Register obsahuje tie isté súbory ako register CERI Národnej banky Slovenska.
 
 Spolu je to **131 výročných správ 10 bánk za roky 2019–2025**:
@@ -16,6 +22,10 @@ Spolu je to **131 výročných správ 10 bánk za roky 2019–2025**:
 ESEF podávajú od roku 2021 len banky s cennými papiermi na regulovanom trhu. Prevažujúcim typom dokumentu je PDF bez tagov.
 
 ## Pevný dataset na meranie
+
+**Kód:**
+- [`reports/esef_quality.py`](../reports/esef_quality.py): `select_documents` (posledné podanie, vynechanie duplicitných XHTML)
+- [`reports/esef.py`](../reports/esef.py): `parse_facts` (načítanie tagov), `document_structure` (podiel čísel v HTML tabuľkách)
 
 - **Správy:** 14 ESEF správ, posledné podanie za každú banku a rok.
   - 365.bank 2023–2025
@@ -32,6 +42,10 @@ ESEF podávajú od roku 2021 len banky s cennými papiermi na regulovanom trhu. 
 - Polohu čísla na strane preto získavame z vytlačeného PDF (pozri [03_esef_ground_truth.md](03_esef_ground_truth.md)).
 
 ## Rozpoznanie tabuliek: predbežné porovnanie
+
+**Kód:**
+- [`reports/table_extract.py`](../reports/table_extract.py): `SuryaTables`, `PaddleTables`, `PyMuPDFTables`
+- [`reports/table_eval.py`](../reports/table_eval.py): `find_units`, `locate`, `pair_f1`
 
 Meria sa podiel čísel, ktoré metóda zaradila do správnej bunky so správnym textom. Hodnotených je 10 strán výkazov s 388 číslami.
 

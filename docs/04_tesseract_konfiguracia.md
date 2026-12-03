@@ -2,6 +2,8 @@
 
 ## 1. Dáta
 
+**Kód:** [`reports/tesseract_study.py`](../reports/tesseract_study.py): `select_documents`, `prepare` (výber strán a čísel); tlač XHTML cez `esef_quality.render_located`
+
 | | |
 |---|---|
 | Dokumenty | 14 ESEF správ: 365.bank 2023–2025, ČSOB 2021, Tatra banka 2021–2025, VÚB 2021–2025. Pri opakovaných podaniach sa berie posledné, duplicitné XHTML sú vynechané. |
@@ -16,6 +18,8 @@ Postup prípravy:
 ## 2. Metodika
 
 ### 2.1 Správna odpoveď (ground truth)
+
+**Kód:** [`reports/tesseract_study.py`](../reports/tesseract_study.py): `prepare` (text a poloha čísla), `typography` (písmo, veľkosť, tučnosť), `visual_features` a `line_gap` (jas, vzdialenosť k čiare)
 
 Ručná anotácia nie je potrebná. Pri každom hodnotenom čísle poznáme:
 - **správny text:** zobrazená hodnota z XBRL tagu `ix:nonFraction` (napr. `187 166`),
@@ -33,6 +37,8 @@ Ručná anotácia nie je potrebná. Pri každom hodnotenom čísle poznáme:
 
 ### 2.2 Priradenie výstupu OCR k číslu
 
+**Kód:** [`reports/tesseract_study.py`](../reports/tesseract_study.py): `match_words`
+
 Výstup OCR sa porovnáva **na mieste čísla**, nie v celom texte strany:
 - vezmú sa slová OCR, ktoré sa prekrývajú s polohou čísla (aspoň 30 % plochy slova alebo 50 % plochy čísla),
 - zoradia sa zľava doprava a spoja.
@@ -40,6 +46,8 @@ Výstup OCR sa porovnáva **na mieste čísla**, nie v celom texte strany:
 Pri Surya sú presné len súradnice celých riadkov (súradnice slov a znakov vracia verzia 0.17 zdegenerované). Poloha slova v riadku sa preto odhaduje pomerne podľa poradia znakov v texte riadku.
 
 ### 2.3 Metriky
+
+**Kód:** [`reports/tesseract_study.py`](../reports/tesseract_study.py): `compact` (normalizácia), `levenshtein`, `classify` (typ chyby), `wilson` (interval spoľahlivosti), `analyze`
 
 Pred porovnaním sa z oboch textov odstránia medzery a znamienka na okrajoch (`( ) -`), lebo znamienko nie je súčasťou zobrazenej hodnoty tagu.
 
@@ -52,6 +60,8 @@ Pred porovnaním sa z oboch textov odstránia medzery a znamienka na okrajoch (`
 | **typ chyby** | `missing` (OCR na mieste nič nevrátilo), `extra_symbols` (číslice sedia, je tam iný znak navyše), `substitution` (rovnaký počet číslic, niektoré iné), `extra_digits` (číslic je viac), `missing_digits` (číslic je menej) |
 
 ### 2.4 Konfigurácie (každá na tých istých 3115 číslach)
+
+**Kód:** [`reports/tesseract_study.py`](../reports/tesseract_study.py): `CONFIGS` (zoznam konfigurácií), `render` (vykreslenie strany), `remove_lines`, `tesseract_data` (volanie Tesseractu), `run_page`, `run_tesseract`, `run_surya`
 
 | Konfigurácia | Čo sa mení oproti `base` |
 |---|---|
@@ -67,6 +77,8 @@ Pred porovnaním sa z oboch textov odstránia medzery a znamienka na okrajoch (`
 | `surya` | Surya 0.17 (GPU) na porovnanie |
 
 ## 3. Výsledky
+
+**Kód:** [`reports/tesseract_study.py`](../reports/tesseract_study.py): `analyze`
 
 | Konfigurácia | exact (95 % CI) | CER | missing | exact bez 365.bank | exact 365.bank | s / strana |
 |---|---|---:|---:|---:|---:|---:|
@@ -96,6 +108,8 @@ Pred porovnaním sa z oboch textov odstránia medzery a znamienka na okrajoch (`
 
 ### 4.1 Rastrové pozadie tabuľky (365.bank): hlavná príčina
 
+**Kód:** [`reports/tesseract_study.py`](../reports/tesseract_study.py): `run_page` (konfigurácia `no_background`: odstránenie obrázkov zo strany), `remove_lines`
+
 Pri 365.bank sú **bodkované oddeľovače riadkov vložené ako rastrové obrázky** (cez celú šírku tabuľky). Sivé podfarbenie stĺpca je vektorová grafika a po odstránení obrázkov ostáva. Tesseract pri automatickej segmentácii strany vynechá celé riadky tabuľky: **85 % chýb pri 365.bank je typ `missing`**.
 
 **Dôkaz kontrolným pokusom.** Tá istá strana, tie isté čísla, len bez obrázka v pozadí:
@@ -115,6 +129,8 @@ Samotné podfarbenie, drobné písmo ani blízkosť čiary príčinou nie sú. M
 
 ### 4.2 Slovenský model číta číslicu 7 ako lomku „/“
 
+**Kód:** [`reports/tesseract_study.py`](../reports/tesseract_study.py): `analyze` (tabuľka zámen číslic a chýb so znakom „/“)
+
 Mimo 365.bank obsahuje **54 zo 120 chýb** konfigurácie `base` znak `/`. Príklady: `53 705` → `53 7/05`, `87 420` → `8/ 420`, `22 873 363` → `228/3363`.
 
 | Konfigurácia | chyby | z toho s „/“ | exact čísla so 7 | exact čísla bez 7 |
@@ -132,6 +148,8 @@ Chyba sa objavuje **len pri slovenskom modeli** a **rastie s veľkosťou písma 
 Tým sa vysvetľuje aj to, že **vystrihnuté čísla (`crop`) sú horšie ako celá strana**: výrez sa zväčší na 40 px, čo je presne oblasť, kde chyba „7 → /“ prevažuje. Kontrolný výrez preto nie je vhodný na oddelenie chýb segmentácie od chýb rozpoznania.
 
 ### 4.3 Veľkosť textu v pixeloch
+
+**Kód:** [`reports/tesseract_study.py`](../reports/tesseract_study.py): `analyze` (úspešnosť podľa výšky čísla v pixeloch)
 
 Výška čísla v pixeloch = výška v bodoch × DPI / 72. Spájajú sa konfigurácie `base`, `dpi150`, `dpi200`, `dpi400`, mimo 365.bank:
 
@@ -157,6 +175,8 @@ Tesseract je najlepší pri výške čísla **15–30 px**. Pevné rozlíšenie 
 
 ### 4.5 Istota Tesseractu ako signál chyby (`base`, všetky banky)
 
+**Kód:** [`reports/tesseract_study.py`](../reports/tesseract_study.py): `analyze` (úspešnosť podľa istoty)
+
 | istota | čísla | exact |
 |---|---:|---:|
 | ≤ 50 | 41 | 22,0 % |
@@ -177,6 +197,8 @@ Tesseract je najlepší pri výške čísla **15–30 px**. Pevné rozlíšenie 
 5. **Surya** dosahuje 98,5 % na všetkých dokumentoch a 93,9 % aj pri 365.bank. Rastrové pozadie ju takmer neovplyvňuje.
 
 ## 6. Pevná konfigurácia pre ďalšie merania
+
+**Kód:** [`reports/tesseract_study.py`](../reports/tesseract_study.py): `CONFIGS` (`base`, `eng_remove_lines`); [`reports/ocr_levels.py`](../reports/ocr_levels.py): `ENGINES`
 
 | Označenie | Nastavenie | Úloha |
 |---|---|---|

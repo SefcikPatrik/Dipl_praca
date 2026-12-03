@@ -2,6 +2,8 @@
 
 ## 1. Dáta
 
+**Kód:** [`ocr/data.py`](../ocr/data.py): `digital_pdf_pages` (vykreslenie digitálneho PDF), `scanned_pdf_pages`, `simulate_scan` (simulácia skenu)
+
 Všetky dokumenty pochádzajú z **Centrálneho registra zmlúv** (crz.gov.sk). Sú to verejné slovenské zmluvy obcí a firiem, takže obsahujú presne to, čo chceme neskôr extrahovať: mená, adresy, IČO, DIČ, IBAN, sumy a dátumy.
 
 | Dokument | Obsah | Typ |
@@ -20,6 +22,8 @@ Všetky dokumenty pochádzajú z **Centrálneho registra zmlúv** (crz.gov.sk). 
 
 ## 2. Testované OCR enginy
 
+**Kód:** [`ocr/engines.py`](../ocr/engines.py): `TesseractOCR`, `EasyOCR`, `SuryaOCR`, `PaddleOCR`, `create_engines`
+
 | Názov | Popis | Hardvér |
 |---|---|---|
 | `surya` | Surya 0.17.1, detekcia riadkov + transformerový model (~1,3 GB), 90+ jazykov | GPU |
@@ -33,6 +37,8 @@ Hardvér: notebook s NVIDIA RTX 3060 Laptop (6 GB VRAM).
 
 ## 3. Metriky
 
+**Kód:** [`ocr/metrics.py`](../ocr/metrics.py): `cer`, `wer`, `bag_of_words_f1`, `diacritics_recall`, `evaluate`
+
 | Metrika | Význam | Lepšie |
 |---|---|---|
 | **CER** | chybovosť na znakoch (Levenshteinova vzdialenosť / počet znakov) | ↓ |
@@ -43,6 +49,8 @@ Hardvér: notebook s NVIDIA RTX 3060 Laptop (6 GB VRAM).
 CER a WER penalizujú aj **iné poradie čítania** (napr. stĺpec s číslami odsekov vypísaný naraz). BoW F1 to ignoruje. Rozdiel medzi nimi ukazuje, či ide o chybu rozpoznávania, alebo rozloženia strany (layoutu).
 
 ## 4. Experiment 1: digitálne PDF s ground truth
+
+**Kód:** [`ocr/experiment_digital.py`](../ocr/experiment_digital.py): `main`, `summarize`
 
 10 strán, každá v troch kvalitách obrazu:
 - `clean_300dpi`: dokonalý obraz,
@@ -87,9 +95,13 @@ CER a WER penalizujú aj **iné poradie čítania** (napr. stĺpec s číslami o
 
 ## 5. Experiment 2: reálne skeny
 
+**Kód:** [`ocr/experiment_scans.py`](../ocr/experiment_scans.py): `main`, `summarize`
+
 Prvé 2 strany každého skenu (spolu 7 strán).
 
 ### Hľadanie a validácia identifikátorov
+
+**Kód:** [`ocr/validation.py`](../ocr/validation.py): `find_identifiers`, `is_valid_ico`, `is_valid_iban`
 
 V textoch sme hľadali IČO a IBAN regulárnymi výrazmi a overili ich **kontrolným súčtom** (IČO: váhy mod 11, IBAN: mod 97). Referenciu tvorí **10 identifikátorov**, ktoré aspoň jeden engine našiel s platným kontrolným súčtom (5 × IČO, 5 × IBAN; číslo opakované na inej strane sa počíta znova).
 
@@ -114,6 +126,8 @@ V textoch sme hľadali IČO a IBAN regulárnymi výrazmi a overili ich **kontrol
 - **Formulár „popis | hodnota":** EasyOCR spojí najprv celý ľavý stĺpec (`IČO: DIČ: IČ DPH: IBAN:`), takže sa stratí väzba kľúč → hodnota. Surya a PaddleOCR s naším skladaním riadkov väzbu zachovajú (`IČO: 36559504`).
 
 ### Poradie čítania pri natočenom skene
+
+**Kód:** [`ocr/engines.py`](../ocr/engines.py): `estimate_skew` (odhad sklonu), `boxes_to_text` (zoradenie riadkov do textu)
 
 Pri natočení strany o 2° sa susedné riadky pri zoraďovaní podľa osovo zarovnaných obdĺžnikov premiešajú. Surya mala vtedy na zlom skene CER 7,2 % pri BoW F1 0,978. Po narovnaní súradníc podľa odhadnutého sklonu riadkov (medián sklonu horných hrán) kleslo CER Surye na 1,1 % a PaddleOCR z 8,1 % na 2,7 %. Chyba poradia čítania sa v CER prejaví ako chyba rozpoznávania, preto sa sleduje aj metrika nezávislá od poradia (BoW F1).
 

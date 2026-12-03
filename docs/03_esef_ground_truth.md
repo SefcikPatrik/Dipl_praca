@@ -14,25 +14,30 @@
 
 ## 1. Postup
 
+**Kód:**
+- [`reports/esef_quality.py`](../reports/esef_quality.py) (kontrola ground truth)
+- [`reports/xbrl_checks.py`](../reports/xbrl_checks.py) (znamienká, súčty, duplicity, formálne kontroly)
+- [`reports/entity_verify.py`](../reports/entity_verify.py) (údaje o firme)
+
 Kontrolovali sme všetkých 21 ESEF podaní (4 banky, 2021–2025). Pri 5 z nich je XHTML totožné s iným podaním, takže rôznych správ je 16.
 
-**Poloha čísla.** ESEF neobsahuje súradnice. Správu preto vytlačíme do PDF tak, že každý číselný tag je v nej neviditeľný odkaz s poradovým číslom tagu. Z PDF potom pre každý tag vieme presnú stranu a obdĺžnik. Neviditeľný tag by odkaz v PDF nemal.
+**Poloha čísla.** ESEF neobsahuje súradnice. Správu preto vytlačíme do PDF tak, že každý číselný tag je v nej neviditeľný odkaz s poradovým číslom tagu. Z PDF potom pre každý tag vieme presnú stranu a obdĺžnik. Neviditeľný tag by odkaz v PDF nemal. Funkcie `render_located` (zabalenie tagov do odkazov a tlač cez Chrome) a `fact_rects` (načítanie obdĺžnikov z PDF).
 
 **Kontroly pre každý číselný tag:**
 
-| Kontrola | Čo porovnávame |
-|---|---|
-| poloha | tag je vo vytlačenej správe viditeľný |
-| text | číslice vytlačené na mieste tagu = číslice zobrazenej hodnoty tagu |
-| obdobie | rok konca obdobia v tagu = rok vytlačený pri čísle (hlavička stĺpca, názov riadku „Stav k 31. decembru 2024“, pri výkaze zmien vo vlastnom imaní riadok so stavom nad pohybmi) |
-| mierka | `scale` tagu = jednotka uvedená na strane („tis. EUR“, „€ ‘000“) |
-| mena | peňažný tag je v EUR |
-| presnosť | `decimals` zodpovedá zobrazenému číslu (tisíce → `decimals = -3`) |
-| znamienko | rovnaký fakt má v správe za nasledujúci rok opačné znamienko (kontrola s overenou presnosťou 100 % z predchádzajúcej práce) |
-| súčty | súčtové vzťahy z taxonómie banky sedia |
-| údaje o firme | názov, adresa, LEI, základné imanie a ďalšie údaje sedia s registrami (GLEIF, RPO, RÚZ) |
+| Kontrola | Čo porovnávame | Funkcia |
+|---|---|---|
+| poloha | tag je vo vytlačenej správe viditeľný | `fact_rects` |
+| text | číslice vytlačené na mieste tagu = číslice zobrazenej hodnoty tagu | `text_at` |
+| obdobie | rok konca obdobia v tagu = rok vytlačený pri čísle (hlavička stĺpca, názov riadku „Stav k 31. decembru 2024“, pri výkaze zmien vo vlastnom imaní riadok so stavom nad pohybmi) | `header_year`, `balance_year` |
+| mierka | `scale` tagu = jednotka uvedená na strane („tis. EUR“, „€ ‘000“) | `page_scale` |
+| mena | peňažný tag je v EUR | `parse_units` |
+| presnosť | `decimals` zodpovedá zobrazenému číslu (tisíce → `decimals = -3`) | `analyze_document`; `xbrl_checks.check_decimals` |
+| znamienko | rovnaký fakt má v správe za nasledujúci rok opačné znamienko (kontrola s overenou presnosťou 100 % z predchádzajúcej práce) | `xbrl_checks.check_other_report` (nasledujúci rok), načítané cez `known_errors` |
+| súčty | súčtové vzťahy z taxonómie banky sedia | `xbrl_checks.check_calculations`, `calculation_suspects` |
+| údaje o firme | názov, adresa, LEI, základné imanie a ďalšie údaje sedia s registrami (GLEIF, RPO, RÚZ) | `entity_verify.verify` |
 
-Číslo je **použiteľné ako ground truth**, ak je viditeľné, text sedí, obdobie a mierka nie sú v rozpore so stranou, mena je EUR a nemá chybné znamienko ani súčet. Chybné `decimals` a údaje o firme číslo nevyraďujú: nemenia jeho hodnotu ani význam, uvádzame ich ako výhradu.
+Číslo je **použiteľné ako ground truth**, ak je viditeľné, text sedí, obdobie a mierka nie sú v rozpore so stranou, mena je EUR a nemá chybné znamienko ani súčet. Chybné `decimals` a údaje o firme číslo nevyraďujú: nemenia jeho hodnotu ani význam, uvádzame ich ako výhradu. Rozhodnutie robí `analyze_document`, hodnotenie celej správy `verdict`.
 
 **Overenie samotnej kontroly.** Každú nezhodu sme prezreli na strane. Prvé verzie kontroly hlásili aj nezhody, ktoré neboli chybou správy, napríklad keď zobrali rok zo záhlavia strany „Výročná správa 2024“, alebo pri bodkovaných číslach, ktoré správa kreslí viackrát cez seba. Tie sme opravili. Po oprave ostala jedna známa falošná nezhoda (VÚB 2024, popis riadku „31. december / 2023“ je rozdelený do dvoch riadkov).
 
@@ -92,6 +97,8 @@ Kontrola znamienok potrebuje správu za nasledujúci rok. Pri správach za rok 2
 Tieto chyby našlo až porovnanie tagu s vytlačenou stranou. Validátor ich nájsť nemôže, lebo nekontroluje, čo je vytlačené okolo tagu.
 
 ### Štruktúra dokumentu
+
+**Kód:** [`reports/esef.py`](../reports/esef.py): `document_structure`
 
 | Banka | Čísla v HTML tabuľkách |
 |---|---:|

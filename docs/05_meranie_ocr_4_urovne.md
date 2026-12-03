@@ -13,18 +13,24 @@
 
 ## Úrovne a ako ich meriame
 
+**Kód:** [`reports/ocr_levels.py`](../reports/ocr_levels.py)
+- dáta: `load_units` (overené čísla z ESEF, deduplikácia podľa polohy)
+- OCR: `tesseract_page`, `run_tesseract` (Tesseract A a B), `run_surya_ocr` (Surya)
+- tabuľky: `run_surya_tables` (model rozloženia a model tabuliek Surya)
+- vyhodnotenie: `analyze`
+
 Správnu odpoveď poznáme z ESEF: presnú polohu čísla na strane, hodnotu, pojem a obdobie.
 
-| Úroveň | Otázka | Meranie |
-|---|---|---|
-| 1. poloha | Našlo OCR číslo na správnom mieste? | Na mieste tagu je text z OCR. Presnosť polohy meriame ako prekrytie obdĺžnikov (IoU). |
-| 2. tabuľka | Leží číslo v nájdenej tabuľke? | Stred čísla leží v tabuľke, ktorú našiel model rozloženia strany. |
-| 3. hodnota | Prečítalo správne číslice? | Číslice z OCR = číslice tagu, bez medzier a znamienka. |
-| 4. riadok a stĺpec | Zaradilo číslo do správneho riadku a stĺpca? | Skutočný riadok a stĺpec určujú presné polohy tagov. Porovnávame dvojice čísel: ak sú naozaj v jednom riadku, zaradila ich tam aj metóda? Výsledok je párová F1. Okrem toho meriame, pri koľkých číslach metóda zaradila do riadku presne tie čísla, ktoré v ňom sú. |
+| Úroveň | Otázka | Meranie | Funkcia |
+|---|---|---|---|
+| 1. poloha | Našlo OCR číslo na správnom mieste? | Na mieste tagu je text z OCR. Presnosť polohy meriame ako prekrytie obdĺžnikov (IoU). | `match`, `iou` |
+| 2. tabuľka | Leží číslo v nájdenej tabuľke? | Stred čísla leží v tabuľke, ktorú našiel model rozloženia strany. | `table_structure` |
+| 3. hodnota | Prečítalo správne číslice? | Číslice z OCR = číslice tagu, bez medzier a znamienka. | `analyze` |
+| 4. riadok a stĺpec | Zaradilo číslo do správneho riadku a stĺpca? | Skutočný riadok a stĺpec určujú presné polohy tagov. Porovnávame dvojice čísel: ak sú naozaj v jednom riadku, zaradila ich tam aj metóda? Výsledok je párová F1. Okrem toho meriame, pri koľkých číslach metóda zaradila do riadku presne tie čísla, ktoré v ňom sú. | `pair_counts`, `same_row`, `same_col`, `f1`, `row_ok` |
 
 **Riadky a stĺpce určujeme dvoma spôsobmi:**
-- **zarovnanie:** z výstupu OCR; čísla v rovnakej výške tvoria riadok, čísla s rovnakým pravým okrajom tvoria stĺpec. Dá sa použiť s každým enginom.
-- **model tabuliek Surya:** model rozloženia nájde tabuľky a model tabuliek určí riadky, stĺpce a bunky.
+- **zarovnanie:** z výstupu OCR; čísla v rovnakej výške tvoria riadok, čísla s rovnakým pravým okrajom tvoria stĺpec. Dá sa použiť s každým enginom. Funkcie `number_tokens` (spojenie skupín číslic do čísla), `chain_clusters`, `align_structure`.
+- **model tabuliek Surya:** model rozloženia nájde tabuľky a model tabuliek určí riadky, stĺpce a bunky. Funkcie `run_surya_tables`, `table_structure`.
 
 ## Výsledky
 

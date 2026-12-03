@@ -2,12 +2,12 @@
 
 Porovnávané čísla pochádzajú z XBRL tagov ESEF správ, nie z OCR.
 
-| Zdroj | Čo sa porovnáva | Výsledok |
-|---|---|---|
-| Register právnických osôb (RPO) | základné imanie ku dňu správy | zhoda v 20 z 21 správ; jediná nezhoda je chyba v správe 365.bank 2023 (`decimals = -1`) |
-| RÚZ, výkaz vybraných údajov banky | 10 hlavných položiek súvahy a výsledovky | zhoda v 140 zo 150 prípadov, pri VÚB 60 zo 60 |
-| GLEIF | názov, adresa, LEI | pozri [03_esef_ground_truth.md](03_esef_ground_truth.md) |
-| Finančná správa | daň z príjmov z daňového priznania | blízke, ale nie zhodné hodnoty |
+| Zdroj | Čo sa porovnáva | Výsledok | Kód |
+|---|---|---|---|
+| Register právnických osôb (RPO) | základné imanie ku dňu správy | zhoda v 20 z 21 správ; jediná nezhoda je chyba v správe 365.bank 2023 (`decimals = -1`) | [`entity_verify.py`](../reports/entity_verify.py): `issued_capital`, `verify`; [`apis.py`](../reports/apis.py): `rpo_entity`, `valid_at` |
+| RÚZ, výkaz vybraných údajov banky | 10 hlavných položiek súvahy a výsledovky | zhoda v 140 zo 150 prípadov, pri VÚB 60 zo 60 | [`ruz_statements.py`](../reports/ruz_statements.py): `parse_statement`, `esef_values`, `compare`, `special_levy` |
+| GLEIF | názov, adresa, LEI | pozri [03_esef_ground_truth.md](03_esef_ground_truth.md) | [`entity_verify.py`](../reports/entity_verify.py): `verify`, `gleif_parent_check`; [`apis.py`](../reports/apis.py): `gleif_record`, `gleif_relationship` |
+| Finančná správa | daň z príjmov z daňového priznania | blízke, ale nie zhodné hodnoty | ručné porovnanie, bez kódu |
 
 ## Poznámky k zdrojom
 
